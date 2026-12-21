@@ -1,0 +1,568 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "PartCode-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem PartCode-cs</b></p><a name=\"PartCode-cs\"> </a><a name=\"hcPartCode-cs\"> </a><p>This case-sensitive code system <code>https://nhicore.nhi.gov.tw/empd/CodeSystem/PartCode-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">001<a name=\"PartCode-cs-001\"> </a></td><td>重大傷病</td></tr><tr><td style=\"white-space:nowrap\">002<a name=\"PartCode-cs-002\"> </a></td><td>分娩</td></tr><tr><td style=\"white-space:nowrap\">003<a name=\"PartCode-cs-003\"> </a></td><td>合於社會救助法規定之低收入戶之保險對象</td></tr><tr><td style=\"white-space:nowrap\">004<a name=\"PartCode-cs-004\"> </a></td><td>榮民、榮民遺眷之家戶代表</td></tr><tr><td style=\"white-space:nowrap\">005<a name=\"PartCode-cs-005\"> </a></td><td>經登記列管結核病患至公告指定之醫療院所就醫者</td></tr><tr><td style=\"white-space:nowrap\">006<a name=\"PartCode-cs-006\"> </a></td><td>勞工保險被保險人因職業傷害或職業病門診者</td></tr><tr><td style=\"white-space:nowrap\">007<a name=\"PartCode-cs-007\"> </a></td><td>山地離島地區之就醫</td></tr><tr><td style=\"white-space:nowrap\">008<a name=\"PartCode-cs-008\"> </a></td><td>經離島醫院診所轉診至台灣本島門診及急診就醫者</td></tr><tr><td style=\"white-space:nowrap\">009<a name=\"PartCode-cs-009\"> </a></td><td>其他規定免部分負擔者</td></tr><tr><td style=\"white-space:nowrap\">012<a name=\"PartCode-cs-012\"> </a></td><td>手術當次移植器官</td></tr><tr><td style=\"white-space:nowrap\">013<a name=\"PartCode-cs-013\"> </a></td><td>手術當次移植器官</td></tr><tr><td style=\"white-space:nowrap\">801<a name=\"PartCode-cs-801\"> </a></td><td>HMO巡迴醫療</td></tr><tr><td style=\"white-space:nowrap\">802<a name=\"PartCode-cs-802\"> </a></td><td>蘭綠計畫</td></tr><tr><td style=\"white-space:nowrap\">901<a name=\"PartCode-cs-901\"> </a></td><td>多氯聯苯中毒之油症門診患者</td></tr><tr><td style=\"white-space:nowrap\">902<a name=\"PartCode-cs-902\"> </a></td><td>三歲以下兒童就醫</td></tr><tr><td style=\"white-space:nowrap\">903<a name=\"PartCode-cs-903\"> </a></td><td>健保IC卡新生兒</td></tr><tr><td style=\"white-space:nowrap\">904<a name=\"PartCode-cs-904\"> </a></td><td>代辦愛滋病案件</td></tr><tr><td style=\"white-space:nowrap\">905<a name=\"PartCode-cs-905\"> </a></td><td>三聚氰胺污染奶製品案</td></tr><tr><td style=\"white-space:nowrap\">906<a name=\"PartCode-cs-906\"> </a></td><td>內政部役政署補助替代役役男全民健康保險自行負擔醫療費用</td></tr><tr><td style=\"white-space:nowrap\">907<a name=\"PartCode-cs-907\"> </a></td><td>原住民於非山地離島地區接受戒菸服務</td></tr><tr><td style=\"white-space:nowrap\">908<a name=\"PartCode-cs-908\"> </a></td><td>代辦海洋委員會海巡署補助部分負擔</td></tr><tr><td style=\"white-space:nowrap\">909<a name=\"PartCode-cs-909\"> </a></td><td>代辦中央警察大學補助部分負擔</td></tr><tr><td style=\"white-space:nowrap\">910<a name=\"PartCode-cs-910\"> </a></td><td>代辦內政部消防署補助部分負擔</td></tr><tr><td style=\"white-space:nowrap\">911<a name=\"PartCode-cs-911\"> </a></td><td>代辦內政部空勤總隊補助部分負擔</td></tr><tr><td style=\"white-space:nowrap\">912<a name=\"PartCode-cs-912\"> </a></td><td>代辦內政部警政署補助部分負擔</td></tr><tr><td style=\"white-space:nowrap\">913<a name=\"PartCode-cs-913\"> </a></td><td>代辦國防部補助部分負擔</td></tr><tr><td style=\"white-space:nowrap\">914<a name=\"PartCode-cs-914\"> </a></td><td>行政協助法定傳染病通報隔離案件</td></tr><tr><td style=\"white-space:nowrap\">915<a name=\"PartCode-cs-915\"> </a></td><td>代辦內政部移民署補助部分負擔</td></tr><tr><td style=\"white-space:nowrap\">916<a name=\"PartCode-cs-916\"> </a></td><td>長照機構加強型結核病防治計畫免部分負擔</td></tr><tr><td style=\"white-space:nowrap\">Z00<a name=\"PartCode-cs-Z00\"> </a></td><td>醫療院所戒菸服務補助計畫</td></tr><tr><td style=\"white-space:nowrap\">A00<a name=\"PartCode-cs-A00\"> </a></td><td>醫學中心；急診</td></tr><tr><td style=\"white-space:nowrap\">A03<a name=\"PartCode-cs-A03\"> </a></td><td>醫學中心；急診；持身心障礙證明</td></tr><tr><td style=\"white-space:nowrap\">A0F<a name=\"PartCode-cs-A0F\"> </a></td><td>醫學中心；急診；中低收入戶</td></tr><tr><td style=\"white-space:nowrap\">A12<a name=\"PartCode-cs-A12\"> </a></td><td>醫學中心；一般門診</td></tr><tr><td style=\"white-space:nowrap\">A13<a name=\"PartCode-cs-A13\"> </a></td><td>醫學中心；一般門診；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">A14<a name=\"PartCode-cs-A14\"> </a></td><td>醫學中心；一般門診僅持藥單</td></tr><tr><td style=\"white-space:nowrap\">A17<a name=\"PartCode-cs-A17\"> </a></td><td>醫學中心；一般門診僅持藥單；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">A1P<a name=\"PartCode-cs-A1P\"> </a></td><td>醫學中心；一般門診僅持藥單；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">A20<a name=\"PartCode-cs-A20\"> </a></td><td>醫學中心；一般門診加復健</td></tr><tr><td style=\"white-space:nowrap\">A23<a name=\"PartCode-cs-A23\"> </a></td><td>醫學中心；一般門診加復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">A24<a name=\"PartCode-cs-A24\"> </a></td><td>醫學中心；一般門診加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">A27<a name=\"PartCode-cs-A27\"> </a></td><td>醫學中心；一般門診加藥品或復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">A2P<a name=\"PartCode-cs-A2P\"> </a></td><td>醫學中心；一般門診加藥品或復健；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">A30<a name=\"PartCode-cs-A30\"> </a></td><td>醫學中心；轉診（轉入之院所適用）或加復健</td></tr><tr><td style=\"white-space:nowrap\">A31<a name=\"PartCode-cs-A31\"> </a></td><td>醫學中心；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診</td></tr><tr><td style=\"white-space:nowrap\">A33<a name=\"PartCode-cs-A33\"> </a></td><td>醫學中心；轉診（轉入之院所適用）或加復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">A34<a name=\"PartCode-cs-A34\"> </a></td><td>醫學中心；轉診（轉入之院所適用）加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">A37<a name=\"PartCode-cs-A37\"> </a></td><td>醫學中心；轉診（轉入之院所適用）加藥品或復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">A3P<a name=\"PartCode-cs-A3P\"> </a></td><td>醫學中心；轉診（轉入之院所適用）加藥品或復健；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">A40<a name=\"PartCode-cs-A40\"> </a></td><td>醫學中心；住院出院或門、急診手術後首次之回診或復健</td></tr><tr><td style=\"white-space:nowrap\">A43<a name=\"PartCode-cs-A43\"> </a></td><td>醫學中心；住院出院或門、急診手術後首次之回診或復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">A44<a name=\"PartCode-cs-A44\"> </a></td><td>醫學中心；住院出院或門、急診手術後首次之回診加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">A47<a name=\"PartCode-cs-A47\"> </a></td><td>醫學中心；住院出院或門、急診手術後首次之回診加藥品或復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">A4P<a name=\"PartCode-cs-A4P\"> </a></td><td>醫學中心；住院出院或門、急診手術後首次之回診加藥品或復健；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">B00<a name=\"PartCode-cs-B00\"> </a></td><td>區域醫院；急診</td></tr><tr><td style=\"white-space:nowrap\">B03<a name=\"PartCode-cs-B03\"> </a></td><td>區域醫院；急診；持身心障礙證明</td></tr><tr><td style=\"white-space:nowrap\">B0F<a name=\"PartCode-cs-B0F\"> </a></td><td>區域醫院；急診；中低收入戶</td></tr><tr><td style=\"white-space:nowrap\">B12<a name=\"PartCode-cs-B12\"> </a></td><td>區域醫院；一般門診</td></tr><tr><td style=\"white-space:nowrap\">B13<a name=\"PartCode-cs-B13\"> </a></td><td>區域醫院；一般門診；持身心障礙證明；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">B14<a name=\"PartCode-cs-B14\"> </a></td><td>區域醫院；一般門診僅持藥單</td></tr><tr><td style=\"white-space:nowrap\">B17<a name=\"PartCode-cs-B17\"> </a></td><td>區域醫院；一般門診僅持藥單；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">B1P<a name=\"PartCode-cs-B1P\"> </a></td><td>區域醫院；一般門診僅持藥單；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">B20<a name=\"PartCode-cs-B20\"> </a></td><td>區域醫院；一般門診加復健</td></tr><tr><td style=\"white-space:nowrap\">B23<a name=\"PartCode-cs-B23\"> </a></td><td>區域醫院；一般門診加復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">B24<a name=\"PartCode-cs-B24\"> </a></td><td>區域醫院；一般門診加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">B27<a name=\"PartCode-cs-B27\"> </a></td><td>區域醫院；一般門診加藥品或復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">B2P<a name=\"PartCode-cs-B2P\"> </a></td><td>區域醫院；一般門診加藥品或復健；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">B30<a name=\"PartCode-cs-B30\"> </a></td><td>區域醫院；轉診（轉入之院所適用）或加復健</td></tr><tr><td style=\"white-space:nowrap\">B31<a name=\"PartCode-cs-B31\"> </a></td><td>區域醫院；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診</td></tr><tr><td style=\"white-space:nowrap\">B33<a name=\"PartCode-cs-B33\"> </a></td><td>區域醫院；轉診（轉入之院所適用）或加復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">B34<a name=\"PartCode-cs-B34\"> </a></td><td>區域醫院；轉診（轉入之院所適用）加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">B37<a name=\"PartCode-cs-B37\"> </a></td><td>區域醫院；轉診（轉入之院所適用）加藥品或復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">B3P<a name=\"PartCode-cs-B3P\"> </a></td><td>區域醫院；轉診（轉入之院所適用）加藥品或復健；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">B40<a name=\"PartCode-cs-B40\"> </a></td><td>區域醫院；住院出院或門、急診手術後首次之回診或復健</td></tr><tr><td style=\"white-space:nowrap\">B43<a name=\"PartCode-cs-B43\"> </a></td><td>區域醫院；住院出院或門、急診手術後首次之回診或復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">B44<a name=\"PartCode-cs-B44\"> </a></td><td>區域醫院；住院出院或門、急診手術後首次之回診加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">B47<a name=\"PartCode-cs-B47\"> </a></td><td>區域醫院；住院出院或門、急診手術後首次之回診加藥品或復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">B4P<a name=\"PartCode-cs-B4P\"> </a></td><td>區域醫院；住院出院或門、急診手術後首次之回診加藥品或復健；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">C00<a name=\"PartCode-cs-C00\"> </a></td><td>地區醫院；急診</td></tr><tr><td style=\"white-space:nowrap\">C12<a name=\"PartCode-cs-C12\"> </a></td><td>地區醫院；一般門診</td></tr><tr><td style=\"white-space:nowrap\">C13<a name=\"PartCode-cs-C13\"> </a></td><td>地區醫院；一般門診；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">C14<a name=\"PartCode-cs-C14\"> </a></td><td>地區醫院；一般門診僅持藥單</td></tr><tr><td style=\"white-space:nowrap\">C17<a name=\"PartCode-cs-C17\"> </a></td><td>地區醫院；一般門診僅持藥單；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">C1P<a name=\"PartCode-cs-C1P\"> </a></td><td>地區醫院；一般門診僅持藥單；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">C20<a name=\"PartCode-cs-C20\"> </a></td><td>地區醫院；一般門診加復健</td></tr><tr><td style=\"white-space:nowrap\">C23<a name=\"PartCode-cs-C23\"> </a></td><td>地區醫院；一般門診加復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">C24<a name=\"PartCode-cs-C24\"> </a></td><td>地區醫院；一般門診加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">C27<a name=\"PartCode-cs-C27\"> </a></td><td>地區醫院；一般門診加藥品或復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">C2P<a name=\"PartCode-cs-C2P\"> </a></td><td>地區醫院；一般門診加藥品或復健；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">C30<a name=\"PartCode-cs-C30\"> </a></td><td>地區醫院；轉診（轉入之院所適用）或加復健</td></tr><tr><td style=\"white-space:nowrap\">C31<a name=\"PartCode-cs-C31\"> </a></td><td>地區醫院；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診</td></tr><tr><td style=\"white-space:nowrap\">C33<a name=\"PartCode-cs-C33\"> </a></td><td>地區醫院；轉診（轉入之院所適用）或加復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">C34<a name=\"PartCode-cs-C34\"> </a></td><td>地區醫院；轉診（轉入之院所適用）加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">C37<a name=\"PartCode-cs-C37\"> </a></td><td>地區醫院；轉診（轉入之院所適用）加藥品或復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">C3P<a name=\"PartCode-cs-C3P\"> </a></td><td>地區醫院；轉診（轉入之院所適用）加藥品或復健；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">C40<a name=\"PartCode-cs-C40\"> </a></td><td>地區醫院；住院出院或門、急診手術後首次之回診或復健</td></tr><tr><td style=\"white-space:nowrap\">C43<a name=\"PartCode-cs-C43\"> </a></td><td>地區醫院；住院出院或門、急診手術後首次之回診或復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">C44<a name=\"PartCode-cs-C44\"> </a></td><td>地區醫院；住院出院或門、急診手術後首次之回診加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">C47<a name=\"PartCode-cs-C47\"> </a></td><td>地區醫院；住院出院或門、急診手術後首次之回診加藥品或復健；持身心障礙證明或參加試辦計畫補助者</td></tr><tr><td style=\"white-space:nowrap\">C4P<a name=\"PartCode-cs-C4P\"> </a></td><td>地區醫院；住院出院或門、急診手術後首次之回診加藥品或復健；中低收入註記</td></tr><tr><td style=\"white-space:nowrap\">D00<a name=\"PartCode-cs-D00\"> </a></td><td>基層院所；急診</td></tr><tr><td style=\"white-space:nowrap\">D12<a name=\"PartCode-cs-D12\"> </a></td><td>基層院所；一般門診</td></tr><tr><td style=\"white-space:nowrap\">D14<a name=\"PartCode-cs-D14\"> </a></td><td>基層院所；一般門診僅持藥單</td></tr><tr><td style=\"white-space:nowrap\">D20<a name=\"PartCode-cs-D20\"> </a></td><td>基層院所；一般門診加復健</td></tr><tr><td style=\"white-space:nowrap\">D24<a name=\"PartCode-cs-D24\"> </a></td><td>基層院所；一般門診加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">D30<a name=\"PartCode-cs-D30\"> </a></td><td>基層院所；轉診（轉入之院所適用）、藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">D31<a name=\"PartCode-cs-D31\"> </a></td><td>基層院所；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診</td></tr><tr><td style=\"white-space:nowrap\">D34<a name=\"PartCode-cs-D34\"> </a></td><td>基層院所；轉診（轉入之院所適用）加藥品或復健</td></tr><tr><td style=\"white-space:nowrap\">E00<a name=\"PartCode-cs-E00\"> </a></td><td>醫學中心；急診</td></tr><tr><td style=\"white-space:nowrap\">E10<a name=\"PartCode-cs-E10\"> </a></td><td>醫學中心；一般門診</td></tr><tr><td style=\"white-space:nowrap\">E13<a name=\"PartCode-cs-E13\"> </a></td><td>醫學中心；一般門診；持身心障礙證明；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">E20<a name=\"PartCode-cs-E20\"> </a></td><td>醫學中心；高利用率者</td></tr><tr><td style=\"white-space:nowrap\">E23<a name=\"PartCode-cs-E23\"> </a></td><td>醫學中心；高利用率者</td></tr><tr><td style=\"white-space:nowrap\">E30<a name=\"PartCode-cs-E30\"> </a></td><td>醫學中心；轉診（轉入院所適用）</td></tr><tr><td style=\"white-space:nowrap\">E31<a name=\"PartCode-cs-E31\"> </a></td><td>醫學中心；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診</td></tr><tr><td style=\"white-space:nowrap\">F00<a name=\"PartCode-cs-F00\"> </a></td><td>區域醫院；急診</td></tr><tr><td style=\"white-space:nowrap\">F10<a name=\"PartCode-cs-F10\"> </a></td><td>區域醫院；一般門診</td></tr><tr><td style=\"white-space:nowrap\">F13<a name=\"PartCode-cs-F13\"> </a></td><td>區域醫院；一般門診；持身心障礙證明；收容對象醫療服務計畫之矯正機關內門診</td></tr><tr><td style=\"white-space:nowrap\">F20<a name=\"PartCode-cs-F20\"> </a></td><td>區域醫院；高利用率者</td></tr><tr><td style=\"white-space:nowrap\">F23<a name=\"PartCode-cs-F23\"> </a></td><td>區域醫院；高利用率者</td></tr><tr><td style=\"white-space:nowrap\">F30<a name=\"PartCode-cs-F30\"> </a></td><td>區域醫院；轉診（轉入院所適用）</td></tr><tr><td style=\"white-space:nowrap\">F31<a name=\"PartCode-cs-F31\"> </a></td><td>區域醫院；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診</td></tr><tr><td style=\"white-space:nowrap\">G00<a name=\"PartCode-cs-G00\"> </a></td><td>地區醫院；急診</td></tr><tr><td style=\"white-space:nowrap\">G10<a name=\"PartCode-cs-G10\"> </a></td><td>地區醫院；一般門診</td></tr><tr><td style=\"white-space:nowrap\">G30<a name=\"PartCode-cs-G30\"> </a></td><td>地區醫院；轉診（轉入院所適用）</td></tr><tr><td style=\"white-space:nowrap\">G31<a name=\"PartCode-cs-G31\"> </a></td><td>地區醫院；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診</td></tr><tr><td style=\"white-space:nowrap\">H00<a name=\"PartCode-cs-H00\"> </a></td><td>基層院所；急診</td></tr><tr><td style=\"white-space:nowrap\">H10<a name=\"PartCode-cs-H10\"> </a></td><td>基層院所；一般門診</td></tr><tr><td style=\"white-space:nowrap\">H30<a name=\"PartCode-cs-H30\"> </a></td><td>基層院所；轉診（轉入院所適用）</td></tr><tr><td style=\"white-space:nowrap\">H31<a name=\"PartCode-cs-H31\"> </a></td><td>基層院所；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診</td></tr><tr><td style=\"white-space:nowrap\">K00<a name=\"PartCode-cs-K00\"> </a></td><td>居家照護，應自行負擔百分之五</td></tr><tr><td style=\"white-space:nowrap\">K20<a name=\"PartCode-cs-K20\"> </a></td><td>居家照護且開立藥品</td></tr><tr><td style=\"white-space:nowrap\">L00<a name=\"PartCode-cs-L00\"> </a></td><td>精神社區復健，應自行負擔百分之五</td></tr><tr><td style=\"white-space:nowrap\">L20<a name=\"PartCode-cs-L20\"> </a></td><td>精神社區復健且開立藥品</td></tr><tr><td style=\"white-space:nowrap\">U00<a name=\"PartCode-cs-U00\"> </a></td><td>週日及國定假日輕急症中心（UCC）試辦計畫</td></tr></table></div>"
+  },
+  "url" : "https://nhicore.nhi.gov.tw/empd/CodeSystem/PartCode-cs",
+  "version" : "0.2.3",
+  "name" : "PartCodeCodeSystem",
+  "title" : "部分負擔代碼",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2023-10-30",
+  "publisher" : "衛生福利部中央健康保險署",
+  "contact" : [{
+    "name" : "衛生福利部中央健康保險署",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.nhi.gov.tw"
+    }]
+  }],
+  "description" : "用於表示部分負擔代碼。第一碼為醫療院所層級：西醫 A（醫學中心）B（區域醫院）C（地區醫院）D（基層院所）；牙醫 E（醫學中心）F（區域醫院）G（地區醫院）H（基層院所）；中醫 N（醫學中心）Q（區域醫院）R（地區醫院）S（基層院所）",
+  "copyright" : "衛生福利部",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 135,
+  "concept" : [{
+    "code" : "001",
+    "display" : "重大傷病"
+  },
+  {
+    "code" : "002",
+    "display" : "分娩"
+  },
+  {
+    "code" : "003",
+    "display" : "合於社會救助法規定之低收入戶之保險對象"
+  },
+  {
+    "code" : "004",
+    "display" : "榮民、榮民遺眷之家戶代表"
+  },
+  {
+    "code" : "005",
+    "display" : "經登記列管結核病患至公告指定之醫療院所就醫者"
+  },
+  {
+    "code" : "006",
+    "display" : "勞工保險被保險人因職業傷害或職業病門診者"
+  },
+  {
+    "code" : "007",
+    "display" : "山地離島地區之就醫"
+  },
+  {
+    "code" : "008",
+    "display" : "經離島醫院診所轉診至台灣本島門診及急診就醫者"
+  },
+  {
+    "code" : "009",
+    "display" : "其他規定免部分負擔者"
+  },
+  {
+    "code" : "012",
+    "display" : "手術當次移植器官"
+  },
+  {
+    "code" : "013",
+    "display" : "手術當次移植器官"
+  },
+  {
+    "code" : "801",
+    "display" : "HMO巡迴醫療"
+  },
+  {
+    "code" : "802",
+    "display" : "蘭綠計畫"
+  },
+  {
+    "code" : "901",
+    "display" : "多氯聯苯中毒之油症門診患者"
+  },
+  {
+    "code" : "902",
+    "display" : "三歲以下兒童就醫"
+  },
+  {
+    "code" : "903",
+    "display" : "健保IC卡新生兒"
+  },
+  {
+    "code" : "904",
+    "display" : "代辦愛滋病案件"
+  },
+  {
+    "code" : "905",
+    "display" : "三聚氰胺污染奶製品案"
+  },
+  {
+    "code" : "906",
+    "display" : "內政部役政署補助替代役役男全民健康保險自行負擔醫療費用"
+  },
+  {
+    "code" : "907",
+    "display" : "原住民於非山地離島地區接受戒菸服務"
+  },
+  {
+    "code" : "908",
+    "display" : "代辦海洋委員會海巡署補助部分負擔"
+  },
+  {
+    "code" : "909",
+    "display" : "代辦中央警察大學補助部分負擔"
+  },
+  {
+    "code" : "910",
+    "display" : "代辦內政部消防署補助部分負擔"
+  },
+  {
+    "code" : "911",
+    "display" : "代辦內政部空勤總隊補助部分負擔"
+  },
+  {
+    "code" : "912",
+    "display" : "代辦內政部警政署補助部分負擔"
+  },
+  {
+    "code" : "913",
+    "display" : "代辦國防部補助部分負擔"
+  },
+  {
+    "code" : "914",
+    "display" : "行政協助法定傳染病通報隔離案件"
+  },
+  {
+    "code" : "915",
+    "display" : "代辦內政部移民署補助部分負擔"
+  },
+  {
+    "code" : "916",
+    "display" : "長照機構加強型結核病防治計畫免部分負擔"
+  },
+  {
+    "code" : "Z00",
+    "display" : "醫療院所戒菸服務補助計畫"
+  },
+  {
+    "code" : "A00",
+    "display" : "醫學中心；急診"
+  },
+  {
+    "code" : "A03",
+    "display" : "醫學中心；急診；持身心障礙證明"
+  },
+  {
+    "code" : "A0F",
+    "display" : "醫學中心；急診；中低收入戶"
+  },
+  {
+    "code" : "A12",
+    "display" : "醫學中心；一般門診"
+  },
+  {
+    "code" : "A13",
+    "display" : "醫學中心；一般門診；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "A14",
+    "display" : "醫學中心；一般門診僅持藥單"
+  },
+  {
+    "code" : "A17",
+    "display" : "醫學中心；一般門診僅持藥單；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "A1P",
+    "display" : "醫學中心；一般門診僅持藥單；中低收入註記"
+  },
+  {
+    "code" : "A20",
+    "display" : "醫學中心；一般門診加復健"
+  },
+  {
+    "code" : "A23",
+    "display" : "醫學中心；一般門診加復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "A24",
+    "display" : "醫學中心；一般門診加藥品或復健"
+  },
+  {
+    "code" : "A27",
+    "display" : "醫學中心；一般門診加藥品或復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "A2P",
+    "display" : "醫學中心；一般門診加藥品或復健；中低收入註記"
+  },
+  {
+    "code" : "A30",
+    "display" : "醫學中心；轉診（轉入之院所適用）或加復健"
+  },
+  {
+    "code" : "A31",
+    "display" : "醫學中心；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診"
+  },
+  {
+    "code" : "A33",
+    "display" : "醫學中心；轉診（轉入之院所適用）或加復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "A34",
+    "display" : "醫學中心；轉診（轉入之院所適用）加藥品或復健"
+  },
+  {
+    "code" : "A37",
+    "display" : "醫學中心；轉診（轉入之院所適用）加藥品或復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "A3P",
+    "display" : "醫學中心；轉診（轉入之院所適用）加藥品或復健；中低收入註記"
+  },
+  {
+    "code" : "A40",
+    "display" : "醫學中心；住院出院或門、急診手術後首次之回診或復健"
+  },
+  {
+    "code" : "A43",
+    "display" : "醫學中心；住院出院或門、急診手術後首次之回診或復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "A44",
+    "display" : "醫學中心；住院出院或門、急診手術後首次之回診加藥品或復健"
+  },
+  {
+    "code" : "A47",
+    "display" : "醫學中心；住院出院或門、急診手術後首次之回診加藥品或復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "A4P",
+    "display" : "醫學中心；住院出院或門、急診手術後首次之回診加藥品或復健；中低收入註記"
+  },
+  {
+    "code" : "B00",
+    "display" : "區域醫院；急診"
+  },
+  {
+    "code" : "B03",
+    "display" : "區域醫院；急診；持身心障礙證明"
+  },
+  {
+    "code" : "B0F",
+    "display" : "區域醫院；急診；中低收入戶"
+  },
+  {
+    "code" : "B12",
+    "display" : "區域醫院；一般門診"
+  },
+  {
+    "code" : "B13",
+    "display" : "區域醫院；一般門診；持身心障礙證明；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "B14",
+    "display" : "區域醫院；一般門診僅持藥單"
+  },
+  {
+    "code" : "B17",
+    "display" : "區域醫院；一般門診僅持藥單；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "B1P",
+    "display" : "區域醫院；一般門診僅持藥單；中低收入註記"
+  },
+  {
+    "code" : "B20",
+    "display" : "區域醫院；一般門診加復健"
+  },
+  {
+    "code" : "B23",
+    "display" : "區域醫院；一般門診加復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "B24",
+    "display" : "區域醫院；一般門診加藥品或復健"
+  },
+  {
+    "code" : "B27",
+    "display" : "區域醫院；一般門診加藥品或復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "B2P",
+    "display" : "區域醫院；一般門診加藥品或復健；中低收入註記"
+  },
+  {
+    "code" : "B30",
+    "display" : "區域醫院；轉診（轉入之院所適用）或加復健"
+  },
+  {
+    "code" : "B31",
+    "display" : "區域醫院；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診"
+  },
+  {
+    "code" : "B33",
+    "display" : "區域醫院；轉診（轉入之院所適用）或加復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "B34",
+    "display" : "區域醫院；轉診（轉入之院所適用）加藥品或復健"
+  },
+  {
+    "code" : "B37",
+    "display" : "區域醫院；轉診（轉入之院所適用）加藥品或復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "B3P",
+    "display" : "區域醫院；轉診（轉入之院所適用）加藥品或復健；中低收入註記"
+  },
+  {
+    "code" : "B40",
+    "display" : "區域醫院；住院出院或門、急診手術後首次之回診或復健"
+  },
+  {
+    "code" : "B43",
+    "display" : "區域醫院；住院出院或門、急診手術後首次之回診或復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "B44",
+    "display" : "區域醫院；住院出院或門、急診手術後首次之回診加藥品或復健"
+  },
+  {
+    "code" : "B47",
+    "display" : "區域醫院；住院出院或門、急診手術後首次之回診加藥品或復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "B4P",
+    "display" : "區域醫院；住院出院或門、急診手術後首次之回診加藥品或復健；中低收入註記"
+  },
+  {
+    "code" : "C00",
+    "display" : "地區醫院；急診"
+  },
+  {
+    "code" : "C12",
+    "display" : "地區醫院；一般門診"
+  },
+  {
+    "code" : "C13",
+    "display" : "地區醫院；一般門診；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "C14",
+    "display" : "地區醫院；一般門診僅持藥單"
+  },
+  {
+    "code" : "C17",
+    "display" : "地區醫院；一般門診僅持藥單；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "C1P",
+    "display" : "地區醫院；一般門診僅持藥單；中低收入註記"
+  },
+  {
+    "code" : "C20",
+    "display" : "地區醫院；一般門診加復健"
+  },
+  {
+    "code" : "C23",
+    "display" : "地區醫院；一般門診加復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "C24",
+    "display" : "地區醫院；一般門診加藥品或復健"
+  },
+  {
+    "code" : "C27",
+    "display" : "地區醫院；一般門診加藥品或復健；持身心障礙證明或參加試辦計畫補助者；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "C2P",
+    "display" : "地區醫院；一般門診加藥品或復健；中低收入註記"
+  },
+  {
+    "code" : "C30",
+    "display" : "地區醫院；轉診（轉入之院所適用）或加復健"
+  },
+  {
+    "code" : "C31",
+    "display" : "地區醫院；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診"
+  },
+  {
+    "code" : "C33",
+    "display" : "地區醫院；轉診（轉入之院所適用）或加復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "C34",
+    "display" : "地區醫院；轉診（轉入之院所適用）加藥品或復健"
+  },
+  {
+    "code" : "C37",
+    "display" : "地區醫院；轉診（轉入之院所適用）加藥品或復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "C3P",
+    "display" : "地區醫院；轉診（轉入之院所適用）加藥品或復健；中低收入註記"
+  },
+  {
+    "code" : "C40",
+    "display" : "地區醫院；住院出院或門、急診手術後首次之回診或復健"
+  },
+  {
+    "code" : "C43",
+    "display" : "地區醫院；住院出院或門、急診手術後首次之回診或復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "C44",
+    "display" : "地區醫院；住院出院或門、急診手術後首次之回診加藥品或復健"
+  },
+  {
+    "code" : "C47",
+    "display" : "地區醫院；住院出院或門、急診手術後首次之回診加藥品或復健；持身心障礙證明或參加試辦計畫補助者"
+  },
+  {
+    "code" : "C4P",
+    "display" : "地區醫院；住院出院或門、急診手術後首次之回診加藥品或復健；中低收入註記"
+  },
+  {
+    "code" : "D00",
+    "display" : "基層院所；急診"
+  },
+  {
+    "code" : "D12",
+    "display" : "基層院所；一般門診"
+  },
+  {
+    "code" : "D14",
+    "display" : "基層院所；一般門診僅持藥單"
+  },
+  {
+    "code" : "D20",
+    "display" : "基層院所；一般門診加復健"
+  },
+  {
+    "code" : "D24",
+    "display" : "基層院所；一般門診加藥品或復健"
+  },
+  {
+    "code" : "D30",
+    "display" : "基層院所；轉診（轉入之院所適用）、藥品或復健"
+  },
+  {
+    "code" : "D31",
+    "display" : "基層院所；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診"
+  },
+  {
+    "code" : "D34",
+    "display" : "基層院所；轉診（轉入之院所適用）加藥品或復健"
+  },
+  {
+    "code" : "E00",
+    "display" : "醫學中心；急診"
+  },
+  {
+    "code" : "E10",
+    "display" : "醫學中心；一般門診"
+  },
+  {
+    "code" : "E13",
+    "display" : "醫學中心；一般門診；持身心障礙證明；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "E20",
+    "display" : "醫學中心；高利用率者"
+  },
+  {
+    "code" : "E23",
+    "display" : "醫學中心；高利用率者"
+  },
+  {
+    "code" : "E30",
+    "display" : "醫學中心；轉診（轉入院所適用）"
+  },
+  {
+    "code" : "E31",
+    "display" : "醫學中心；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診"
+  },
+  {
+    "code" : "F00",
+    "display" : "區域醫院；急診"
+  },
+  {
+    "code" : "F10",
+    "display" : "區域醫院；一般門診"
+  },
+  {
+    "code" : "F13",
+    "display" : "區域醫院；一般門診；持身心障礙證明；收容對象醫療服務計畫之矯正機關內門診"
+  },
+  {
+    "code" : "F20",
+    "display" : "區域醫院；高利用率者"
+  },
+  {
+    "code" : "F23",
+    "display" : "區域醫院；高利用率者"
+  },
+  {
+    "code" : "F30",
+    "display" : "區域醫院；轉診（轉入院所適用）"
+  },
+  {
+    "code" : "F31",
+    "display" : "區域醫院；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診"
+  },
+  {
+    "code" : "G00",
+    "display" : "地區醫院；急診"
+  },
+  {
+    "code" : "G10",
+    "display" : "地區醫院；一般門診"
+  },
+  {
+    "code" : "G30",
+    "display" : "地區醫院；轉診（轉入院所適用）"
+  },
+  {
+    "code" : "G31",
+    "display" : "地區醫院；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診"
+  },
+  {
+    "code" : "H00",
+    "display" : "基層院所；急診"
+  },
+  {
+    "code" : "H10",
+    "display" : "基層院所；一般門診"
+  },
+  {
+    "code" : "H30",
+    "display" : "基層院所；轉診（轉入院所適用）"
+  },
+  {
+    "code" : "H31",
+    "display" : "基層院所；轉診傷病經醫師認定須繼續門診診療，轉診就醫一個月內未逾四次之回診"
+  },
+  {
+    "code" : "K00",
+    "display" : "居家照護，應自行負擔百分之五"
+  },
+  {
+    "code" : "K20",
+    "display" : "居家照護且開立藥品"
+  },
+  {
+    "code" : "L00",
+    "display" : "精神社區復健，應自行負擔百分之五"
+  },
+  {
+    "code" : "L20",
+    "display" : "精神社區復健且開立藥品"
+  },
+  {
+    "code" : "U00",
+    "display" : "週日及國定假日輕急症中心（UCC）試辦計畫"
+  }]
+}

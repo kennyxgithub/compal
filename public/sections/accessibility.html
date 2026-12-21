@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="醫療相關公開資訊，查閱院所服務、醫療編碼、醫材藥事、指標、招標、財報、網站無障礙及新聞。">
+  <title>無障礙網頁｜醫療相關公開資訊</title>
+  <link rel="stylesheet" href="../assets/guide.css?v=1ca3ce9b226f">
+  <link rel="stylesheet" href="../assets/open-data.css?v=9c4dbe9f1f80">
+  <script defer src="../assets/open-data.js" data-open-data-script></script>
+  <link rel="stylesheet" href="../assets/dot-field.css?v=d245a863cb65">
+  <script defer src="../assets/dot-field.js?v=e7aea5e6a07a"></script>
+</head>
+<body>
+  <canvas class="dot-field" aria-hidden="true"></canvas>
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header class="masthead"><div class="wrap masthead-inner">
+    <a class="brand" href="../index.html">醫療相關公開資訊</a>
+    <nav class="site-nav" aria-label="公開資訊分類"><a href="../sections/services.html">院所服務</a><a href="../sections/codes.html">醫療編碼</a><a href="../sections/supplies.html">醫材、藥事</a><a href="../sections/indicators.html">公開指標</a><a href="../sections/procurement.html">公開招標</a><a href="../sections/finance.html">公開財報</a><a href="../sections/accessibility.html" aria-current="page">無障礙網頁</a><a href="../sections/media.html">新聞媒體</a></nav>
+  </div></header>
+  <main id="main">
+  <div class="hero hero-section"><div class="wrap hero-inner">
+    <a class="breadcrumb" href="../index.html">醫療相關公開資訊首頁</a>
+    <h1>無障礙網頁</h1><p>查詢各院公開網站的無障礙標章、適用範圍與檢測日期。</p>
+  </div></div>
+  <div class="wrap content">
+    <details class="panel directory" id="dataset-directory" open>
+      <summary>選擇資料集 · 1 個資料集與資源</summary>
+      <div class="directory-tools" id="directory-tools" hidden>
+        <label class="field field-wide">搜尋資料集<input type="search" id="directory-input" placeholder="輸入資料集名稱、年份或來源機關"></label>
+        <span id="directory-status" role="status"></span>
+      </div>
+      <div class="directory-groups"><details data-dataset-group open><summary>網站標章</summary><ul><li><a data-dataset="badges" href="?dataset=badges">醫院網站無障礙標章</a><small>155 筆</small></li></ul></details></div>
+    </details>
+    <section class="panel" aria-labelledby="dataset-title">
+      <h2 id="dataset-title" tabindex="-1">醫院網站無障礙標章</h2>
+      <div class="dataset-info" id="dataset-meta"></div>
+      <ul class="downloads" id="dataset-downloads"></ul>
+      <form class="filters" id="filters" hidden>
+        <label class="field field-wide">搜尋資料列<input type="search" id="query" placeholder="以空格分隔多個關鍵字" autocomplete="off"></label>
+        <div class="filters" id="dataset-fields"></div>
+        <button class="button button-primary" type="submit">查詢</button>
+        <button class="button" type="button" id="reset-query">清除</button>
+      </form>
+      <p class="result-line" id="results-status" role="status"></p>
+      <div class="table-region" id="table-region" tabindex="0" role="region" aria-label="資料查詢結果" hidden>
+        <table id="results-table" aria-labelledby="dataset-title"><thead><tr></tr></thead><tbody></tbody></table>
+      </div>
+      <div class="table-actions" id="table-actions" hidden>
+        <button class="button" type="button" id="page-prev" disabled>上一頁</button>
+        <span class="page-number" id="page-number"></span>
+        <button class="button" type="button" id="page-next" disabled>下一頁</button>
+        <button class="button" type="button" id="export-csv" disabled>下載查詢 CSV</button>
+        <span id="export-status" role="status"></span>
+      </div>
+      <noscript><p>下表顯示資料預覽。啟用 JavaScript 後，可使用搜尋、篩選、分頁及 CSV 匯出。</p><div class="table-region"><table aria-label="資料預覽"><thead><tr><th scope="col">名稱</th><th scope="col">層級</th><th scope="col">資料範圍</th><th scope="col">檢測日期</th><th scope="col">期限</th><th scope="col">原始連結</th><th scope="col">資料來源</th><th scope="col">來源列</th><th scope="col">機關</th><th scope="col">關聯醫院代號</th><th scope="col">其他欄位</th></tr></thead><tbody><tr><td>三軍總醫院</td><td>AA</td><td>官網</td><td>2025-06-26</td><td>—</td><td>https://www.tsgh.ndmctsgh.edu.tw</td><td>https://data.gov.tw/dataset/8354</td><td>3595</td><td>三軍總醫院</td><td>[&quot;0501110514&quot;]</td><td>—</td></tr><tr><td>三軍總醫院北投分院</td><td>AA</td><td>官網</td><td>2025-08-04</td><td>—</td><td>https://beitou.tsgh.ndmctsgh.edu.tw/</td><td>https://data.gov.tw/dataset/8354</td><td>3356</td><td>三軍總醫院</td><td>[&quot;0501160014&quot;]</td><td>—</td></tr><tr><td>三軍總醫院汀州院區</td><td>AA</td><td>子網站</td><td>2025-07-25</td><td>—</td><td>https://wwwn.tsgh.ndmctsgh.edu.tw/</td><td>https://data.gov.tw/dataset/8354</td><td>3384</td><td>三軍總醫院</td><td>[&quot;0501110514&quot;]</td><td>—</td></tr><tr><td>三軍總醫院松山分院</td><td>AA</td><td>官網</td><td>2025-07-28</td><td>—</td><td>https://songshan.tsgh.ndmctsgh.edu.tw/</td><td>https://data.gov.tw/dataset/8354</td><td>3394</td><td>三軍總醫院</td><td>[&quot;0501010019&quot;]</td><td>—</td></tr></tbody></table></div><ul class="downloads"><li><a href="https://data.gov.tw/dataset/8354">無障礙網頁標章統計</a></li></ul></noscript>
+    </section>
+    <details class="panel section-files"><summary>下載原站公開報表（2 份）</summary><ul class="downloads"><li><a href="../downloads/84/84452755920c92449c74.csv" download="accessibility-sites.csv">無障礙網頁（CSV）</a></li><li><a href="../downloads/49/499e9d48683f1302bf8b.xlsx" download="accessibility-sites.xlsx">無障礙網頁（XLSX）</a></li></ul></details>
+  </div>
+  <script type="application/json" id="static-datasets">{"datasets":[{"id":"badges","title":"醫院網站無障礙標章","columns":["名稱","層級","資料範圍","檢測日期","期限","原始連結","資料來源","來源列","機關","關聯醫院代號","其他欄位"],"total":155,"chunks":[155],"filters":[[1,["A","AA","AAA"]],[2,["共用官網","子網站","官網"]]],"note":"依公開標章資料及院方網站比對網址。原表未提供的期限欄保留空白。","date":"2026-10-15","links":[{"label":"無障礙網頁標章統計","url":"https://data.gov.tw/dataset/8354","local":false}],"license":""}],"labels":{"id":"識別碼","code":"代碼","name":"名稱","en":"英文名稱","from":"起日","to":"迄日","detail":"詳細資料","rpid":"RPID","points":"點數","exam":"檢查與檢驗","loinc":"LOINC","relation":"對照關係","mdc":"主要診斷分類","weight":"相對權重","groups":"分類群組","hospital":"院所","hospitalId":"醫事機構代號","hospitalCode":"醫事機構代號","hospitalShort":"院所簡稱","countyCode":"縣市代碼","hospitalIds":"關聯醫院代號","county":"縣市","district":"鄉鎮市區","division":"分區","address":"地址","phone":"電話","status":"狀態","start":"起日","end":"迄日","startDate":"起日","endDate":"迄日","updatedAt":"更新時間","year":"年度","note":"備註","source":"來源","sourceUrl":"資料來源","url":"原始連結","website":"網站","asOf":"資料日期","date":"日期","contract":"特約","schedule":"服務時段","level":"層級","kind":"機構類別","type":"類型","ownership":"權屬","registryStatus":"登記狀態","verification":"查核說明","verificationDate":"查核日期","verificationSource":"查核來源","verificationNote":"查核備註","department":"診療科別","aliases":"別名","activeVerified":"核對為開業","annualRegistryDate":"年度名冊日期","contractStart":"合約起日","badge":"無障礙標章","taxId":"統一編號","buyer":"採購機關","title":"標題","tenderId":"案號","amount":"金額（元）","decisionDate":"決標日期","decisionYear":"決標年度","noticeType":"公告類型","noticeDate":"公告日期","noticeId":"公告代號","category":"類別","scope":"資料範圍","vendors":"廠商","vendorIds":"廠商統編","equipment":"決標品項","unitId":"機關代碼","dateKind":"日期依據","classificationBasis":"分類依據","isCorrection":"更正公告","isIT":"資訊採購","legacy":"歷史資料","itemCount":"品項數","listedItemCount":"收錄品項數","itemSourceNote":"品項來源備註","sourceFile":"原始檔名","linkedNoticeUrl":"對應公告","decisionDateDetail":"決標日備註","buyerScope":"機關範圍","publisher":"媒體","summary":"摘要","subjects":"報導主體","hospitals":"關聯醫院","facilities":"關聯機構","kinds":"報導分類","eventType":"事件類型","href":"網站網址","agency":"機關","testDate":"檢測日期","expiry":"期限","sourceRow":"來源列","reportUrl":"財務報告","linkType":"連結類型","revenue":"收入","cost":"成本","surplus":"醫務結餘","nonOperatingSurplus":"非醫務結餘","unit":"單位","pretaxBalance":"稅前餘絀","afterTaxBalance":"稅後餘絀","metricsUrl":"金額資料來源","fund":"捐款用途","announced":"公告日","donationDate":"捐款日期","indexUrl":"捐款徵信目錄","sourceSha256":"原檔 SHA-256","holiday":"假期","days":"各日服務時段","lead":"主責院所","teamCode":"團隊代碼","teamName":"團隊名稱","leads":"主責資料","groupCode":"群組代碼","groupName":"群組名稱","hotline":"聯絡專線","partners":"合作院所","slot":"服務時段","clinicCode":"診所代碼","clinicName":"診所名稱","valid_to":"效期","match_method":"比對方式","match_url":"比對來源","source_page":"來源頁","brand":"廠牌","model":"型號","age":"機齡","slices":"切數","branchCode":"分區業務組","levelCode":"特約類別代碼","rowId":"列識別碼","fieldStrength":"磁場強度","di":"器材識別碼（DI）","itemCode":"健保特材碼","itemCodes":"健保特材碼","license":"許可證字號","description":"說明","sizeType":"尺寸類型","size":"尺寸","sizeUnit":"尺寸單位","otherSizeUnit":"其他尺寸單位","sterile":"滅菌","preSterile":"預先滅菌","sterileMethod":"滅菌方式","singleUse":"單次使用","reusable":"可重複使用","price":"收費（元）","subcategory":"子類別","period":"期間","sourceId":"來源院所代碼","value":"院所指標值","regionalValue":"分區值","nationalValue":"全國值","numerator":"分子件數","denominator":"分母件數","metricId":"指標代碼","frequency":"更新頻率"}}</script></main>
+  <footer class="site-footer"><div class="wrap">資料整理自 原始來源及公開資訊整理資料。各資料集列出所收錄的日期與原始來源。</div></footer>
+</body>
+</html>

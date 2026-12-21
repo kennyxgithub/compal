@@ -1,0 +1,15 @@
+.dot-field {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(110, 120, 145, .16) 1px, transparent 1.6px) 0 0 / 26px 26px;
+}
+
+.dot-field.is-rendering { background: none; }
+
+@media print, (forced-colors: active) {
+  .dot-field { display: none; }
+}
