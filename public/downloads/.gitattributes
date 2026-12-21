@@ -1,0 +1,4 @@
+# Original downloads must survive Git checkout without newline conversion.
+* -text -diff
+index.json text eol=lf diff
+.gitattributes text eol=lf diff
