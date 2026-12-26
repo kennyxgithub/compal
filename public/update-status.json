@@ -1,21 +1,21 @@
 {
-  "checkedDate": "2026-12-26",
-  "checkedAt": "2026-12-26T06:22:06+08:00",
-  "latestPublishedDataDate": "2026-12-26",
-  "datasetCount": 1011,
-  "rowCount": 19745289,
-  "distinctOriginalArchives": 761,
-  "siteBytes": 632473185,
+  "checkedDate": "2026-12-27",
+  "checkedAt": "2026-12-27T06:20:05+08:00",
+  "latestPublishedDataDate": "2026-12-27",
+  "datasetCount": 1013,
+  "rowCount": 19745606,
+  "distinctOriginalArchives": 764,
+  "siteBytes": 632892344,
   "result": "已核對官方來源並發布通過驗證的版本；待重試來源列於下方。",
   "checks": {
     "governmentCatalogsChecked": 321,
     "newCatalogCandidates": 0,
-    "uniqueSourceUrls": 830,
+    "uniqueSourceUrls": 839,
     "sourceFetchStates": {
-      "same": 620,
-      "error": 15,
-      "candidate": 183,
-      "announcement": 9,
+      "same": 627,
+      "error": 14,
+      "candidate": 181,
+      "announcement": 14,
       "known_archive": 3
     },
     "medicalClaimPdfSources": 135,
@@ -75,27 +75,7 @@
         ],
         "state": "verified",
         "sha256": "e0c5f3a0b96d778cccc8ff8420764d03f876d52c30a88862549e305b583a3ab0",
-        "officialRows": 37522,
-        "matchedHospitalCodes": 466,
-        "matchedFacilityCodes": 37023,
-        "newInstitutionCodes": [
-          "3501203795",
-          "3535041852",
-          "3535041861",
-          "3803270727",
-          "5903090590",
-          "5931026957",
-          "7401181447",
-          "7440030078"
-        ],
-        "changedInstitutionCount": 8,
-        "changedFields": {
-          "終止合約或歇業日期": 4,
-          "電話號碼": 3,
-          "機構地址": 1
-        },
-        "hospitalChanges": [],
-        "date": "2026-12-25"
+        "reason": "原始名冊 SHA-256 已核對"
       },
       {
         "source": "https://www-api.moda.gov.tw/OpenData/Files/8855",
@@ -113,13 +93,18 @@
           "service-project"
         ],
         "state": "pending",
-        "error": "今日健保署名冊再確認豐安醫院於2026-12-17終止合約或歇業。衛福部醫事查詢須輸入驗證碼，開業登記仍待主管機關核實。",
+        "error": "今日健保署名冊 SHA-256 再核對豐安醫院於2026-12-17終止合約或歇業。衛福部醫事機構查詢頁HTTP 200，仍須輸入圖形驗證碼，開業登記待主管機關核實。",
         "institution": {
           "id": "1536010046",
           "name": "豐安醫院",
           "county": "臺中市",
           "contractEnded": "2026-12-17",
           "registration": "pending"
+        },
+        "queryPageReceipt": {
+          "http": 200,
+          "sha256": "dbce1e9391c0e2310d4c325a4c1cd1f5b33d6fc0f76eb97126cad1569890d38b",
+          "captchaRequired": true
         }
       }
     ],
@@ -136,7 +121,7 @@
         "chapterRows": 1348,
         "feeRows": 6328,
         "officialQueryRows": 1349,
-        "sourceDate": "2026-12-25",
+        "sourceDate": "2026-12-26",
         "sha256": "4d147e165723fc6f6f19ccf704462c76300e0879af3938cfcc68eae9c1b4a236",
         "classificationOverrides": [
           {
@@ -170,7 +155,7 @@
         "sha256": "6a42488ac8f55de4147cfd82f4a7bad7388a8f03d145520dbde559580c1dd3e2",
         "canonicalSha256": "29eb751c216ee65ee9d0ad0552a472760dd0aa73ff8b870e59e63d9764ceab07",
         "sameAsPreviousVerifiedContent": true,
-        "checkedDate": "2026-12-26"
+        "checkedDate": "2026-12-27"
       },
       {
         "dataset": "6947",
@@ -185,7 +170,7 @@
         "sha256": "3d3abba7baa7bd830f6f791ea1494f1fd03bcef698ab1672f7ddec8d8241f4a7",
         "canonicalSha256": "29eb751c216ee65ee9d0ad0552a472760dd0aa73ff8b870e59e63d9764ceab07",
         "sameAsPreviousVerifiedContent": true,
-        "checkedDate": "2026-12-26"
+        "checkedDate": "2026-12-27"
       },
       {
         "dataset": "9122",
@@ -200,7 +185,7 @@
         "sha256": "69165777a4337c41f8a1e31832b6bc41e76c80c055e6103de1794981bce7a19f",
         "canonicalSha256": "6c45069ed961cdf3edfd1e1ad7fe94c9256da9b685e507e8030ed08fe0846926",
         "sameAsPreviousVerifiedContent": true,
-        "checkedDate": "2026-12-26"
+        "checkedDate": "2026-12-27"
       },
       {
         "dataset": "9122",
@@ -215,7 +200,7 @@
         "sha256": "324851c8299bd4761ac2ecf7028ee8e6d3b9e19f16fb33206be2728c112edb7d",
         "canonicalSha256": "6c45069ed961cdf3edfd1e1ad7fe94c9256da9b685e507e8030ed08fe0846926",
         "sameAsPreviousVerifiedContent": true,
-        "checkedDate": "2026-12-26"
+        "checkedDate": "2026-12-27"
       },
       {
         "dataset": "9117",
@@ -230,7 +215,7 @@
         "sha256": "f0db1e737eafdac5d7424cbc4aa72187a24f4aba86443946a8725b9650344e2c",
         "canonicalSha256": "5a5a7d54638fb64c08fa22701679761dd1ae4bb655ce10bd21269599bc122808",
         "sameAsPreviousVerifiedContent": true,
-        "checkedDate": "2026-12-26"
+        "checkedDate": "2026-12-27"
       },
       {
         "dataset": "9117",
@@ -245,7 +230,7 @@
         "sha256": "2f490efc5235215f54dd0a74712180fab9e210debd1ad8d12584e84c939d238a",
         "canonicalSha256": "5a5a7d54638fb64c08fa22701679761dd1ae4bb655ce10bd21269599bc122808",
         "sameAsPreviousVerifiedContent": true,
-        "checkedDate": "2026-12-26"
+        "checkedDate": "2026-12-27"
       },
       {
         "dataset": "medical-devices-tudid",
@@ -259,7 +244,8 @@
         "rowsWithDifferentSchema": 0,
         "sha256": "f12f46bf588800f2713da8727d24261902e536f4c76b5eb14321fd4026c79bb9",
         "canonicalSha256": "074a2c3792d6ce3faa938f73b99b602162fb590f77c8da209a3498da9a38a884",
-        "checkedDate": "2026-12-26"
+        "checkedDate": "2026-12-27",
+        "sameAsPreviousVerifiedContent": true
       },
       {
         "dataset": "medical-devices-tudid",
@@ -273,12 +259,13 @@
         "rowsWithDifferentSchema": 0,
         "sha256": "fd9ae793ad56961d523575fdb301b53209c550657d1781309e2e3541227bfa15",
         "canonicalSha256": "074a2c3792d6ce3faa938f73b99b602162fb590f77c8da209a3498da9a38a884",
-        "checkedDate": "2026-12-26"
+        "checkedDate": "2026-12-27",
+        "sameAsPreviousVerifiedContent": true
       }
     ],
     "drgWeights": {
       "dataset": "tw-drg",
-      "checkedDate": "2026-12-26",
+      "checkedDate": "2026-12-27",
       "sourceDate": "2026-12-21",
       "periodStart": "2027-01-01",
       "periodEnd": "2027-06-30",
@@ -289,29 +276,33 @@
       "originals": [
         {
           "url": "https://www.nhi.gov.tw/ch/dl-105002-feacb845f81d403f9c86465a1ddd5798-1.xlsx",
-          "file": "weights-116-excel.xlsx",
-          "state": "verified",
+          "datasets": [
+            "tw-drg"
+          ],
           "sha256": "feb499bfc3087298694f7b3d61e78179601e393cb7f66083e88946a5dc1154e1",
           "bytes": 81175,
           "http": 200,
           "finalUrl": "https://www.nhi.gov.tw/ch/dl-105002-feacb845f81d403f9c86465a1ddd5798-1.xlsx",
           "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
           "isHtml": false,
-          "lastModified": "Fri, 25 Dec 2026 22:08:06 GMT",
-          "disposition": "attachment; filename=\"(___) 116_1-6_3.4_1068_Tw-DRGs___.xlsx\"; filename*=UTF-8''%28%E5%85%AC%E5%91%8A%E7%89%88%29%20116%E5%B9%B41-6%E6%9C%883.4%E7%89%881068%E9%A0%85Tw-DRGs%E6%AC%8A%E9%87%8D%E8%A1%A8.xlsx"
+          "lastModified": "Sat, 26 Dec 2026 22:02:53 GMT",
+          "disposition": "attachment; filename=\"(___) 116_1-6_3.4_1068_Tw-DRGs___.xlsx\"; filename*=UTF-8''%28%E5%85%AC%E5%91%8A%E7%89%88%29%20116%E5%B9%B41-6%E6%9C%883.4%E7%89%881068%E9%A0%85Tw-DRGs%E6%AC%8A%E9%87%8D%E8%A1%A8.xlsx",
+          "state": "same"
         },
         {
           "url": "https://www.nhi.gov.tw/ch/dl-105004-92279a9841ad4a2c8c0cf3aa3464ce15-1.pdf",
-          "file": "weights-116-official.pdf",
-          "state": "verified",
+          "datasets": [
+            "tw-drg"
+          ],
           "sha256": "459f81f48cb04af3bab28615b32013d1681edde70295f621239d856257944538",
           "bytes": 901184,
           "http": 200,
           "finalUrl": "https://www.nhi.gov.tw/ch/dl-105004-92279a9841ad4a2c8c0cf3aa3464ce15-1.pdf",
           "contentType": "application/pdf",
           "isHtml": false,
-          "lastModified": "Fri, 25 Dec 2026 22:08:06 GMT",
-          "disposition": "attachment; filename=\"(___) 116_1-6_3.4_1068_Tw-DRGs___.pdf\"; filename*=UTF-8''%28%E5%85%AC%E5%91%8A%E7%89%88%29%20116%E5%B9%B41-6%E6%9C%883.4%E7%89%881068%E9%A0%85Tw-DRGs%E6%AC%8A%E9%87%8D%E8%A1%A8.pdf"
+          "lastModified": "Sat, 26 Dec 2026 22:02:53 GMT",
+          "disposition": "attachment; filename=\"(___) 116_1-6_3.4_1068_Tw-DRGs___.pdf\"; filename*=UTF-8''%28%E5%85%AC%E5%91%8A%E7%89%88%29%20116%E5%B9%B41-6%E6%9C%883.4%E7%89%881068%E9%A0%85Tw-DRGs%E6%AC%8A%E9%87%8D%E8%A1%A8.pdf",
+          "state": "same"
         }
       ],
       "previousPeriodRowsRetained": 2136,
@@ -320,22 +311,196 @@
       "under20": 221,
       "noWeight": 86,
       "logicalAdjustment": 38,
-      "historicalRowsComparedExactly": 2136
+      "sameOriginalsAsVerifiedPeriod": true,
+      "priorCheckedDate": "2026-12-26",
+      "publishedRowsComparedExactly": 3204
     },
-    "periodChecks": [
-      {
-        "id": "raw-24893-01",
-        "priorPeriods": 71,
-        "periods": 71,
-        "latestPeriod": "2023-Q3",
-        "removedRows": 71,
-        "addedRows": 0,
-        "removedInstitutionContracts": {
-          "3701190028": "20261223"
+    "supplementalSources": {
+      "checkedDate": "2026-12-27",
+      "examStatistics": {
+        "dataset": "nurse-exam-statistics",
+        "source": "https://www.mohw.gov.tw/dl-98747-168964b9-6ad1-403a-8a0a-def45ce55341.html",
+        "sourceSha256": "d3691e01b107f85c9105e3b0cca88404f28466adcd9938192e7e457946a3484e",
+        "pages": 4,
+        "years": [
+          "95",
+          "96",
+          "97",
+          "99",
+          "100",
+          "101",
+          "102",
+          "103",
+          "104",
+          "105",
+          "106",
+          "107",
+          "108",
+          "109",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114"
+        ],
+        "sessions": 20,
+        "rows": 113,
+        "attendanceTotal": 23114,
+        "passedTotal": 15911,
+        "legacyCsvRowsMatched": 13,
+        "rateDiscrepancies": [
+          {
+            "year": "108",
+            "session": "第1次",
+            "specialty": "小計",
+            "reported": "63.70%",
+            "calculated": "63.75%",
+            "page": 2
+          },
+          {
+            "year": "108",
+            "session": "第2次",
+            "specialty": "外科",
+            "reported": "76.34%",
+            "calculated": "77.23%",
+            "page": 3
+          },
+          {
+            "year": "108",
+            "session": "第2次",
+            "specialty": "小計",
+            "reported": "54.38%",
+            "calculated": "54.71%",
+            "page": 3
+          },
+          {
+            "year": "106",
+            "session": "",
+            "specialty": "內科",
+            "reported": "42.90%",
+            "calculated": "43.24%",
+            "page": 3
+          },
+          {
+            "year": "106",
+            "session": "",
+            "specialty": "精神科",
+            "reported": "39.20%",
+            "calculated": "39.22%",
+            "page": 3
+          },
+          {
+            "year": "106",
+            "session": "",
+            "specialty": "兒科",
+            "reported": "54.50%",
+            "calculated": "54.55%",
+            "page": 3
+          },
+          {
+            "year": "106",
+            "session": "",
+            "specialty": "外科",
+            "reported": "48.40%",
+            "calculated": "48.60%",
+            "page": 3
+          },
+          {
+            "year": "106",
+            "session": "",
+            "specialty": "婦產科",
+            "reported": "74.00%",
+            "calculated": "74.07%",
+            "page": 3
+          },
+          {
+            "year": "102",
+            "session": "",
+            "specialty": "內科",
+            "reported": "66.50%",
+            "calculated": "66.47%",
+            "page": 4
+          },
+          {
+            "year": "102",
+            "session": "",
+            "specialty": "外科",
+            "reported": "80.70%",
+            "calculated": "80.72%",
+            "page": 4
+          },
+          {
+            "year": "102",
+            "session": "",
+            "specialty": "婦產科",
+            "reported": "65.60%",
+            "calculated": "65.63%",
+            "page": 4
+          }
+        ],
+        "subtotalsReconciled": true,
+        "license": "https://www.mohw.gov.tw/cp-81-155-1.html"
+      },
+      "trainingValidity": {
+        "dataset": "nurse-training-validity",
+        "source": "https://www.mohw.gov.tw/dl-98516-69f2ce4e-0a02-4d25-b32f-e994ea552008.html",
+        "sourceSha256": "a3f2fffb9d675cb1702130b3ba91a3550a050d14f673f76aded2548c025c0366",
+        "pages": 2,
+        "rows": 120,
+        "recognitionYears": {
+          "108": 58,
+          "109": 1,
+          "110": 3,
+          "111": 2,
+          "112": 23,
+          "113": 21,
+          "114": 12
         },
-        "priorPeriodsPreserved": true
+        "unlistedOriginalSerial": 110,
+        "annualApprovedListRows": 16,
+        "annualApprovedRowsMatched": 16,
+        "annualNewRecognitionRows": 12,
+        "approvedSpecialtiesInPriorYearRows": [
+          {
+            "name": "衛生福利部臺北醫院",
+            "specialties": [
+              "麻醉科"
+            ],
+            "validityTableYear": "113"
+          },
+          {
+            "name": "奇美醫療財團法人奇美醫院",
+            "specialties": [
+              "麻醉科"
+            ],
+            "validityTableYear": "108"
+          },
+          {
+            "name": "國軍高雄總醫院附設民眾醫療服務處",
+            "specialties": [
+              "麻醉科"
+            ],
+            "validityTableYear": "108"
+          },
+          {
+            "name": "奇美醫療財團法人柳營奇美醫院",
+            "specialties": [
+              "麻醉科"
+            ],
+            "validityTableYear": "108"
+          }
+        ],
+        "annualApprovedListSha256": "3fb4c13c59e06d47585fc6211b5b273ddc52d09ff1dc10e0283a6b1b82e67018",
+        "license": "https://www.mohw.gov.tw/cp-81-155-1.html"
+      },
+      "publicationValidation": {
+        "newDatasets": 2,
+        "newRows": 233,
+        "legacyRowsPreserved": 127,
+        "originalPdfNamesAndBytesVerified": 3
       }
-    ],
+    },
+    "periodChecks": [],
     "clinicalAudit": {
       "nhi-exams": {
         "oldRows": 1348,
@@ -354,36 +519,20 @@
         "sourceSha256": "4d147e165723fc6f6f19ccf704462c76300e0879af3938cfcc68eae9c1b4a236"
       },
       "medical-devices-selfpay": {
-        "oldRows": 44380,
-        "currentRows": 44415,
-        "rowsAddedOrCorrected": 35,
-        "rowsRemovedOrCorrected": 0,
-        "rowsEqual": false,
-        "sourceSha256": "ef66135f2f041c38b4daa7a8ada63083659be1262ee826971fd5e496c91cc64e"
-      },
-      "medical-devices-copay": {
-        "oldRows": 24605,
-        "currentRows": 24612,
-        "rowsAddedOrCorrected": 9,
+        "oldRows": 44415,
+        "currentRows": 44430,
+        "rowsAddedOrCorrected": 17,
         "rowsRemovedOrCorrected": 2,
         "rowsEqual": false,
-        "sourceSha256": "5697700be3dbe49fe9a671d83f35b94f541df9359d879552532b77600905acdf"
+        "sourceSha256": "0973e93c0362fc376e93b0270c8a3dfc1bf0844972063e75277ecde587f51620"
       },
-      "service-39331": {
-        "oldRows": 5167,
-        "currentRows": 5167,
-        "rowsAddedOrCorrected": 1,
-        "rowsRemovedOrCorrected": 1,
+      "medical-devices-copay": {
+        "oldRows": 24612,
+        "currentRows": 24614,
+        "rowsAddedOrCorrected": 2,
+        "rowsRemovedOrCorrected": 0,
         "rowsEqual": false,
-        "sourceSha256": "1c699d0cc402f403c94c773931c7baeccab80c3aaa7ceb2ae51105ddd894e519"
-      },
-      "service-items": {
-        "oldRows": 67169,
-        "currentRows": 67179,
-        "rowsAddedOrCorrected": 14,
-        "rowsRemovedOrCorrected": 4,
-        "rowsEqual": false,
-        "sourceSha256": "ee1d9afc96148208f6a4ce9dbf53bd6cfb072fa7dffadda6a5c0a14cd667d226"
+        "sourceSha256": "b15fce6d88727d51730c2b4407d1be41149ce0be41fe9d0c5377c6b0fcd06763"
       },
       "service-39291": {
         "oldRows": 30280,
@@ -391,7 +540,7 @@
         "rowsAddedOrCorrected": 30280,
         "rowsRemovedOrCorrected": 30280,
         "rowsEqual": false,
-        "sourceSha256": "0e1227443dfc4a0fdcf9d5b72e927fa81afecbfeb71be81d815b70295b0aef8b"
+        "sourceSha256": "591452c20c20ea1804ec80263c742b4e960a8238d06d84ad8ee6ec3f9c5c70b8"
       },
       "antivirals": {
         "oldRows": 4297,
@@ -399,23 +548,17 @@
         "rowsAddedOrCorrected": 0,
         "rowsRemovedOrCorrected": 0,
         "rowsEqual": true,
-        "sourceSha256": "c9cad4dbcdd0e4b2f865327535604909cdedcfd9b152a9be32fb14633362e744"
+        "sourceSha256": "9b6b40d073005727a3fbfa3baaa2f1541850a93676389464358adfd8100ee4a5"
       },
       "paymentFormalPdfSha256": "d03edacd52c09033ecbd7211425ef5099721323085d8f7260a0fd75f91d889e8",
       "paymentClassificationOverridesRetained": [
         "33119B"
       ],
-      "drgNewPeriod": {
-        "periodStart": "2027-01-01",
-        "periodEnd": "2027-06-30",
-        "weightRows": 1068,
-        "pdfRowsMatched": 1068,
-        "classificationCodesMatched": 1068,
-        "previousPeriodRowsRetained": 2136,
-        "standardPaymentPoints": 54750,
-        "noWeight": 86,
-        "under20": 221,
-        "logicalAdjustment": 38
+      "drgSameVerifiedPeriod": {
+        "sourceDate": "2026-12-21",
+        "rows": 1068,
+        "pdfRowsMatchedAtPriorCheck": 1068,
+        "originalSha256Unchanged": true
       }
     },
     "sourceErrorChecks": {
@@ -456,22 +599,39 @@
         "rows": 17,
         "matchesPublishedOriginal": true
       },
-      "ocacCatalogCheck": {
+      "ocacRecovered": {
         "id": "31648",
         "url": "https://oas.ocac.gov.tw/OCAC_openDATA/API/CSV_EXPORT?TableID=A0031648",
-        "catalogMetadataUnchanged": true,
-        "metadataModified": "2025-11-11 08:35:14",
-        "priorSha256": "4622d76f34a9a8b2f0e8a88b69789067fa61159c15de320783907d73c0e42535",
-        "priorRows": 9,
-        "error": "HTTP 500"
+        "priorError": "HTTP 500",
+        "currentSha256": "4622d76f34a9a8b2f0e8a88b69789067fa61159c15de320783907d73c0e42535",
+        "sameAsPublishedOriginal": true,
+        "rows": 9
       },
-      "tudidXmlRetry": {
-        "url": "https://data.fda.gov.tw/data/opendata/export/197/xml",
-        "initialIncompleteBytes": 17580032,
-        "initialSha256": "e285309e8a79ab382874c58ba8424b519c6487918943cec8cc9d913cd2840adc",
-        "recoveredBytes": 24686988,
-        "recoveredSha256": "fd9ae793ad56961d523575fdb301b53209c550657d1781309e2e3541227bfa15",
-        "sameAsPriorCompleteDownload": true
+      "retriesRecovered": [
+        {
+          "url": "https://data.fda.gov.tw/data/opendata/export/197/xml",
+          "previousError": "Official ZIP response is missing a complete central directory",
+          "currentState": "candidate",
+          "sha256": "fd9ae793ad56961d523575fdb301b53209c550657d1781309e2e3541227bfa15",
+          "sameAsPriorCompleteDownload": true
+        },
+        {
+          "url": "https://www.mohw.gov.tw/dl-84507-1fa5b71f-4ddf-4167-a7ea-77c2b61358ef.html",
+          "previousError": "curl: (56) Recv failure: Connection was reset",
+          "currentState": "same",
+          "sha256": "1301e2a3ebc9ce1a31c2a7288c4e7931e0253d39e17dd642a0c1981885df655d",
+          "sameAsPriorCompleteDownload": true
+        }
+      ],
+      "nurseHistoricalSourceAlternatives": {
+        "id": "118550",
+        "catalogMetadataUnchanged": true,
+        "examDataset": "nurse-exam-statistics",
+        "examRows": 113,
+        "trainingDataset": "nurse-training-validity",
+        "trainingRows": 120,
+        "historicalArchiveRetained": true,
+        "sourceStatus": "官方歷史 CSV TLS 憑證逾期，部會現行公告及 PDF 已核對"
       }
     },
     "announcementLinkChecks": [
@@ -604,9 +764,9 @@
       "publishedApiRows": 2007,
       "unmatchedPublishedRows": [],
       "priorArchiveSha256": "618076b5c8de76d4dce27cdc57f15e2c9df71d7db02a35b23374df6c5f154415",
-      "currentReceiptsSha256": "ea4ef03b25a679322e96b90a539757603b0bab6941c0fa82d8936bcac3703b99",
-      "priorCheckedDate": "2026-12-25",
-      "previousReceiptsSha256": "57a640a18c41b2b133b3c4ee70b7ed2b54c56af0e154967768e86a9632b78170",
+      "currentReceiptsSha256": "597a764d373f3035a7da3a9e9e4e4aa4981fe9df62ed00127066c986383df5c3",
+      "priorCheckedDate": "2026-12-26",
+      "previousReceiptsSha256": "ea4ef03b25a679322e96b90a539757603b0bab6941c0fa82d8936bcac3703b99",
       "directoryUnchanged": true
     },
     "foundationFinancialReports": {
@@ -3095,137 +3255,107 @@
       ],
       "failedReports": {},
       "sameReportHashes": 53,
-      "priorCheckedDate": "2026-12-25"
+      "priorCheckedDate": "2026-12-26"
     },
     "newsIndexRequests": 100,
     "newsIndexRequestsSucceeded": 99,
-    "newNewsRows": 68,
+    "newNewsRows": 50,
     "newAwardIndexRows": 0,
     "newVendors": 0,
-    "procurementExistingRowsUpdated": 71,
-    "procurementFullDetailsChecked": 71,
-    "procurementFullDetailsReused": 59,
+    "procurementExistingRowsUpdated": 13,
+    "procurementFullDetailsChecked": 84,
+    "procurementFullDetailsReused": 71,
     "procurementOfficialPagesVerified": 0,
     "announcementFallback": {
       "https://www.nhi.gov.tw/ch/lp-3031-1.html": "健保署院所每月申報點數揭露索引已由官方公告頁核對，115年最新資料為10月。",
       "https://www.nhi.gov.tw/ch/cp-19722-b56a2-3031-1.html": "健保署115年申報點數公告已由官方頁核對，最新115年10月、115年12月10日公布。",
       "https://www.nhi.gov.tw/ch/cp-20793-37ec4-3258-1.html": "健保署115年12月16日正式發布、116年1月1日生效的修正規定已由官方公告核對；正式PDF SHA-256與前期一致。",
-      "https://www.nhi.gov.tw/ch/cp-6451-53258-2851-1.html": "健保署3.4版Tw-DRGs適用權重公告已核對116年1–6月權重（115年12月21日更新）；官方XLSX及PDF共1,068筆逐欄一致。"
+      "https://www.nhi.gov.tw/ch/cp-6451-53258-2851-1.html": "健保署3.4版Tw-DRGs按期權重公告今日可讀取，116年1–6月（115年12月21日更新）已發布官方XLSX及PDF雜湊皆與前期逐列驗證版本相同。",
+      "https://www.nhi.gov.tw/ch/cp-6423-28784-2851-1.html": "昨日網站維護的健保署分類表公告今日可由官方頁核對；最新分類表仍為115年8月25日版（9月18日更新編審程式），兩份官方工作簿SHA-256一致。",
+      "https://www.nhi.gov.tw/ch/cp-6422-c4b77-3068-1.html": "昨日網站維護之健保署財報公告今日可由官方頁核對，最新醫療服務與財報公布年度仍為113年；261個院所代碼API資料均與前期一致。"
     },
-    "announcementUnavailable": {
-      "https://www.nhi.gov.tw/ch/cp-6423-28784-2851-1.html": {
-        "reason": "健保署分類表公告頁直接取得HTTP 403，瀏覽回傳網站維護中。既有兩份官方工作簿SHA-256未變，另行核對新公布的116年1–6月權重；分類表即時更新待重試。",
-        "priorCheckedClassificationDate": "2026-08-25",
-        "lastIndexedPage": "2026-12-21",
-        "workbooksUnchanged": 2,
-        "weightsVerifiedRows": 1068
-      },
-      "https://www.nhi.gov.tw/ch/cp-6422-c4b77-3068-1.html": {
-        "reason": "健保署公開財報公告頁直接取得HTTP 403，瀏覽回傳網站維護中；官方財報視覺化查詢261個院所代碼均成功且資料與前期一致（最新113年），公告頁待重試。",
-        "latestVerifiedApiYear": 2024,
-        "officialQueriesMatched": 261,
-        "lastIndexedPage": "2026-12-25"
-      }
-    },
+    "announcementUnavailable": {},
     "procurementPreservation": {
       "priorNotices": 57613,
       "currentNotices": 57613,
       "previousNoticesRemoved": 0,
       "previousNonemptyFieldsLost": 0,
       "revisedFields": {
-        "品項來源備註": 71,
-        "決標品項": 12,
-        "fullDetailChecked": 12,
-        "品項數": 12,
-        "收錄品項數": 12
+        "決標品項": 13,
+        "fullDetailChecked": 13,
+        "品項來源備註": 13,
+        "品項數": 13,
+        "收錄品項數": 13
       }
     },
-    "procurementNewFullDetails": 12
+    "procurementNewFullDetails": 13,
+    "announcementPagesRecovered": [
+      "https://www.nhi.gov.tw/ch/cp-6423-28784-2851-1.html",
+      "https://www.nhi.gov.tw/ch/cp-6422-c4b77-3068-1.html"
+    ]
   },
   "updatedDatasets": [
     {
       "id": "raw-127335-01",
-      "oldRows": 44380,
-      "rows": 44415,
-      "sha256": "ef66135f2f041c38b4daa7a8ada63083659be1262ee826971fd5e496c91cc64e",
-      "sourceDate": "2026-12-25"
+      "oldRows": 44415,
+      "rows": 44430,
+      "sha256": "0973e93c0362fc376e93b0270c8a3dfc1bf0844972063e75277ecde587f51620",
+      "sourceDate": "2026-12-26"
     },
     {
       "id": "raw-127336-01",
-      "oldRows": 24605,
-      "rows": 24612,
-      "sha256": "5697700be3dbe49fe9a671d83f35b94f541df9359d879552532b77600905acdf",
-      "sourceDate": "2026-12-25"
-    },
-    {
-      "id": "raw-24893-01",
-      "oldRows": 364149,
-      "rows": 364078,
-      "sha256": "8c77c2c2933fe424da2cae2de0b1aa7bef381ba3dae5b05edbac024a2d1fe859",
-      "sourceDate": "2026-12-24",
-      "latestPeriod": "2023-Q3"
+      "oldRows": 24612,
+      "rows": 24614,
+      "sha256": "b15fce6d88727d51730c2b4407d1be41149ce0be41fe9d0c5377c6b0fcd06763",
+      "sourceDate": "2026-12-26"
     },
     {
       "id": "service-39291",
       "oldRows": 30280,
       "rows": 30280,
-      "sha256": "0e1227443dfc4a0fdcf9d5b72e927fa81afecbfeb71be81d815b70295b0aef8b",
-      "sourceDate": "2026-12-25"
+      "sha256": "591452c20c20ea1804ec80263c742b4e960a8238d06d84ad8ee6ec3f9c5c70b8",
+      "sourceDate": "2026-12-26"
     },
     {
       "id": "antivirals",
       "oldRows": 4297,
       "rows": 4297,
-      "sha256": "c9cad4dbcdd0e4b2f865327535604909cdedcfd9b152a9be32fb14633362e744",
-      "sourceDate": "2026-12-26"
-    },
-    {
-      "id": "facilities",
-      "oldRows": 39018,
-      "rows": 39026,
-      "sha256": "e0c5f3a0b96d778cccc8ff8420764d03f876d52c30a88862549e305b583a3ab0",
-      "sourceDate": "2026-12-25"
+      "sha256": "9b6b40d073005727a3fbfa3baaa2f1541850a93676389464358adfd8100ee4a5",
+      "sourceDate": "2026-12-27"
     },
     {
       "id": "medical-devices-selfpay",
-      "oldRows": 44380,
-      "rows": 44415,
-      "sha256": "ef66135f2f041c38b4daa7a8ada63083659be1262ee826971fd5e496c91cc64e",
-      "sourceDate": "2026-12-25"
+      "oldRows": 44415,
+      "rows": 44430,
+      "sha256": "0973e93c0362fc376e93b0270c8a3dfc1bf0844972063e75277ecde587f51620",
+      "sourceDate": "2026-12-26"
     },
     {
       "id": "medical-devices-copay",
-      "oldRows": 24605,
-      "rows": 24612,
-      "sha256": "5697700be3dbe49fe9a671d83f35b94f541df9359d879552532b77600905acdf",
-      "sourceDate": "2026-12-25"
+      "oldRows": 24612,
+      "rows": 24614,
+      "sha256": "b15fce6d88727d51730c2b4407d1be41149ce0be41fe9d0c5377c6b0fcd06763",
+      "sourceDate": "2026-12-26"
     },
     {
-      "id": "service-39331",
-      "oldRows": 5167,
-      "rows": 5167,
-      "sha256": "1c699d0cc402f403c94c773931c7baeccab80c3aaa7ceb2ae51105ddd894e519",
-      "sourceDate": "2026-12-25"
+      "id": "nurse-exam-statistics",
+      "oldRows": 0,
+      "rows": 113,
+      "sha256": "d3691e01b107f85c9105e3b0cca88404f28466adcd9938192e7e457946a3484e",
+      "sourceDate": "2026-02-11"
     },
     {
-      "id": "service-items",
-      "oldRows": 67169,
-      "rows": 67179,
-      "sha256": "ee1d9afc96148208f6a4ce9dbf53bd6cfb072fa7dffadda6a5c0a14cd667d226",
-      "sourceDate": "2026-12-25"
-    },
-    {
-      "id": "tw-drg",
-      "oldRows": 2136,
-      "rows": 3204,
-      "sha256": "feb499bfc3087298694f7b3d61e78179601e393cb7f66083e88946a5dc1154e1",
-      "sourceDate": "2026-12-21"
+      "id": "nurse-training-validity",
+      "oldRows": 0,
+      "rows": 120,
+      "sha256": "a3f2fffb9d675cb1702130b3ba91a3550a050d14f673f76aded2548c025c0366",
+      "sourceDate": "2025-12-31"
     },
     {
       "id": "news",
-      "oldRows": 16524,
-      "rows": 16592,
-      "sourceDate": "2026-12-26"
+      "oldRows": 16592,
+      "rows": 16642,
+      "sourceDate": "2026-12-27"
     },
     {
       "id": "awards",
@@ -3234,14 +3364,51 @@
       "sourceDate": "2026-12-24"
     }
   ],
+  "newDatasets": [
+    "nurse-exam-statistics",
+    "nurse-training-validity"
+  ],
   "newPeriods": [
     {
-      "id": "tw-drg",
-      "period": "2027-01 至 2027-06",
-      "start": "2027-01-01",
-      "end": "2027-06-30",
-      "rows": 1068,
-      "standardPaymentPoints": 54750
+      "id": "nurse-exam-statistics",
+      "period": "95–114年",
+      "reportingYears": [
+        "95",
+        "96",
+        "97",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114"
+      ],
+      "sessions": 20,
+      "rows": 113
+    },
+    {
+      "id": "nurse-training-validity",
+      "period": "114年12月版",
+      "rows": 120,
+      "recognitionYears": {
+        "108": 58,
+        "109": 1,
+        "110": 3,
+        "111": 2,
+        "112": 23,
+        "113": 21,
+        "114": 12
+      }
     }
   ],
   "withdrawnPeriods": [],
@@ -3261,8 +3428,6 @@
     "catalog-168306",
     "catalog-168307",
     "catalog-177855",
-    "catalog-24893",
-    "hospitals",
     "raw-142996-01",
     "raw-142996-03",
     "raw-142996-05",
@@ -3286,312 +3451,281 @@
     "raw-168298-01",
     "raw-168306-01",
     "raw-168307-01",
-    "raw-177855-01",
-    "service-project"
+    "raw-177855-01"
   ],
   "metadataOnlyDatasets": [
-    "drg-icd-index"
+    "raw-118550-01",
+    "raw-118550-02"
   ],
   "newOriginalArchives": [
     {
-      "url": "downloads/ef/ef66135f2f041c38b4da.csv.gz",
+      "url": "downloads/09/0973e93c0362fc376e93.csv.gz",
       "source": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-E4200E-001",
-      "sha256": "ef66135f2f041c38b4daa7a8ada63083659be1262ee826971fd5e496c91cc64e"
+      "sha256": "0973e93c0362fc376e93b0270c8a3dfc1bf0844972063e75277ecde587f51620"
     },
     {
-      "url": "downloads/56/5697700be3dbe49fe9a6.csv.gz",
+      "url": "downloads/b1/b15fce6d88727d51730c.csv.gz",
       "source": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-E4200F-001",
-      "sha256": "5697700be3dbe49fe9a671d83f35b94f541df9359d879552532b77600905acdf"
+      "sha256": "b15fce6d88727d51730c2b4407d1be41149ce0be41fe9d0c5377c6b0fcd06763"
     },
     {
-      "url": "downloads/43/43769f55ad0da45b3274.json",
+      "url": "downloads/13/137fb6bbab2f0adb7be3.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/3ed477b4-32bb-43cd-8ae2-0f50585f95a6",
-      "sha256": "43769f55ad0da45b327458a15f78bf6dab8ab490523bc54086275af107eff64b"
+      "sha256": "137fb6bbab2f0adb7be30e690362bfbc806d84571463249b0f3372838a8ba17c"
     },
     {
-      "url": "downloads/0c/0c2a4eee99710811c9d0.json",
+      "url": "downloads/76/763d50b382309f24c21a.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/b1239787-7755-4eb5-8d3c-26cec151fd30",
-      "sha256": "0c2a4eee99710811c9d0d79892ddd3f3a1b3e1d9ca26bc76548b339855521a72"
+      "sha256": "763d50b382309f24c21a4565a2f76f0a4c62e5e34099a8ffe7ff3d1944e7135b"
     },
     {
-      "url": "downloads/ac/ac26f75bbc897d4668c4.json",
+      "url": "downloads/6d/6d06cce1490b24e7b70d.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/f96dc082-8ce0-4d58-8a43-6a1ab065a8d9",
-      "sha256": "ac26f75bbc897d4668c45d169ab564254948f798d235f27b8f287ce0635f9975"
+      "sha256": "6d06cce1490b24e7b70df4a88b28f2841db3dbdba5bac00bac965fd9e26bb0e6"
     },
     {
-      "url": "downloads/ee/ee9018e80b8081174c8a.json",
+      "url": "downloads/1d/1dc211ca4d31c64ef53d.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/9db2df56-1b93-4323-b866-cac61f794fe3",
-      "sha256": "ee9018e80b8081174c8a4a2534175f15c847b3f06206694b35a9691b10049ff3"
+      "sha256": "1dc211ca4d31c64ef53dc6140fafd8e748272bc387b45df73aad297ff9e78818"
     },
     {
-      "url": "downloads/cc/ccd0942650e46ab1e5bf.json",
+      "url": "downloads/b8/b8ce577103bce21ccc40.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/c6402485-4d99-45bc-937d-febaf4780645",
-      "sha256": "ccd0942650e46ab1e5bf17c23f7d8c64ff63a59edc5cded11628067b675f6391"
+      "sha256": "b8ce577103bce21ccc40730ab0bb52a8512d1396c6c228eda4e0db946794dca9"
     },
     {
-      "url": "downloads/df/dfa73164a30e7cdcfe19.json",
+      "url": "downloads/07/07092af7b79d5900622e.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/daecb000-db36-4b05-a8e9-19e38b043e5a",
-      "sha256": "dfa73164a30e7cdcfe196100694bd922d74dc4d54602b2dbcbaa284ffac1f857"
+      "sha256": "07092af7b79d5900622e886cab013ab887ee0ee2d2008a75a6cbcef268932061"
     },
     {
-      "url": "downloads/a3/a3eab4a62ae6105f03ae.json",
+      "url": "downloads/61/61e28eed8fa87cef4561.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/4979f403-352c-462a-97e3-4b2d9a962eef",
-      "sha256": "a3eab4a62ae6105f03ae07ef1777a9e0e820e5785e5e88bcad43bb9696f269e9"
+      "sha256": "61e28eed8fa87cef4561746aa62711b5a9c376ba17ad8b8ea67c518856c8ad04"
     },
     {
-      "url": "downloads/09/0900729a81f4bee1f8d5.json",
+      "url": "downloads/80/800a669e876deabe3ef7.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/dd94aebd-bbd9-44b5-8562-8d14d180fbae",
-      "sha256": "0900729a81f4bee1f8d57bb2abae684fe6fbb88a6452837171bf5e6fa91277b0"
+      "sha256": "800a669e876deabe3ef77615946e913de1fa587d7530b61bcd2761ec826aa61e"
     },
     {
-      "url": "downloads/19/194c998edf32e1976160.json",
+      "url": "downloads/c2/c2be2573e036ee5fe3a4.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/3a79b285-139a-498a-8700-b3555eb00025",
-      "sha256": "194c998edf32e19761602fd6ad425fb72207d7f3dd914c69de8c4633c97cd373"
+      "sha256": "c2be2573e036ee5fe3a42c91d1d183611d61a4080f0257de7b7214af8af1f63c"
     },
     {
-      "url": "downloads/a8/a8af5db27477478ddd84.json",
+      "url": "downloads/15/15f32136a831dc92e95c.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/cb8f6034-46db-49e5-a21a-b7e0f8abbb5b",
-      "sha256": "a8af5db27477478ddd84571f5266a8fe0f29a0a0cf64320c5995a123970e347b"
+      "sha256": "15f32136a831dc92e95c6fd0b76d7e842fc895391afd94b42739ff8208ae4419"
     },
     {
-      "url": "downloads/48/48d5f1a3cb3e6944bfac.json",
+      "url": "downloads/71/715c6e2c9646f8683975.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/6c16b2c8-92b6-49d9-98b5-02966462172c",
-      "sha256": "48d5f1a3cb3e6944bfac0b86617c22faa1a969bde2e0d27c2900e40e50202d44"
+      "sha256": "715c6e2c9646f8683975701bbc98e978e21bb2ece7cde6dfc78636b43acbaa0e"
     },
     {
-      "url": "downloads/d4/d4aa855fe18861df5428.json",
+      "url": "downloads/62/6219210dfb836e7f838b.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/2048bbc3-7fe7-4456-8815-2764b0c143da",
-      "sha256": "d4aa855fe18861df54285849902d48de9520aa17139779de421b9705b3dc4d37"
+      "sha256": "6219210dfb836e7f838bb7d10410a4294684a1d62fa109f34d2f5f9d73f9e087"
     },
     {
-      "url": "downloads/30/3071dc97c94891edbaf6.json",
+      "url": "downloads/4d/4de1d07c8995b6a73e64.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/83b1339e-3414-4958-b7f4-9957bf41b081",
-      "sha256": "3071dc97c94891edbaf646311d0b8c290f111cf68632f8b372dbcaacbf24a175"
+      "sha256": "4de1d07c8995b6a73e64ed62d956e281062a8d4e894940d9b92fd1ec46408430"
     },
     {
-      "url": "downloads/b7/b7573134ceafd7b4d075.json",
+      "url": "downloads/c3/c34a67a14e07d9c1f974.json",
       "source": "https://soa.tainan.gov.tw/Api/Service/Get/58f49f70-b9c1-4a80-a8e4-c1cce9c51474",
-      "sha256": "b7573134ceafd7b4d07536188deb926339b753a85c7fb058c07a818a568b5bf4"
+      "sha256": "c34a67a14e07d9c1f974eabac7a3da0dac1976ea5aa5bd6e7eda2576217372e6"
     },
     {
-      "url": "downloads/1d/1d156a4065d94a88217a.json",
+      "url": "downloads/c8/c8128468ddc8c5734d2b.json",
       "source": "https://openapi.kcg.gov.tw/Api/Service/Get/d5cbb912-89f8-4219-aa33-369f7f76e37c",
-      "sha256": "1d156a4065d94a88217a8e06650bbcdf168401ad0e2a64e5ccb67cc844a16222"
+      "sha256": "c8128468ddc8c5734d2bef4c257f8d4f29da6229b80a31ca21d7a28bea9c275d"
     },
     {
-      "url": "downloads/ba/ba2ddd001ada5f9fa2f7.json",
+      "url": "downloads/22/22c39e14946769df1fe4.json",
       "source": "https://openapi.kcg.gov.tw/Api/Service/Get/41426dd5-d69e-42af-90e0-3305c4b6662e",
-      "sha256": "ba2ddd001ada5f9fa2f7a42497a1a3bc456b753306c4ece914e8742e98bd5573"
+      "sha256": "22c39e14946769df1fe49e85b390b4c80615f37db95a9422a5cebe013c1b1bc8"
     },
     {
-      "url": "downloads/00/00de6ff7dc8da24ba2bb.json",
+      "url": "downloads/c2/c2d9e5dd0228915f2ca4.json",
       "source": "https://openapi.kcg.gov.tw/Api/Service/Get/dcede112-b512-4960-92a3-e64be17b8d34",
-      "sha256": "00de6ff7dc8da24ba2bbf5679654f15c63a7f38b9e8df23df5275e1198171409"
+      "sha256": "c2d9e5dd0228915f2ca4f6fd858ad83172a76e4f6f133fa7e4e017b791c94e76"
     },
     {
-      "url": "downloads/bb/bba423bef9134b808210.json",
+      "url": "downloads/ac/ac8985bdf98e559209e7.json",
       "source": "https://openapi.kcg.gov.tw/Api/Service/Get/f6ec0ca3-579b-407c-9e1a-f21b91f67f74",
-      "sha256": "bba423bef9134b8082102c348219b619623e0426abbc4f53da9aa24ceba634fb"
+      "sha256": "ac8985bdf98e559209e78c9e58701733715da1233d92d80ad52fe63020b4e31f"
     },
     {
-      "url": "downloads/38/3862db466b4c09710295.json",
+      "url": "downloads/d0/d0a6a03fffb5a76b00e3.json",
       "source": "https://openapi.kcg.gov.tw/Api/Service/Get/c0ea4975-15ed-48a8-8a2c-c17355960e37",
-      "sha256": "3862db466b4c09710295268f75fd20cb02f4b1d49c9af0ae65656d69b9089fb5"
+      "sha256": "d0a6a03fffb5a76b00e3af42a77b176d9a22567abbef2d9e6311eda19baec5a1"
     },
     {
-      "url": "downloads/87/87c5ff732f516d03dabf.csv",
-      "source": "https://quality.data.gov.tw/dq_download_csv.php?nid=168137&md5_url=60e166e2939860d2ba4e869b6c2eb487",
-      "sha256": "87c5ff732f516d03dabf636a0722a2a064da19c944ee6e0bebd253ccf5297919"
+      "url": "downloads/e9/e9229a35a0ac775eda4a.csv",
+      "source": "https://data.nantou.gov.tw/dataset/df4bcabb-7071-4ce9-8917-6f1c81b51b76/resource/a6e4a2a5-39b0-40d3-9486-9cdd163afdea/download/113041633.csv",
+      "sha256": "e9229a35a0ac775eda4a49703e12a76e6ca6abc2cf3868ef291c34c8204a9ed7"
     },
     {
-      "url": "downloads/bb/bb02b42820db8df02f3b.csv",
-      "source": "https://quality.data.gov.tw/dq_download_csv.php?nid=168298&md5_url=3e8e2acca323500bd3014e51f4734eea",
-      "sha256": "bb02b42820db8df02f3b1d7577e107bdae3b7e5c75ceca4c55c08b67da09af01"
+      "url": "downloads/f4/f460036c88d3eb9818c1.csv",
+      "source": "https://data.nantou.gov.tw/dataset/9316ed71-b287-4970-9309-0d0a25f8afbc/resource/20174945-7e83-4552-8542-22aaae45881e/download/1140226.csv",
+      "sha256": "f460036c88d3eb9818c16744d7a2679c0695d0532c727d98b78d818574efdd61"
     },
     {
-      "url": "downloads/f2/f2dccd3834ed4793cf6f.csv",
-      "source": "https://quality.data.gov.tw/dq_download_csv.php?nid=168306&md5_url=05047e4018b1782ff913d667355dbd87",
-      "sha256": "f2dccd3834ed4793cf6ffddb2e3ac6d6b7788e382facb95664ad3af8480c4d70"
+      "url": "downloads/f8/f8accb38a96a438261cf.csv",
+      "source": "https://data.nantou.gov.tw/dataset/26513fba-ba63-4a2e-9b6e-3ad6633ba4e3/resource/d4276315-48fc-4285-9369-e4dcf5095e4f/download/113050609.csv",
+      "sha256": "f8accb38a96a438261cf2c36841eba44537c2702768174f63a761373ec1f75b5"
     },
     {
-      "url": "downloads/6a/6a8755feed0191929a39.csv",
-      "source": "https://quality.data.gov.tw/dq_download_csv.php?nid=168307&md5_url=875cdc104825f6b962a6dfed7fb469d3",
-      "sha256": "6a8755feed0191929a39c8eda4d3686dd9b2e50523e0a52f86c5e318321fac6b"
+      "url": "downloads/0e/0e12c0da49ac28f6384a.csv",
+      "source": "https://data.nantou.gov.tw/dataset/7d35fb78-0274-4efc-82f0-badea21dc539/resource/6c7828fd-9f24-44a6-bfc9-da394a9ae9a1/download/1150706.csv",
+      "sha256": "0e12c0da49ac28f6384a5c20d16ae72b3e9ea130e79895a7f0f99dd8b53aae20"
     },
     {
-      "url": "downloads/9a/9a6309d70dad47d6c2c1.json",
+      "url": "downloads/4a/4a9720f91e1e18657c4e.json",
       "source": "https://openapi.kcg.gov.tw/Api/Service/Get/b0e3424a-f24e-4e1c-91a9-03868146d0a8",
-      "sha256": "9a6309d70dad47d6c2c154946692d24bfbae4bc4d40afa67e4a041c61e1e1381"
+      "sha256": "4a9720f91e1e18657c4e4d227282b59e626dfc0629ed00df01e8b192ad0caacc"
     },
     {
-      "url": "downloads/8c/8c77c2c2933fe424da2c.csv.gz",
-      "source": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-E3500A-001",
-      "sha256": "8c77c2c2933fe424da2cae2de0b1aa7bef381ba3dae5b05edbac024a2d1fe859"
-    },
-    {
-      "url": "downloads/0e/0e1227443dfc4a0fdcf9.csv.gz",
+      "url": "downloads/59/591452c20c20ea1804ec.csv.gz",
       "source": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D21006-001",
-      "sha256": "0e1227443dfc4a0fdcf9d5b72e927fa81afecbfeb71be81d815b70295b0aef8b"
+      "sha256": "591452c20c20ea1804ec80263c742b4e960a8238d06d84ad8ee6ec3f9c5c70b8"
     },
     {
-      "url": "downloads/c9/c9cad4dbcdd0e4b2f865.tar.gz",
+      "url": "downloads/9b/9b6b40d073005727a3fb.tar.gz",
       "source": "https://vaxmap.cdc.gov.tw/Home/GetHospitalData",
-      "sha256": "c9cad4dbcdd0e4b2f865327535604909cdedcfd9b152a9be32fb14633362e744"
+      "sha256": "9b6b40d073005727a3fbfa3baaa2f1541850a93676389464358adfd8100ee4a5"
     },
     {
-      "url": "downloads/e0/e0c5f3a0b96d778cccc8.csv.gz",
-      "source": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D2100G-001",
-      "sha256": "e0c5f3a0b96d778cccc8ff8420764d03f876d52c30a88862549e305b583a3ab0"
+      "url": "downloads/d3/d3691e01b107f85c9105.pdf",
+      "source": "https://www.mohw.gov.tw/dl-98747-168964b9-6ad1-403a-8a0a-def45ce55341.html",
+      "sha256": "d3691e01b107f85c9105e3b0cca88404f28466adcd9938192e7e457946a3484e"
     },
     {
-      "url": "downloads/1c/1c699d0cc402f403c94c.csv.gz",
-      "source": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D2000H-001",
-      "sha256": "1c699d0cc402f403c94c773931c7baeccab80c3aaa7ceb2ae51105ddd894e519"
+      "url": "downloads/a3/a3f2fffb9d675cb17021.pdf",
+      "source": "https://www.mohw.gov.tw/dl-98516-69f2ce4e-0a02-4d25-b32f-e994ea552008.html",
+      "sha256": "a3f2fffb9d675cb1702130b3ba91a3550a050d14f673f76aded2548c025c0366"
     },
     {
-      "url": "downloads/ee/ee1d9afc96148208f6a4.csv.gz",
-      "source": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D2100H-001",
-      "sha256": "ee1d9afc96148208f6a4ce9dbf53bd6cfb072fa7dffadda6a5c0a14cd667d226"
-    },
-    {
-      "url": "downloads/fe/feb499bfc3087298694f.xlsx",
-      "source": "https://www.nhi.gov.tw/ch/dl-105002-feacb845f81d403f9c86465a1ddd5798-1.xlsx",
-      "sha256": "feb499bfc3087298694f7b3d61e78179601e393cb7f66083e88946a5dc1154e1"
-    },
-    {
-      "url": "downloads/45/459f81f48cb04af3bab2.pdf",
-      "source": "https://www.nhi.gov.tw/ch/dl-105004-92279a9841ad4a2c8c0cf3aa3464ce15-1.pdf",
-      "sha256": "459f81f48cb04af3bab28615b32013d1681edde70295f621239d856257944538"
+      "url": "downloads/3f/3fb4c13c59e06d47585f.pdf",
+      "source": "https://www.mohw.gov.tw/dl-98515-850f55b6-c0ff-4468-9a45-0ba59d702447.html",
+      "sha256": "3fb4c13c59e06d47585fc6211b5b273ddc52d09ff1dc10e0283a6b1b82e67018"
     }
   ],
   "supersededOriginalArchives": [
     {
-      "url": "downloads/0e/0e12c0da49ac28f6384a.csv",
-      "sha256": "0e12c0da49ac28f6384a5c20d16ae72b3e9ea130e79895a7f0f99dd8b53aae20"
+      "url": "downloads/00/00de6ff7dc8da24ba2bb.json",
+      "sha256": "00de6ff7dc8da24ba2bbf5679654f15c63a7f38b9e8df23df5275e1198171409"
     },
     {
-      "url": "downloads/0e/0ef38bbb3a0ee4892c61.tar.gz",
-      "sha256": "0ef38bbb3a0ee4892c612089e5ca3f9a978b52037a66e4bd9582b3f3e30d70cb"
+      "url": "downloads/09/0900729a81f4bee1f8d5.json",
+      "sha256": "0900729a81f4bee1f8d57bb2abae684fe6fbb88a6452837171bf5e6fa91277b0"
     },
     {
-      "url": "downloads/20/2099b187f6c95b00e326.csv.gz",
-      "sha256": "2099b187f6c95b00e3267da956f738e64f7b53513cbca43c137c21a9dc6f7126"
+      "url": "downloads/0c/0c2a4eee99710811c9d0.json",
+      "sha256": "0c2a4eee99710811c9d0d79892ddd3f3a1b3e1d9ca26bc76548b339855521a72"
     },
     {
-      "url": "downloads/39/3982f8ca053635bcc1b8.json",
-      "sha256": "3982f8ca053635bcc1b8175914edd585d0fbbe824267f104b4e329b44501620b"
+      "url": "downloads/0e/0e1227443dfc4a0fdcf9.csv.gz",
+      "sha256": "0e1227443dfc4a0fdcf9d5b72e927fa81afecbfeb71be81d815b70295b0aef8b"
     },
     {
-      "url": "downloads/39/39b7211375f9083a900c.json",
-      "sha256": "39b7211375f9083a900ca8fe58b226ade4e8f04171ede4d6fdda3c1776dc2c09"
+      "url": "downloads/19/194c998edf32e1976160.json",
+      "sha256": "194c998edf32e19761602fd6ad425fb72207d7f3dd914c69de8c4633c97cd373"
     },
     {
-      "url": "downloads/55/555ddc684e6e9e1aaecc.json",
-      "sha256": "555ddc684e6e9e1aaecc6920a1fa38603b97b758958fd2c130c087c74f39ea92"
+      "url": "downloads/1d/1d156a4065d94a88217a.json",
+      "sha256": "1d156a4065d94a88217a8e06650bbcdf168401ad0e2a64e5ccb67cc844a16222"
     },
     {
-      "url": "downloads/58/58f9a65349bbe76ea88f.json",
-      "sha256": "58f9a65349bbe76ea88fca0bc1e41161f1137c636cb1aa15aeb2b671374803cd"
+      "url": "downloads/30/3071dc97c94891edbaf6.json",
+      "sha256": "3071dc97c94891edbaf646311d0b8c290f111cf68632f8b372dbcaacbf24a175"
     },
     {
-      "url": "downloads/63/63efd1de03e9ddd96531.json",
-      "sha256": "63efd1de03e9ddd965312ea86efbce697d1564f165789ffcfb383f047703a3c3"
+      "url": "downloads/38/3862db466b4c09710295.json",
+      "sha256": "3862db466b4c09710295268f75fd20cb02f4b1d49c9af0ae65656d69b9089fb5"
     },
     {
-      "url": "downloads/73/7304d04d2546bd1174c9.json",
-      "sha256": "7304d04d2546bd1174c9718ca616d6f3c632f4134d0c2ce741e110f04dbdc45a"
+      "url": "downloads/43/43769f55ad0da45b3274.json",
+      "sha256": "43769f55ad0da45b327458a15f78bf6dab8ab490523bc54086275af107eff64b"
     },
     {
-      "url": "downloads/77/77c2371bf9f9f33acfb0.csv.gz",
-      "sha256": "77c2371bf9f9f33acfb04cb9b4d7ebab65e1836fe0e326b1da645b3094b06a79"
+      "url": "downloads/48/48d5f1a3cb3e6944bfac.json",
+      "sha256": "48d5f1a3cb3e6944bfac0b86617c22faa1a969bde2e0d27c2900e40e50202d44"
     },
     {
-      "url": "downloads/7c/7c32b6e71bf050e28358.csv.gz",
-      "sha256": "7c32b6e71bf050e283582dc7286686051cf9b472cedcdc6c811de8300bb46eb6"
+      "url": "downloads/56/5697700be3dbe49fe9a6.csv.gz",
+      "sha256": "5697700be3dbe49fe9a671d83f35b94f541df9359d879552532b77600905acdf"
     },
     {
-      "url": "downloads/90/90176697d6641f656da5.json",
-      "sha256": "90176697d6641f656da5f4d984f83de554e963bd41b764ad79f18ae85fe83a34"
+      "url": "downloads/6a/6a8755feed0191929a39.csv",
+      "sha256": "6a8755feed0191929a39c8eda4d3686dd9b2e50523e0a52f86c5e318321fac6b"
     },
     {
-      "url": "downloads/92/92b189280ca5906ff3b6.csv.gz",
-      "sha256": "92b189280ca5906ff3b667792c9a688c44e16fd1007ef27c57a6572df6237106"
+      "url": "downloads/87/87c5ff732f516d03dabf.csv",
+      "sha256": "87c5ff732f516d03dabf636a0722a2a064da19c944ee6e0bebd253ccf5297919"
     },
     {
-      "url": "downloads/b6/b60a850e59f27c56e283.csv.gz",
-      "sha256": "b60a850e59f27c56e2837c38b8dcdbe32dfba2393256a098da909cbd0f9baecc"
+      "url": "downloads/9a/9a6309d70dad47d6c2c1.json",
+      "sha256": "9a6309d70dad47d6c2c154946692d24bfbae4bc4d40afa67e4a041c61e1e1381"
     },
     {
-      "url": "downloads/b7/b7e2861912ffdd338279.json",
-      "sha256": "b7e2861912ffdd3382799fea8807839f23935cede643624e9cb56872e2347e38"
+      "url": "downloads/a3/a3eab4a62ae6105f03ae.json",
+      "sha256": "a3eab4a62ae6105f03ae07ef1777a9e0e820e5785e5e88bcad43bb9696f269e9"
     },
     {
-      "url": "downloads/bb/bb0434dec247852e2036.json",
-      "sha256": "bb0434dec247852e2036d168a1c2acc9fab7c036ce71a35425395bd03b649a4c"
+      "url": "downloads/a8/a8af5db27477478ddd84.json",
+      "sha256": "a8af5db27477478ddd84571f5266a8fe0f29a0a0cf64320c5995a123970e347b"
     },
     {
-      "url": "downloads/c1/c1b5c36f8cb706e7e06a.csv.gz",
-      "sha256": "c1b5c36f8cb706e7e06a523a75410fe6c48061c7e20f17136cc69f67854cc11a"
+      "url": "downloads/ac/ac26f75bbc897d4668c4.json",
+      "sha256": "ac26f75bbc897d4668c45d169ab564254948f798d235f27b8f287ce0635f9975"
     },
     {
-      "url": "downloads/c9/c92a3a763f4a3f1b8686.json",
-      "sha256": "c92a3a763f4a3f1b8686f70cf873980c52e453b6fea034bd6af592c28ecc5d8d"
+      "url": "downloads/b7/b7573134ceafd7b4d075.json",
+      "sha256": "b7573134ceafd7b4d07536188deb926339b753a85c7fb058c07a818a568b5bf4"
     },
     {
-      "url": "downloads/cd/cd2e469f6e40483c5d8d.json",
-      "sha256": "cd2e469f6e40483c5d8d3bf848e2cc034a311113021fc788433302bf88546184"
+      "url": "downloads/ba/ba2ddd001ada5f9fa2f7.json",
+      "sha256": "ba2ddd001ada5f9fa2f7a42497a1a3bc456b753306c4ece914e8742e98bd5573"
     },
     {
-      "url": "downloads/ce/ce18ac91180bbf9f2b0d.json",
-      "sha256": "ce18ac91180bbf9f2b0d420f3207b6792a2c0532dbf2007e3a8686567f85ae89"
+      "url": "downloads/bb/bb02b42820db8df02f3b.csv",
+      "sha256": "bb02b42820db8df02f3b1d7577e107bdae3b7e5c75ceca4c55c08b67da09af01"
     },
     {
-      "url": "downloads/d1/d1c80b5eab4ad6cf6bdb.csv.gz",
-      "sha256": "d1c80b5eab4ad6cf6bdbd2ecd80a0eab7c2a792e580e0cd4e7fe13fd4a76c93a"
+      "url": "downloads/bb/bba423bef9134b808210.json",
+      "sha256": "bba423bef9134b8082102c348219b619623e0426abbc4f53da9aa24ceba634fb"
     },
     {
-      "url": "downloads/dd/dd13786a6a284372652b.json",
-      "sha256": "dd13786a6a284372652bc2c72132dbb898595b66cf66931dc30585c4417acb2f"
+      "url": "downloads/c9/c9cad4dbcdd0e4b2f865.tar.gz",
+      "sha256": "c9cad4dbcdd0e4b2f865327535604909cdedcfd9b152a9be32fb14633362e744"
     },
     {
-      "url": "downloads/e8/e89cd398c8ee5ffd10f5.json",
-      "sha256": "e89cd398c8ee5ffd10f5782b824f9a4ddb6086e7f0499c19cf15915fd051dc5c"
+      "url": "downloads/cc/ccd0942650e46ab1e5bf.json",
+      "sha256": "ccd0942650e46ab1e5bf17c23f7d8c64ff63a59edc5cded11628067b675f6391"
     },
     {
-      "url": "downloads/e9/e9229a35a0ac775eda4a.csv",
-      "sha256": "e9229a35a0ac775eda4a49703e12a76e6ca6abc2cf3868ef291c34c8204a9ed7"
+      "url": "downloads/d4/d4aa855fe18861df5428.json",
+      "sha256": "d4aa855fe18861df54285849902d48de9520aa17139779de421b9705b3dc4d37"
     },
     {
-      "url": "downloads/ee/eee74252e7ca3fe02fa1.json",
-      "sha256": "eee74252e7ca3fe02fa104a97bd32fbe9fb10c7135306bd89f654bebaf7845e3"
+      "url": "downloads/df/dfa73164a30e7cdcfe19.json",
+      "sha256": "dfa73164a30e7cdcfe196100694bd922d74dc4d54602b2dbcbaa284ffac1f857"
     },
     {
-      "url": "downloads/f4/f460036c88d3eb9818c1.csv",
-      "sha256": "f460036c88d3eb9818c16744d7a2679c0695d0532c727d98b78d818574efdd61"
+      "url": "downloads/ee/ee9018e80b8081174c8a.json",
+      "sha256": "ee9018e80b8081174c8a4a2534175f15c847b3f06206694b35a9691b10049ff3"
     },
     {
-      "url": "downloads/f5/f5ebbae477dc91f10ee0.json",
-      "sha256": "f5ebbae477dc91f10ee098c6c6f60bf4e13655462026ba892f9f46daa6359b25"
+      "url": "downloads/ef/ef66135f2f041c38b4da.csv.gz",
+      "sha256": "ef66135f2f041c38b4daa7a8ada63083659be1262ee826971fd5e496c91cc64e"
     },
     {
-      "url": "downloads/f8/f877cc26f78bcb75ebe1.json",
-      "sha256": "f877cc26f78bcb75ebe1db95beb4e05dc2c1b765d13fcceeeffe8efa6f4e6600"
-    },
-    {
-      "url": "downloads/f8/f8accb38a96a438261cf.csv",
-      "sha256": "f8accb38a96a438261cf2c36841eba44537c2702768174f63a761373ec1f75b5"
-    },
-    {
-      "url": "downloads/fa/fa484a25a848443ca21c.json",
-      "sha256": "fa484a25a848443ca21c89a0f74fc808e7fc3b2060d3f3893ab9be777ca4e744"
-    },
-    {
-      "url": "downloads/fb/fb702d9fc0075783dcf8.json",
-      "sha256": "fb702d9fc0075783dcf8114fc74a5a3ea7c3d9bc332b8c6388f1096db49f7442"
-    },
-    {
-      "url": "downloads/fd/fda91805002511db4b8f.json",
-      "sha256": "fda91805002511db4b8f5f42dba8405a50638c5a82e220365773274bd0d88530"
+      "url": "downloads/f2/f2dccd3834ed4793cf6f.csv",
+      "sha256": "f2dccd3834ed4793cf6ffddb2e3ac6d6b7788e382facb95664ad3af8480c4d70"
     }
   ],
   "pendingSources": [
@@ -3601,7 +3735,7 @@
       ],
       "url": "https://quality.data.gov.tw/dq_download_json.php?nid=174583&md5_url=1e15f63c2b84216932aec07cbedca09e",
       "reason": "資料品質平台 JSON 回傳 HTML；官方 CSV 原檔 SHA-256 未變，與已發布 JSON 19 筆欄位值一致。",
-      "retryDate": "2026-12-27"
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -3610,7 +3744,15 @@
       ],
       "url": "https://info.nhi.gov.tw/api/inae5000/inae5001s01/SQL0001",
       "reason": "健保署查詢 API 將 33119B 列於第一節，正式修正規定列於第二節；已依正式規定分類，待 API 標記同步。",
-      "retryDate": "2026-12-27"
+      "retryDate": "2026-12-28"
+    },
+    {
+      "datasets": [
+        "nurse-exam-statistics"
+      ],
+      "url": "https://www.mohw.gov.tw/dl-98747-168964b9-6ad1-403a-8a0a-def45ce55341.html",
+      "reason": "原表11列及格率與依人數計算比率差異超過0.01百分點；已並列原表及計算值，待主管機關說明或更正。",
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -3618,7 +3760,7 @@
         "service-project"
       ],
       "url": "https://ma.mohw.gov.tw/Accessibility/BASSearch/MASearchBAS",
-      "reason": "今日健保署名冊再確認豐安醫院於2026-12-17終止合約或歇業。衛福部醫事查詢須輸入驗證碼，開業登記仍待主管機關核實。",
+      "reason": "今日健保署名冊 SHA-256 再核對豐安醫院於2026-12-17終止合約或歇業。衛福部醫事機構查詢頁HTTP 200，仍須輸入圖形驗證碼，開業登記待主管機關核實。",
       "institution": {
         "id": "1536010046",
         "name": "豐安醫院",
@@ -3626,7 +3768,7 @@
         "contractEnded": "2026-12-17",
         "registration": "pending"
       },
-      "retryDate": "2026-12-27"
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -3688,24 +3830,15 @@
         "https://www.mohw.gov.tw/dl-101385-bf886578-5385-41b6-812c-369a3810ab81.html"
       ],
       "fetchErrors": {},
-      "retryDate": "2026-12-27"
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
-        "drg-icd-index",
         "tw-drg"
       ],
-      "url": "https://www.nhi.gov.tw/ch/cp-6423-28784-2851-1.html",
-      "reason": "健保署分類表公告頁直接取得HTTP 403，瀏覽回傳網站維護中。既有兩份官方工作簿SHA-256未變，另行核對新公布的116年1–6月權重；分類表即時更新待重試。",
-      "retryDate": "2026-12-27"
-    },
-    {
-      "datasets": [
-        "annual-finance"
-      ],
-      "url": "https://www.nhi.gov.tw/ch/cp-6422-c4b77-3068-1.html",
-      "reason": "健保署公開財報公告頁直接取得HTTP 403，瀏覽回傳網站維護中；官方財報視覺化查詢261個院所代碼均成功且資料與前期一致（最新113年），公告頁待重試。",
-      "retryDate": "2026-12-27"
+      "url": "https://www.nhi.gov.tw/ch/dl-105003-52732e5d85cb4bce8bf63e37df3fd271-1.ods",
+      "reason": "健保署116年1–6月權重表ODS下載重試仍回傳HTTP 403；同一期官方XLSX與PDF SHA-256 均與昨日逐欄驗證1,068筆的版本一致。",
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -3714,8 +3847,8 @@
         "raw-118550-02"
       ],
       "url": "https://www.opendata.mohw.gov.tw/dataset/opendata/nh/118550/%E5%B0%88%E7%A7%91%E8%AD%B7%E7%90%86%E5%B8%AB%E7%94%84%E5%AF%A9%E5%8F%8A%E6%A0%BC%E4%BA%BA%E6%95%B8.csv",
-      "reason": "官方來源 TLS 憑證已過期",
-      "retryDate": "2026-12-27"
+      "reason": "官方來源 TLS 憑證已過期；歷史 CSV 已保留，另已核對衛福部較新甄審統計及認定資格效期原件。",
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -3724,8 +3857,8 @@
         "raw-118550-02"
       ],
       "url": "https://www.opendata.mohw.gov.tw/dataset/opendata/nh/118550/10906%E6%95%88%E6%9C%9F%E5%85%A7%E5%B0%88%E7%A7%91%E8%AD%B7%E7%90%86%E5%B8%AB%E8%A8%93%E7%B7%B4%E9%86%AB%E9%99%A2%E5%90%8D%E5%96%AE.csv",
-      "reason": "官方來源 TLS 憑證已過期",
-      "retryDate": "2026-12-27"
+      "reason": "官方來源 TLS 憑證已過期；歷史 CSV 已保留，另已核對衛福部較新甄審統計及認定資格效期原件。",
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -3735,7 +3868,7 @@
       ],
       "url": "https://ws.yunlin.gov.tw/001/Upload/539/opendata/15369/2252/e8eec00d-5d07-455d-a8b1-ae01c7c512a4.json",
       "reason": "官方 CSV SHA-256 未變，且與已發布 JSON 的全部 19 筆欄位值一致；官方 JSON 下載回傳 HTTP 403，待重試。",
-      "retryDate": "2026-12-27"
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -3745,7 +3878,7 @@
       ],
       "url": "https://ws.yunlin.gov.tw/001/Upload/539/opendata/15369/2253/9fbb55a2-7c20-4838-872c-c81d14ad1f41.json",
       "reason": "官方 CSV SHA-256 未變，且與已發布 JSON 的全部 19 筆欄位值一致；官方 JSON 下載回傳 HTTP 403，待重試。",
-      "retryDate": "2026-12-27"
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -3755,16 +3888,7 @@
       ],
       "url": "https://ws.yunlin.gov.tw/001/Upload/539/opendata/15369/2254/26a8c961-fedc-41e1-bfe9-29a7ab04051e.json",
       "reason": "官方 CSV SHA-256 未變，且與已發布 JSON 的全部 19 筆欄位值一致；官方 JSON 下載回傳 HTTP 403，待重試。",
-      "retryDate": "2026-12-27"
-    },
-    {
-      "datasets": [
-        "catalog-31648",
-        "raw-31648-01"
-      ],
-      "url": "https://oas.ocac.gov.tw/OCAC_openDATA/API/CSV_EXPORT?TableID=A0031648",
-      "reason": "僑委會官方 CSV 重試仍回傳 HTTP 500；政府資料目錄更新日期與資源網址未變，原件待重試。",
-      "retryDate": "2026-12-27"
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -3773,15 +3897,7 @@
       ],
       "url": "https://ws.yunlin.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTM1NjMvMjY4MDcxLzJmNjZiY2JiLWJlYTYtNDZhZC1iMDM3LTQ4ZTBjOTU4ZTk2OC5jc3Y%3d&n=MTA15bm057K%2b56We6Yar55mC6LOH5rqQ5qaC5rOB6KGoICgxKS5jc3Y%3d&icon=.csv",
       "reason": "舊下載轉址回傳 HTTP 403；官方直接 CSV 下載成功，SHA-256 與已發布原檔相同。",
-      "retryDate": "2026-12-27"
-    },
-    {
-      "datasets": [
-        "tw-drg"
-      ],
-      "url": "https://www.nhi.gov.tw/ch/dl-105003-52732e5d85cb4bce8bf63e37df3fd271-1.ods",
-      "reason": "健保署116年1–6月權重表ODS下載重試仍回傳HTTP 403；同一期官方XLSX及PDF已完整取得，逐欄比對1,068筆一致。",
-      "retryDate": "2026-12-27"
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -3790,58 +3906,8 @@
       ],
       "url": "https://web.pcc.gov.tw/",
       "reason": "索引已核對，OpenFun 明細查詢受限（HTTP 429）",
-      "count": 208,
+      "count": 195,
       "notices": [
-        {
-          "notice": "notice-20261222-bdm-1-71374175",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374175.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=115R022"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374122",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374122.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11501043"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374606",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374606.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.39&job_number=CHYI1150710"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374556",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374556.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=91110012&job_number=PR2025110301068"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374188",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374188.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=VGH11503Y"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374487",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374487.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=DR115B060"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374339",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374339.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=85313165&job_number=GH153110"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374193",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374193.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.50&job_number=KM115C03"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374741",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374741.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=UM151620"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374788",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374788.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1.1&job_number=YLH115B008"
-        },
         {
           "notice": "notice-20261222-bdm-1-71374879",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374879.xml",
@@ -3858,19 +3924,14 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.51.1.4&job_number=TT11510233"
         },
         {
-          "notice": "notice-20261222-bdm-1-71375248",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375248.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=UM151920"
-        },
-        {
           "notice": "notice-20261222-bdm-1-71375267",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375267.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.97.14.1&job_number=KMSH15228"
         },
         {
-          "notice": "notice-20261222-bdm-1-71375323",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375323.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.26.3&job_number=A115070-1"
+          "notice": "notice-20261222-bdm-1-71375248",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375248.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=UM151920"
         },
         {
           "notice": "notice-20261222-bdm-1-71375434",
@@ -3888,11 +3949,6 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.51.4&job_number=PTVGH-SP15940"
         },
         {
-          "notice": "notice-20261222-bdm-1-71375634",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375634.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.79.14.14&job_number=115FI06"
-        },
-        {
           "notice": "notice-20261222-bdm-1-71375644",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375644.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=TH11048A-2"
@@ -3901,11 +3957,6 @@
           "notice": "notice-20261222-bdm-2-71275612",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-2-71275612.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=38959305&job_number=M1501223-1-6"
-        },
-        {
-          "notice": "notice-20261222-bdm-2-71371773",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-2-71371773.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=115R025"
         },
         {
           "notice": "notice-20261222-bdm-3-71374109",
@@ -4021,6 +4072,11 @@
           "notice": "notice-20261223-bdm-1-71376087",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261223&fn=BDM-1-71376087.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.26.3&job_number=U116005"
+        },
+        {
+          "notice": "notice-20261223-bdm-1-71377531",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261223&fn=BDM-1-71377531.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.33&job_number=TYGH115263"
         },
         {
           "notice": "notice-20261223-bdm-1-71376190",
@@ -4218,11 +4274,6 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.71.5.36.11&job_number=11601"
         },
         {
-          "notice": "notice-20261223-bdm-1-71377531",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261223&fn=BDM-1-71377531.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.33&job_number=TYGH115263"
-        },
-        {
           "notice": "notice-20261223-bdm-1-71377585",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261223&fn=BDM-1-71377585.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.51.4&job_number=1150107003"
@@ -4406,6 +4457,21 @@
           "notice": "notice-20261223-aaa-71342299",
           "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNDIyOTk=",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.72&job_number=115bali-031"
+        },
+        {
+          "notice": "notice-20261224-bdm-3-71379833",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=BDM-3-71379833.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.42&job_number=TNHP1155028"
+        },
+        {
+          "notice": "notice-20261224-bdm-3-71379903",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=BDM-3-71379903.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=TM150810"
+        },
+        {
+          "notice": "notice-20261224-bdm-3-71378299",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=BDM-3-71378299.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=11506-0203"
         },
         {
           "notice": "notice-20261224-bdm-1-71378231",
@@ -4758,24 +4824,9 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=52004750&job_number=115CSMUH01-1"
         },
         {
-          "notice": "notice-20261224-bdm-3-71378299",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=BDM-3-71378299.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=11506-0203"
-        },
-        {
           "notice": "notice-20261224-bdm-3-71379538",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=BDM-3-71379538.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=TM150920"
-        },
-        {
-          "notice": "notice-20261224-bdm-3-71379833",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=BDM-3-71379833.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.42&job_number=TNHP1155028"
-        },
-        {
-          "notice": "notice-20261224-bdm-3-71379903",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=BDM-3-71379903.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=TM150810"
         },
         {
           "notice": "notice-20261224-bdm-3-71380092",
@@ -4833,7 +4884,7 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.37&job_number=CHH115216"
         }
       ],
-      "retryDate": "2026-12-27"
+      "retryDate": "2026-12-28"
     },
     {
       "datasets": [
@@ -4842,7 +4893,7 @@
       ],
       "url": "https://web.pcc.gov.tw/",
       "reason": "公告原件頁未能核對案號及日期，或連線失敗",
-      "count": 71,
+      "count": 84,
       "notices": [
         {
           "notice": "notice-20261221-bdm-1-71372488",
@@ -4850,9 +4901,9 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=115P086"
         },
         {
-          "notice": "notice-20261221-bdm-1-71372377",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372377.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.72&job_number=115bali-036"
+          "notice": "notice-20261221-bdm-1-71372429",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372429.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=115A022"
         },
         {
           "notice": "notice-20261221-bdm-1-71372335",
@@ -4860,19 +4911,9 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.48&job_number=115-LCY08"
         },
         {
-          "notice": "notice-20261221-bdm-1-71372429",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372429.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=115A022"
-        },
-        {
-          "notice": "notice-20261221-bdm-1-71372564",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372564.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=1150765J"
-        },
-        {
-          "notice": "notice-20261221-bdm-1-71372508",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372508.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=1150525V"
+          "notice": "notice-20261221-bdm-1-71372377",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372377.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.72&job_number=115bali-036"
         },
         {
           "notice": "notice-20261221-bdm-1-71372626",
@@ -4880,14 +4921,9 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=R115410V"
         },
         {
-          "notice": "notice-20261221-bdm-1-71372663",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372663.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=11521061"
-        },
-        {
-          "notice": "notice-20261221-bdm-1-71372644",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372644.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.45&job_number=HCTH11571"
+          "notice": "notice-20261221-bdm-1-71372508",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372508.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=1150525V"
         },
         {
           "notice": "notice-20261221-bdm-1-71372580",
@@ -4895,14 +4931,29 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=11512086"
         },
         {
-          "notice": "notice-20261221-bdm-1-71372861",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372861.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=TH150730"
+          "notice": "notice-20261221-bdm-1-71372564",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372564.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=1150765J"
+        },
+        {
+          "notice": "notice-20261221-bdm-1-71372644",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372644.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.45&job_number=HCTH11571"
         },
         {
           "notice": "notice-20261221-bdm-1-71372792",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372792.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=1150769J"
+        },
+        {
+          "notice": "notice-20261221-bdm-1-71372663",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372663.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=11521061"
+        },
+        {
+          "notice": "notice-20261221-bdm-1-71372861",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372861.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=TH150730"
         },
         {
           "notice": "notice-20261221-bdm-1-71372876",
@@ -4915,19 +4966,24 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.72&job_number=115bali-037"
         },
         {
+          "notice": "notice-20261221-bdm-1-71373072",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373072.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.9.6M.1&job_number=115127Y55"
+        },
+        {
           "notice": "notice-20261221-bdm-1-71373214",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373214.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.9.54.1.1&job_number=PD15307"
         },
         {
+          "notice": "notice-20261221-bdm-1-71373217",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373217.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.97.14.1&job_number=KMSH15215"
+        },
+        {
           "notice": "notice-20261221-bdm-1-71373236",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373236.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.9.54.1.1&job_number=PD15309"
-        },
-        {
-          "notice": "notice-20261221-bdm-1-71373072",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373072.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.9.6M.1&job_number=115127Y55"
         },
         {
           "notice": "notice-20261221-bdm-1-71373298",
@@ -4945,16 +5001,6 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=115A024"
         },
         {
-          "notice": "notice-20261221-bdm-1-71373217",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373217.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.97.14.1&job_number=KMSH15215"
-        },
-        {
-          "notice": "notice-20261221-bdm-1-71372699",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372699.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1.1&job_number=PA2600304"
-        },
-        {
           "notice": "notice-20261221-bdm-1-71373412",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373412.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.82&job_number=SP15646"
@@ -4970,19 +5016,14 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.37&job_number=CHH115001-1"
         },
         {
-          "notice": "notice-20261221-bdm-1-71373465",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373465.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.82&job_number=SP15623"
-        },
-        {
           "notice": "notice-20261221-bdm-1-71373470",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373470.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=R115411V"
         },
         {
-          "notice": "notice-20261221-bdm-1-71373668",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373668.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.39&job_number=CHYI1155313"
+          "notice": "notice-20261221-bdm-1-71373465",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373465.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.82&job_number=SP15623"
         },
         {
           "notice": "notice-20261221-bdm-1-71373542",
@@ -4990,19 +5031,29 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=R115413V"
         },
         {
+          "notice": "notice-20261221-bdm-1-71372699",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71372699.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1.1&job_number=PA2600304"
+        },
+        {
           "notice": "notice-20261221-bdm-1-71373684",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373684.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.82&job_number=ENG-1150092"
         },
         {
-          "notice": "notice-20261221-bdm-1-71373759",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373759.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.97.14.1&job_number=KMSH15226"
+          "notice": "notice-20261221-bdm-1-71373668",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373668.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.39&job_number=CHYI1155313"
         },
         {
           "notice": "notice-20261221-bdm-1-71373688",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373688.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.82&job_number=ENG-1150099"
+        },
+        {
+          "notice": "notice-20261221-bdm-1-71373759",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373759.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.97.14.1&job_number=KMSH15226"
         },
         {
           "notice": "notice-20261221-bdm-1-71373781",
@@ -5015,6 +5066,11 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=R115433V"
         },
         {
+          "notice": "notice-20261221-bdm-1-71373938",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373938.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=R115447V"
+        },
+        {
           "notice": "notice-20261221-bdm-2-71276123",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-2-71276123.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=M11515E"
@@ -5025,14 +5081,9 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.48&job_number=114lin-06"
         },
         {
-          "notice": "notice-20261221-bdm-1-71373938",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-1-71373938.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=R115447V"
-        },
-        {
-          "notice": "notice-20261221-bdm-3-71372415",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-3-71372415.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.39&job_number=CHYI1154636"
+          "notice": "notice-20261221-aaa-71375276",
+          "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzUyNzY=",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11509102"
         },
         {
           "notice": "notice-20261221-bdm-3-71373462",
@@ -5045,11 +5096,6 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=R115448V"
         },
         {
-          "notice": "notice-20261221-aaa-71375276",
-          "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzUyNzY=",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11509102"
-        },
-        {
           "notice": "notice-20261221-aaa-71374793",
           "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzQ3OTM=",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.31&job_number=z11514"
@@ -5060,9 +5106,24 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.37&job_number=CHH115215"
         },
         {
+          "notice": "notice-20261221-aaa-71374602",
+          "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzQ2MDI=",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.31&job_number=z11520"
+        },
+        {
           "notice": "notice-20261221-aaa-71374736",
           "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzQ3MzY=",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.9.6M.1&job_number=NYCUH1151105-42"
+        },
+        {
+          "notice": "notice-20261221-aaa-71375582",
+          "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzU1ODI=",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.97.14.1&job_number=KMSH15239"
+        },
+        {
+          "notice": "notice-20261221-bdm-3-71372415",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=BDM-3-71372415.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.39&job_number=CHYI1154636"
         },
         {
           "notice": "notice-20261221-aaa-71374286",
@@ -5085,69 +5146,14 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=11506-0214"
         },
         {
-          "notice": "notice-20261221-aaa-71375582",
-          "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzU1ODI=",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.97.14.1&job_number=KMSH15239"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374099",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374099.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.74&job_number=115211017"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374192",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374192.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.50&job_number=KM115C02"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374349",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374349.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80.6&job_number=116HC-C03"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374486",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374486.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=115S063K"
-        },
-        {
-          "notice": "notice-20261221-aaa-71375352",
-          "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzUzNTI=",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.26.3&job_number=Y115090"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71375163",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375163.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=TM150800"
-        },
-        {
-          "notice": "notice-20261221-aaa-71374602",
-          "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzQ2MDI=",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.31&job_number=z11520"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71375468",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375468.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=Z115897W"
-        },
-        {
-          "notice": "notice-20261222-bdm-3-71374104",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-3-71374104.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11501047"
-        },
-        {
-          "notice": "notice-20261222-bdm-3-71374987",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-3-71374987.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.44&job_number=115PT0113"
+          "notice": "notice-20261222-bdm-1-71374003",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374003.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=11606-0011"
         },
         {
           "notice": "notice-20261222-bdm-1-71374039",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374039.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.35&job_number=FYH1156003"
-        },
-        {
-          "notice": "notice-20261222-bdm-1-71374003",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374003.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=11606-0011"
         },
         {
           "notice": "notice-20261222-bdm-1-71374070",
@@ -5160,9 +5166,14 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11509057"
         },
         {
-          "notice": "notice-20261222-bdm-1-71374089",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374089.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11501041"
+          "notice": "notice-20261221-aaa-71375352",
+          "source": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzUzNTI=",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.26.3&job_number=Y115090"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374097",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374097.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=1150585V"
         },
         {
           "notice": "notice-20261222-bdm-1-71374094",
@@ -5175,9 +5186,9 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=1150717V"
         },
         {
-          "notice": "notice-20261222-bdm-1-71374097",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374097.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=1150585V"
+          "notice": "notice-20261222-bdm-1-71374067",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374067.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11509058"
         },
         {
           "notice": "notice-20261222-bdm-1-71374117",
@@ -5185,22 +5196,127 @@
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11509104"
         },
         {
+          "notice": "notice-20261222-bdm-1-71374099",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374099.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.74&job_number=115211017"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374192",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374192.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.50&job_number=KM115C02"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374089",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374089.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11501041"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374349",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374349.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80.6&job_number=116HC-C03"
+        },
+        {
           "notice": "notice-20261222-bdm-1-71374378",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374378.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.42&job_number=TNHP11510003"
         },
         {
-          "notice": "notice-20261222-bdm-1-71374067",
-          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374067.xml",
-          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11509058"
+          "notice": "notice-20261222-bdm-1-71374486",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374486.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=115S063K"
         },
         {
           "notice": "notice-20261222-bdm-1-71374867",
           "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374867.xml",
           "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=115G004"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71375163",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375163.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=TM150800"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71375468",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375468.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.80&job_number=Z115897W"
+        },
+        {
+          "notice": "notice-20261222-bdm-3-71374987",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-3-71374987.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.44&job_number=115PT0113"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374122",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374122.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11501043"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374188",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374188.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=VGH11503Y"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374175",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374175.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=115R022"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374193",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374193.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.50&job_number=KM115C03"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374339",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374339.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=85313165&job_number=GH153110"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374487",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374487.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=DR115B060"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374606",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374606.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.39&job_number=CHYI1150710"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374556",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374556.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=91110012&job_number=PR2025110301068"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374788",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374788.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1.1&job_number=YLH115B008"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71374741",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71374741.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.20.1&job_number=UM151620"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71375323",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375323.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.9.26.3&job_number=A115070-1"
+        },
+        {
+          "notice": "notice-20261222-bdm-1-71375634",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-1-71375634.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.79.14.14&job_number=115FI06"
+        },
+        {
+          "notice": "notice-20261222-bdm-2-71371773",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-2-71371773.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=3.32.81&job_number=115R025"
+        },
+        {
+          "notice": "notice-20261222-bdm-3-71374104",
+          "source": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=BDM-3-71374104.xml",
+          "detail": "https://pcc-api.openfun.app/api/tender?unit_id=A.21.100.34&job_number=MLH11501047"
         }
       ],
-      "retryDate": "2026-12-27"
+      "retryDate": "2026-12-28"
     }
   ],
   "sourceChecks": [
@@ -5246,7 +5362,7 @@
       "state": "candidate",
       "sha256": "bea5366d23bcddbf8a847b0918ca41dd736204388d99a97534b3586a9dada4cf",
       "bytes": 8874311,
-      "lastModified": "Fri, 25 Dec 2026 22:03:52 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:02:47 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5255,7 +5371,7 @@
       "state": "same",
       "sha256": "d03edacd52c09033ecbd7211425ef5099721323085d8f7260a0fd75f91d889e8",
       "bytes": 680100,
-      "lastModified": "Fri, 25 Dec 2026 22:03:53 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:02:48 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5283,7 +5399,7 @@
     {
       "url": "https://www.rsna.org/practice-tools/data-tools-and-standards/radlex-radiology-lexicon",
       "state": "announcement",
-      "sha256": "01098bbc8fc95cfd070da56d461e2b45314cab6f84563cc8886762aa066d3fae",
+      "sha256": "3c93118702e1f0b486e9befbad8b490c6af29627fe7bd65d327a1b4349cec2bc",
       "bytes": 106798,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -5337,7 +5453,7 @@
       "state": "same",
       "sha256": "6ca4983bf38b6d5e0ecf62d4bf3c0f0d9722c25eee3e8bc5bbdb32e154a67141",
       "bytes": 1089830,
-      "lastModified": "Fri, 25 Dec 2026 22:03:55 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:02:50 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5346,7 +5462,7 @@
       "state": "same",
       "sha256": "8f6acb8c2048386db7f0aba046413641a57d4b8ddb9444668866dba9656f05b8",
       "bytes": 1114670,
-      "lastModified": "Fri, 25 Dec 2026 22:03:56 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:02:50 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5397,15 +5513,14 @@
     {
       "url": "https://www.nhi.gov.tw/ch/cp-6423-28784-2851-1.html",
       "state": "error",
-      "error": "curl: (22) The requested URL returned error: 403",
-      "verification": "announcementUnavailableRelatedOfficialContentChecked"
+      "verification": "officialAnnouncementVerifiedByBrowser"
     },
     {
       "url": "https://www.nhi.gov.tw/ch/dl-101791-35954c3e1c594a3e8873062b4394c078-1.xlsx",
       "state": "same",
       "sha256": "d670de7780f20ac53b97c6028fdbf24831002dbc9554049fce43e89769d0411c",
       "bytes": 32034616,
-      "lastModified": "Fri, 25 Dec 2026 22:03:57 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:02:52 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5414,20 +5529,47 @@
       "state": "same",
       "sha256": "41bdddec05a0760a03a9dcea9b1310cc6f039dc1d56b9099bce9511814e6aefa",
       "bytes": 78182,
-      "lastModified": "Fri, 25 Dec 2026 22:03:58 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:02:52 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
     {
+      "url": "https://www.nhi.gov.tw/ch/dl-105002-feacb845f81d403f9c86465a1ddd5798-1.xlsx",
+      "state": "same",
+      "sha256": "feb499bfc3087298694f7b3d61e78179601e393cb7f66083e88946a5dc1154e1",
+      "bytes": 81175,
+      "lastModified": "Sat, 26 Dec 2026 22:02:53 GMT",
+      "http": 200,
+      "verification": "sha256SameAsPreviousCheck"
+    },
+    {
+      "url": "https://www.nhi.gov.tw/ch/dl-105004-92279a9841ad4a2c8c0cf3aa3464ce15-1.pdf",
+      "state": "same",
+      "sha256": "459f81f48cb04af3bab28615b32013d1681edde70295f621239d856257944538",
+      "bytes": 901184,
+      "lastModified": "Sat, 26 Dec 2026 22:02:53 GMT",
+      "http": 200,
+      "verification": "sha256SameAsPreviousCheck"
+    },
+    {
+      "url": "https://www.nhi.gov.tw/ch/cp-6451-53258-2851-1.html",
+      "state": "error",
+      "verification": "officialAnnouncementVerifiedByBrowser"
+    },
+    {
+      "url": "https://www.nhi.gov.tw/ch/dl-105003-52732e5d85cb4bce8bf63e37df3fd271-1.ods",
+      "state": "error",
+      "error": "curl: (22) The requested URL returned error: 403"
+    },
+    {
       "url": "https://www.nhi.gov.tw/ch/cp-6422-c4b77-3068-1.html",
       "state": "error",
-      "error": "curl: (22) The requested URL returned error: 403",
-      "verification": "announcementUnavailableRelatedOfficialContentChecked"
+      "verification": "officialAnnouncementVerifiedByBrowser"
     },
     {
       "url": "https://dep.mohw.gov.tw/doma/cp-3175-15984-106.html",
       "state": "candidate",
-      "sha256": "3c5a1cd0b788b0979fed1516866002c13c0fc297cb2a362bff2d07fb38c9b918",
+      "sha256": "b7f6db5471e93942672fd9a72191c1a586ec6215c33ac302220ae5707024f45c",
       "bytes": 23503,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -5443,7 +5585,7 @@
     {
       "url": "https://www.ntuh.gov.tw/sw/Download.action?agroup=c",
       "state": "announcement",
-      "sha256": "a7d68e6132d1f9b8fae5292f60a6467413dbc98f40d2be0a3c989523650764c9",
+      "sha256": "f94796feb647641dd4d25c99d420bac888f0f5e2df62b752e5566820b7049ec0",
       "bytes": 64733,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -5502,7 +5644,7 @@
       "state": "candidate",
       "sha256": "486bdd31f4047491abda75097c14752bc74b48d3d651a5907a8d72a5d99efaff",
       "bytes": 1333633,
-      "lastModified": "Fri, 25 Dec 2026 22:03:58 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:02:57 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5511,7 +5653,7 @@
       "state": "candidate",
       "sha256": "8641c7b3ae49648d978201e3a5aa51197de82f658b6f54507da3ce0695e81289",
       "bytes": 1615013,
-      "lastModified": "Fri, 25 Dec 2026 22:03:59 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:02:58 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5520,7 +5662,7 @@
       "state": "candidate",
       "sha256": "cb66d8038bdb71740e38ddc68e13a7f3b9ae0813697ff1f387421cb4acabb234",
       "bytes": 344434,
-      "lastModified": "Fri, 25 Dec 2026 22:04:00 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:00 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5529,7 +5671,7 @@
       "state": "candidate",
       "sha256": "f730878664f60b7a9915fafbc0adb6d8eecd45754b2858260667743db56cf7ba",
       "bytes": 1333548,
-      "lastModified": "Fri, 25 Dec 2026 22:04:01 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:00 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5538,7 +5680,7 @@
       "state": "candidate",
       "sha256": "f26abd4c18735220d50a9915d92c2758fa7b98b314528ba6d6e23f26c8431431",
       "bytes": 1614850,
-      "lastModified": "Fri, 25 Dec 2026 22:04:02 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:01 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5547,7 +5689,7 @@
       "state": "candidate",
       "sha256": "a4fc8443b02073946061f5638f92db5383abeb3ffac70b14e12c4575262679ea",
       "bytes": 343661,
-      "lastModified": "Fri, 25 Dec 2026 22:04:03 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:02 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5556,7 +5698,7 @@
       "state": "candidate",
       "sha256": "0595e90a5b629e6e31192314385bc45f90dbf9e0ecf4589495b4352fbba29662",
       "bytes": 1340957,
-      "lastModified": "Fri, 25 Dec 2026 22:04:04 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:02 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5565,7 +5707,7 @@
       "state": "candidate",
       "sha256": "e2a7d3bed95c308daf34b48693ded74c92919431229c1b6fa8dc84e00002add7",
       "bytes": 1622436,
-      "lastModified": "Fri, 25 Dec 2026 22:04:05 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:03 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5574,7 +5716,7 @@
       "state": "candidate",
       "sha256": "31c910b5a2ad848954e4a039842ff1608881e44a433ea97cf0fa4284a8a10c33",
       "bytes": 344626,
-      "lastModified": "Fri, 25 Dec 2026 22:04:06 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:04 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5583,7 +5725,7 @@
       "state": "candidate",
       "sha256": "233d7c430cfd7aa81fe141acac3b3ed91ae8dbe417240ae649c5a6ec504244d0",
       "bytes": 1341314,
-      "lastModified": "Fri, 25 Dec 2026 22:04:08 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:05 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5592,7 +5734,7 @@
       "state": "candidate",
       "sha256": "7e08633fc0eb577ff76860808d425dba3d7e63dadbcfb831a195d40bcdd31434",
       "bytes": 1622335,
-      "lastModified": "Fri, 25 Dec 2026 22:04:09 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:06 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5601,7 +5743,7 @@
       "state": "candidate",
       "sha256": "71edbd8b5a8d1da5284709f3147ee6f1865bda6cc5ae0df701df333b20de38e9",
       "bytes": 344708,
-      "lastModified": "Fri, 25 Dec 2026 22:04:10 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:07 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5610,7 +5752,7 @@
       "state": "candidate",
       "sha256": "359aba3f7c2e80aab5f20628f4729f419a18c5ce8296e6e1a1e7ccdaa7d83d6d",
       "bytes": 1343017,
-      "lastModified": "Fri, 25 Dec 2026 22:04:11 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:08 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5619,7 +5761,7 @@
       "state": "candidate",
       "sha256": "51f469f6a162937f8f928bc715f03e269a6443dd0677d870fd3a0c13d9034819",
       "bytes": 1625072,
-      "lastModified": "Fri, 25 Dec 2026 22:04:12 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:09 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5628,7 +5770,7 @@
       "state": "candidate",
       "sha256": "bc47b6ae665e72d303ebde9740ecde04219b16c8ac4997d7d7af61a33a54ce75",
       "bytes": 345656,
-      "lastModified": "Fri, 25 Dec 2026 22:04:13 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:09 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5637,7 +5779,7 @@
       "state": "candidate",
       "sha256": "2e3ccaf12476fa5cebad80be2ab2be73add49de3a6df7bbdc1425ea1bb234594",
       "bytes": 1360617,
-      "lastModified": "Fri, 25 Dec 2026 22:04:14 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:10 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5646,7 +5788,7 @@
       "state": "candidate",
       "sha256": "346bbe808de2ea455f214de6fb1ac0955bd85cce00611a3b089ecef3fc5823d7",
       "bytes": 1482406,
-      "lastModified": "Fri, 25 Dec 2026 22:04:15 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:10 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5655,7 +5797,7 @@
       "state": "candidate",
       "sha256": "32b5f8581a93b9f8d6db0fb38c297e979a25fe0c839d226826e0990fc8f95d1c",
       "bytes": 345454,
-      "lastModified": "Fri, 25 Dec 2026 22:04:16 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:11 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5664,7 +5806,7 @@
       "state": "candidate",
       "sha256": "b1f9fad7af94298bfc64ac8e93d1feb0651c9577f7f08d2d818ba9ed8770cf6b",
       "bytes": 1377059,
-      "lastModified": "Fri, 25 Dec 2026 22:04:16 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:11 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5673,7 +5815,7 @@
       "state": "candidate",
       "sha256": "e25109cd7388c284aab5cb3784a0688370262e8c0f69b60bf11bf35662c489b7",
       "bytes": 1692133,
-      "lastModified": "Fri, 25 Dec 2026 22:04:17 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:12 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5682,7 +5824,7 @@
       "state": "candidate",
       "sha256": "26870e427da54a4ad553fe939e56fb73d0b5d457312da3f48c4aa386d78000b0",
       "bytes": 349570,
-      "lastModified": "Fri, 25 Dec 2026 22:04:18 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:12 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5691,7 +5833,7 @@
       "state": "candidate",
       "sha256": "b0322ffbda55c488983d4847790356dc462ebee7ddaa09776c68b1f86edc06d7",
       "bytes": 1377408,
-      "lastModified": "Fri, 25 Dec 2026 22:04:18 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:13 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5700,7 +5842,7 @@
       "state": "candidate",
       "sha256": "ab4ed17db62045669c7e7626fc294419025618e4112c6a71f86172f4022996dd",
       "bytes": 1692318,
-      "lastModified": "Fri, 25 Dec 2026 22:04:18 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:13 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5709,7 +5851,7 @@
       "state": "candidate",
       "sha256": "b2c5ee7e668177cd304afde61bc4027d47bd3e7be55e4d06a80587e80bf4a893",
       "bytes": 350641,
-      "lastModified": "Fri, 25 Dec 2026 22:04:19 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:14 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5718,7 +5860,7 @@
       "state": "candidate",
       "sha256": "20480898c11a8c2d3d71792cc4004c5d1ab0a7486093033dc50756cfec56b172",
       "bytes": 1377110,
-      "lastModified": "Fri, 25 Dec 2026 22:04:19 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:15 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5727,7 +5869,7 @@
       "state": "candidate",
       "sha256": "a33253be7e835a72422ee9d864ba662a2e4b05353c85a2b4615f6c0462d7d024",
       "bytes": 1692322,
-      "lastModified": "Fri, 25 Dec 2026 22:04:19 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:16 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5736,7 +5878,7 @@
       "state": "candidate",
       "sha256": "c4cbb315f277eb3477ec411e54a8730eeef4bfd05a7fa787a92f11b5708b4ef6",
       "bytes": 350793,
-      "lastModified": "Fri, 25 Dec 2026 22:04:20 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:16 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5745,7 +5887,7 @@
       "state": "candidate",
       "sha256": "11241d2a7fdcf5597589e0da141ea17eb7fe9a650535cfbfe62e587a3b778915",
       "bytes": 1374616,
-      "lastModified": "Fri, 25 Dec 2026 22:04:21 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:17 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5754,7 +5896,7 @@
       "state": "candidate",
       "sha256": "655625048462790bc768d2e832eb770379a7e29804536b0b301dcd6b7c1aba19",
       "bytes": 1689136,
-      "lastModified": "Fri, 25 Dec 2026 22:04:21 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:18 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5763,7 +5905,7 @@
       "state": "candidate",
       "sha256": "cabdc57f691567ab0e0c8536f364a3852b600eca897f2586e0bc42d0f485abac",
       "bytes": 350579,
-      "lastModified": "Fri, 25 Dec 2026 22:04:22 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:19 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5772,7 +5914,7 @@
       "state": "candidate",
       "sha256": "bea80b7bea4861f133ae5d5dc956a5a7c8403fdad0498ac5153541ff16e3d599",
       "bytes": 1391852,
-      "lastModified": "Fri, 25 Dec 2026 22:04:23 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:20 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5781,7 +5923,7 @@
       "state": "candidate",
       "sha256": "1fa78b3e1bf722b15f604a3e8f7b1bfe75ae5337965dae688aa8632dbb3063d2",
       "bytes": 1721958,
-      "lastModified": "Fri, 25 Dec 2026 22:04:24 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:21 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5790,7 +5932,7 @@
       "state": "candidate",
       "sha256": "254bb021b954a7514e3410ef9e1fa5cb12ed924b24f181f3d6ec2cd33cb440c2",
       "bytes": 350047,
-      "lastModified": "Fri, 25 Dec 2026 22:04:25 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:21 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5799,7 +5941,7 @@
       "state": "candidate",
       "sha256": "ba484aa9af38387c10c37fe35d590639d129e8a90ac00f4c7d2dd4bf289eacb7",
       "bytes": 1396788,
-      "lastModified": "Fri, 25 Dec 2026 22:04:25 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:21 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5808,7 +5950,7 @@
       "state": "candidate",
       "sha256": "a183c3f7406d05f34fdfd9b2fbff6fe0106fdddd3aa5c57f221846892808ab37",
       "bytes": 1814091,
-      "lastModified": "Fri, 25 Dec 2026 22:04:26 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:21 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5817,7 +5959,7 @@
       "state": "candidate",
       "sha256": "d2fca02b406c04f465348aa50345e19fcf13ebe335b73adcb87a764959c4b964",
       "bytes": 348035,
-      "lastModified": "Fri, 25 Dec 2026 22:04:26 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:21 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5826,7 +5968,7 @@
       "state": "candidate",
       "sha256": "6c38a14094feea587e527a4a030dbdd230afe00fc21f6e6195bcea3f5ecd13f9",
       "bytes": 1816592,
-      "lastModified": "Fri, 25 Dec 2026 22:04:26 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:22 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5835,7 +5977,7 @@
       "state": "candidate",
       "sha256": "e0a69da5eb58a5a50f16bad6edce2131de97597eb44c8f85c34afe41caab4e1d",
       "bytes": 1404650,
-      "lastModified": "Fri, 25 Dec 2026 22:04:26 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:21 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5844,7 +5986,7 @@
       "state": "candidate",
       "sha256": "4f9ff164e6b46a86a75537fbc7a58256a547a381edc2f8a1bb992b2a2fe2bd99",
       "bytes": 1822993,
-      "lastModified": "Fri, 25 Dec 2026 22:04:26 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:22 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5853,7 +5995,7 @@
       "state": "candidate",
       "sha256": "e61ec14ba42f51c7154613945fcb59d24298de54d361a46fb1a25f8ca8806047",
       "bytes": 353829,
-      "lastModified": "Fri, 25 Dec 2026 22:04:27 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:22 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5862,7 +6004,7 @@
       "state": "candidate",
       "sha256": "95864ad43ce64c7c14eec6d6bf70a8c1320a8a58a78f606e292863f343ff4bd3",
       "bytes": 1404605,
-      "lastModified": "Fri, 25 Dec 2026 22:04:27 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:22 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5871,7 +6013,7 @@
       "state": "candidate",
       "sha256": "57750b4c493ff734f9e83c4242b0a77d2eacb3e53705498ccb275d51efaba0e9",
       "bytes": 1823412,
-      "lastModified": "Fri, 25 Dec 2026 22:04:27 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:22 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5880,7 +6022,7 @@
       "state": "candidate",
       "sha256": "f730eebab94575533838760ed9a5605c0938f422541afdeebcbc5c6364fff3fd",
       "bytes": 350231,
-      "lastModified": "Fri, 25 Dec 2026 22:04:27 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:22 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5889,7 +6031,7 @@
       "state": "candidate",
       "sha256": "f633c1866abfbe2971028e72dfde2df1c4b3f731690f6245c91f1af1ffd074c9",
       "bytes": 1404449,
-      "lastModified": "Fri, 25 Dec 2026 22:04:28 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:23 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5898,7 +6040,7 @@
       "state": "candidate",
       "sha256": "cab9d64cc73e3e3830dac8e5d6419d68b5119f199f1ba12d7ebd981cb2e8d146",
       "bytes": 1823180,
-      "lastModified": "Fri, 25 Dec 2026 22:04:28 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:23 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5907,7 +6049,7 @@
       "state": "candidate",
       "sha256": "0e70fd8b2fac476e6a06f385cb6cb3d814c56cf2fd692ad9a8f5495d6f20341f",
       "bytes": 352519,
-      "lastModified": "Fri, 25 Dec 2026 22:04:28 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:23 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5916,7 +6058,7 @@
       "state": "candidate",
       "sha256": "a4e6c92a095eb673ca555bc625b0d6211179164e9d032b612df9fc71e965ba8d",
       "bytes": 1407165,
-      "lastModified": "Fri, 25 Dec 2026 22:04:29 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:23 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5925,7 +6067,7 @@
       "state": "candidate",
       "sha256": "04b2193ced5c0d54e419ba3841034b145a14d713d5d773e62ebe67f570d5d7b8",
       "bytes": 1672154,
-      "lastModified": "Fri, 25 Dec 2026 22:04:29 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:24 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5934,7 +6076,7 @@
       "state": "candidate",
       "sha256": "0228f124bc80858cfdfac8217d7f2f8f78b487a248cd6447900c534908665f04",
       "bytes": 351070,
-      "lastModified": "Fri, 25 Dec 2026 22:04:29 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:24 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5943,7 +6085,7 @@
       "state": "candidate",
       "sha256": "84ca07b6f89a97a68c380c6c4423b484a48018afbbc40ff81a128972312bbf4c",
       "bytes": 1404640,
-      "lastModified": "Fri, 25 Dec 2026 22:04:30 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:24 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5952,7 +6094,7 @@
       "state": "candidate",
       "sha256": "95d43be8c6f3140488812ffa474e7724f8781c65d66f41c4daf1ad6992622d8a",
       "bytes": 1823538,
-      "lastModified": "Fri, 25 Dec 2026 22:04:30 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:24 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5961,7 +6103,7 @@
       "state": "candidate",
       "sha256": "22f23569ed8b43be1f5c959e9ed04e139fe59e9fc64982dd6b65eeb130f0d817",
       "bytes": 351002,
-      "lastModified": "Fri, 25 Dec 2026 22:04:30 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:25 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5970,7 +6112,7 @@
       "state": "candidate",
       "sha256": "6bd1ef9dabf443578e3b7d8c151d459c3d80cbbafb7b5fd407d477deb997d3a1",
       "bytes": 1406977,
-      "lastModified": "Fri, 25 Dec 2026 22:04:31 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:25 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5979,7 +6121,7 @@
       "state": "candidate",
       "sha256": "e69d6d96801b2a0a03d23e070b531e46b62f9e68afdcc85330c4eda937486082",
       "bytes": 1826178,
-      "lastModified": "Fri, 25 Dec 2026 22:04:31 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:25 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5988,7 +6130,7 @@
       "state": "candidate",
       "sha256": "417f7b7d7516cfaf2868910d82d395c065e12472f79081a8d597c77b2c8aeb31",
       "bytes": 350051,
-      "lastModified": "Fri, 25 Dec 2026 22:04:31 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:26 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -5997,7 +6139,7 @@
       "state": "candidate",
       "sha256": "a3f193af810519c839d500facd67438f172a714d007ded62c7ce2923adc4172f",
       "bytes": 1417180,
-      "lastModified": "Fri, 25 Dec 2026 22:04:32 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:26 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6006,7 +6148,7 @@
       "state": "candidate",
       "sha256": "67f71fd440aa649486d1c26df95b07740820af5cb1a991d7aa17dbdce717bcb4",
       "bytes": 1837004,
-      "lastModified": "Fri, 25 Dec 2026 22:04:32 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:26 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6015,7 +6157,7 @@
       "state": "candidate",
       "sha256": "da31e45dcd699af7228e24ae23af1365faf064be4b1c168a2c5bf271fc986bfb",
       "bytes": 352000,
-      "lastModified": "Fri, 25 Dec 2026 22:04:33 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:27 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6024,7 +6166,7 @@
       "state": "candidate",
       "sha256": "29df69ebabd86f3e5a42b18e764bd426bfff264086194c0c352d544f6f4c46c2",
       "bytes": 1409691,
-      "lastModified": "Fri, 25 Dec 2026 22:04:33 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:27 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6033,7 +6175,7 @@
       "state": "candidate",
       "sha256": "06c3e5ddfa48158664d7ebba72c3243a066be0b288eba1287d65ea329867f6d7",
       "bytes": 1616753,
-      "lastModified": "Fri, 25 Dec 2026 22:04:33 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:27 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6042,7 +6184,7 @@
       "state": "candidate",
       "sha256": "e32842e640d1514ded6e075a08837170ff69e524ce18160d5e53b0a8f1e2404d",
       "bytes": 351191,
-      "lastModified": "Fri, 25 Dec 2026 22:04:33 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:27 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6051,7 +6193,7 @@
       "state": "candidate",
       "sha256": "2b039ce4b6cd8758d9ed2e46fef94abe55045f5da6d0d606dc01f98d2525e91b",
       "bytes": 766504,
-      "lastModified": "Fri, 25 Dec 2026 22:04:33 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:28 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6060,7 +6202,7 @@
       "state": "candidate",
       "sha256": "a307483f62220ca6b72d6c9001cd3e891ca19e62e1965deed4e8e19a3d7dcc97",
       "bytes": 1631830,
-      "lastModified": "Fri, 25 Dec 2026 22:04:34 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:28 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6069,7 +6211,7 @@
       "state": "candidate",
       "sha256": "a9ff3aefa17d80ac44a1f94baae3895df8b8efec5b67f6e79064666d2f356724",
       "bytes": 350085,
-      "lastModified": "Fri, 25 Dec 2026 22:04:34 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:28 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6078,7 +6220,7 @@
       "state": "candidate",
       "sha256": "255cb1ecc9201a01868a2b23f1a51a5c3ab9c3ca8e7fcf5ce095365b8611d4f1",
       "bytes": 1412519,
-      "lastModified": "Fri, 25 Dec 2026 22:04:34 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:29 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6087,7 +6229,7 @@
       "state": "candidate",
       "sha256": "23eadc6ef480e1b16e31e051e9dbf4da2109dcad0f178368561eede90b696e15",
       "bytes": 1832726,
-      "lastModified": "Fri, 25 Dec 2026 22:04:35 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:29 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6096,7 +6238,7 @@
       "state": "candidate",
       "sha256": "11c2fc42c7a3427e79ff3dad905612a59cc36e4f1fb102249c33714eca1f9be0",
       "bytes": 350104,
-      "lastModified": "Fri, 25 Dec 2026 22:04:35 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:30 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6105,7 +6247,7 @@
       "state": "candidate",
       "sha256": "e60ae259b1dc3a6a8c22f6ef27a1944a659f740cc1d4c663a4b6bbf0d858b9c7",
       "bytes": 1427572,
-      "lastModified": "Fri, 25 Dec 2026 22:04:35 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:30 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6114,7 +6256,7 @@
       "state": "candidate",
       "sha256": "47aca81a0d97e1173bc401e4f6ed53d9219188e0e311d0097c7700c2686f035c",
       "bytes": 1644420,
-      "lastModified": "Fri, 25 Dec 2026 22:04:35 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:30 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6123,7 +6265,7 @@
       "state": "candidate",
       "sha256": "6328f217a065a03c64f3bb57f6bb531f1a3c817e2b9af347c154274dffead785",
       "bytes": 348366,
-      "lastModified": "Fri, 25 Dec 2026 22:04:36 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:31 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6132,7 +6274,7 @@
       "state": "candidate",
       "sha256": "0f349c3f4ad73c06726117900288cebd33d6a6fdbc2a4f1550487f5b1c3cbfdb",
       "bytes": 1338444,
-      "lastModified": "Fri, 25 Dec 2026 22:04:36 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:31 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6141,7 +6283,7 @@
       "state": "candidate",
       "sha256": "c790f4be0b8b890e3f4fb34be8d0933a58529f76cd918486d398a03c293a5264",
       "bytes": 1227491,
-      "lastModified": "Fri, 25 Dec 2026 22:04:37 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:32 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6150,7 +6292,7 @@
       "state": "candidate",
       "sha256": "b9a0412f13d29417890cea7b83f278ed27be3307d8950257dda971913f6de063",
       "bytes": 349015,
-      "lastModified": "Fri, 25 Dec 2026 22:04:38 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:32 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6159,7 +6301,7 @@
       "state": "candidate",
       "sha256": "0eb7c37208077f4255dc33aa21c125d4f2fe5d3c31d3b2b370075f259e75d516",
       "bytes": 1338382,
-      "lastModified": "Fri, 25 Dec 2026 22:04:38 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:33 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6168,7 +6310,7 @@
       "state": "candidate",
       "sha256": "f1385853e0f75323f5c8a1bb4cd45f7e1bdc0f059cd33dfa34d43dfd1e8543e5",
       "bytes": 1227393,
-      "lastModified": "Fri, 25 Dec 2026 22:04:38 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:33 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6177,7 +6319,7 @@
       "state": "candidate",
       "sha256": "e9f8b4c205bbecf3f49ea61e031ea859df1df45491c4b8d52db1ebcb7f1a3df5",
       "bytes": 349201,
-      "lastModified": "Fri, 25 Dec 2026 22:04:38 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:34 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6186,7 +6328,7 @@
       "state": "candidate",
       "sha256": "86909d5ef4267e56f2da2f453a7dfe03545b0570eebe27b6df6392b3bc70e6e1",
       "bytes": 1343349,
-      "lastModified": "Fri, 25 Dec 2026 22:04:39 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:34 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6195,7 +6337,7 @@
       "state": "candidate",
       "sha256": "056fa03c604af1413e78729f9895cf4c94695bed7b4bfe3c4e51cdb92f2a159f",
       "bytes": 1231030,
-      "lastModified": "Fri, 25 Dec 2026 22:04:40 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:34 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6204,7 +6346,7 @@
       "state": "candidate",
       "sha256": "2567aaae6caba2200e1060b90d9db50e1864f824893171e48d5b4772d755643b",
       "bytes": 349190,
-      "lastModified": "Fri, 25 Dec 2026 22:04:40 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:35 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6213,7 +6355,7 @@
       "state": "candidate",
       "sha256": "e2bf22a409982f7e9fb4b24f55a5e99fb4561582f39efa7673a5ad0951737beb",
       "bytes": 1342576,
-      "lastModified": "Fri, 25 Dec 2026 22:04:41 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:35 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6222,7 +6364,7 @@
       "state": "candidate",
       "sha256": "94a62a9473c1eda3d90950cbfbecb0e8ad11f67d233fe9a1a275e0598080f2ec",
       "bytes": 1230193,
-      "lastModified": "Fri, 25 Dec 2026 22:04:41 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:36 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6231,7 +6373,7 @@
       "state": "candidate",
       "sha256": "dd57b72c728c35931cdf2a58c9d2b7a9ae2bda745a3bbf7803a5f94290a2802d",
       "bytes": 348605,
-      "lastModified": "Fri, 25 Dec 2026 22:04:42 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:36 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6240,7 +6382,7 @@
       "state": "candidate",
       "sha256": "429fb27e95b590f8cabaa7542eb2d7f40bd6362a541f88d1905a05622abd822c",
       "bytes": 1346997,
-      "lastModified": "Fri, 25 Dec 2026 22:04:42 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:37 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6249,7 +6391,7 @@
       "state": "candidate",
       "sha256": "e73a51c0ed5b2e2700bc568e59e9733bff6e63683bd1d15111dc6d712721abc7",
       "bytes": 1233478,
-      "lastModified": "Fri, 25 Dec 2026 22:04:43 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:37 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6258,7 +6400,7 @@
       "state": "candidate",
       "sha256": "5838ef3768a9a243408ddfae957c66e702aa2576225b2ded5f8ddec05ae62152",
       "bytes": 343272,
-      "lastModified": "Fri, 25 Dec 2026 22:04:43 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:38 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6267,7 +6409,7 @@
       "state": "candidate",
       "sha256": "3c1b0e5e0d4cce6c95003b129b2938b480bd369750a0bacff3fa0e69d22bc4b1",
       "bytes": 1350042,
-      "lastModified": "Fri, 25 Dec 2026 22:04:44 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:38 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6276,7 +6418,7 @@
       "state": "candidate",
       "sha256": "b6868594d321836bea48e0dba7171d9e851866f3afd39a9c787e29680d7c1051",
       "bytes": 1245596,
-      "lastModified": "Fri, 25 Dec 2026 22:04:44 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:39 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6285,7 +6427,7 @@
       "state": "candidate",
       "sha256": "466415e31961cbeb26177429eb33b8473fc41e84e8c20d7c35d034a8d4a582ef",
       "bytes": 348457,
-      "lastModified": "Fri, 25 Dec 2026 22:04:45 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:39 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6294,7 +6436,7 @@
       "state": "candidate",
       "sha256": "117a125d8f7a49d3ca80c3523519440cc39e56e181bb46a42e4e0d15e70852d3",
       "bytes": 1351528,
-      "lastModified": "Fri, 25 Dec 2026 22:04:45 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:40 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6303,7 +6445,7 @@
       "state": "candidate",
       "sha256": "fac8898456e6c40f599ec664de887938b75ca82918561f44000ac5f2ecd7e330",
       "bytes": 1247536,
-      "lastModified": "Fri, 25 Dec 2026 22:04:45 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:40 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6312,7 +6454,7 @@
       "state": "candidate",
       "sha256": "99825e5699ab6f50a2522f9a069cb9257b45f85b72d9bdd12ee0d014fa51bd8e",
       "bytes": 349050,
-      "lastModified": "Fri, 25 Dec 2026 22:04:46 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:41 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6321,7 +6463,7 @@
       "state": "candidate",
       "sha256": "571e2502a539e37db8ebaff83750f657a428c98084eac8c86e7d70cba4448425",
       "bytes": 1349727,
-      "lastModified": "Fri, 25 Dec 2026 22:04:46 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:42 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6330,7 +6472,7 @@
       "state": "candidate",
       "sha256": "e7b197af61660b742cd760058ae5b4cb9def48a4f5c36bb7e177b61fd6ab6d0e",
       "bytes": 1245780,
-      "lastModified": "Fri, 25 Dec 2026 22:04:47 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:42 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6339,7 +6481,7 @@
       "state": "candidate",
       "sha256": "fe43f52ac5442d1983776bd9561f9b19732fc92f15ae317e3f8bbef506ca578a",
       "bytes": 347408,
-      "lastModified": "Fri, 25 Dec 2026 22:04:47 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:42 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6348,7 +6490,7 @@
       "state": "candidate",
       "sha256": "dee4d403931b6f72106d9e08e1f49d7decf48f234a58b4da5ae73b1e1f9b6b3f",
       "bytes": 1351379,
-      "lastModified": "Fri, 25 Dec 2026 22:04:48 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:42 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6357,7 +6499,7 @@
       "state": "candidate",
       "sha256": "95cc77e8c6bf7cc463efe777cc45b237cd50d226b3c284a570b71b69e80431e7",
       "bytes": 1247647,
-      "lastModified": "Fri, 25 Dec 2026 22:04:48 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:43 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6366,7 +6508,7 @@
       "state": "candidate",
       "sha256": "f79cde0e4eacfee99bf4e4a8d4c6e0cc59d7c15f688f7d6a2aa5fcb6a1e2dedd",
       "bytes": 347361,
-      "lastModified": "Fri, 25 Dec 2026 22:04:48 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:43 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6375,7 +6517,7 @@
       "state": "candidate",
       "sha256": "1ca29036993736da8fc0ebf705b78812e846c58c8d0d7151061dd903d49fdfe7",
       "bytes": 1351883,
-      "lastModified": "Fri, 25 Dec 2026 22:04:49 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:44 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6384,7 +6526,7 @@
       "state": "candidate",
       "sha256": "6987846543d53820c171b2362f29ec70cdaa2635d79ccbebfdef9119dfcbbcaa",
       "bytes": 1247119,
-      "lastModified": "Fri, 25 Dec 2026 22:04:49 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:44 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6393,7 +6535,7 @@
       "state": "candidate",
       "sha256": "eebae3c8f0f8f74331ae9e315217abbd73287e864288c8c11bf8a2c3eec5db39",
       "bytes": 347369,
-      "lastModified": "Fri, 25 Dec 2026 22:04:49 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:44 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6402,7 +6544,7 @@
       "state": "candidate",
       "sha256": "578e2d2a5dcbfb99b9ae77e11377bb68beae97a758b9cc2a2c3bd3ab5528e28e",
       "bytes": 1253137,
-      "lastModified": "Fri, 25 Dec 2026 22:04:50 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:45 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6411,7 +6553,7 @@
       "state": "candidate",
       "sha256": "e5a7cca5181f6f343882d7053754aa7d266616541ae84dd5741abe2022f48a84",
       "bytes": 348263,
-      "lastModified": "Fri, 25 Dec 2026 22:04:51 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:46 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6420,7 +6562,7 @@
       "state": "candidate",
       "sha256": "da3ea78285826e6c8b124de0beb5a82d497cae85be65bbacdb26ced16cdbdaea",
       "bytes": 1357746,
-      "lastModified": "Fri, 25 Dec 2026 22:04:51 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:47 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6429,7 +6571,7 @@
       "state": "candidate",
       "sha256": "b0ce57def7e1bdf313d918adca5a9aef3a3c656aa20dfa686fa8adb38f25d20e",
       "bytes": 1253249,
-      "lastModified": "Fri, 25 Dec 2026 22:04:51 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:47 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6438,7 +6580,7 @@
       "state": "candidate",
       "sha256": "855a4d1cc32f051dbe6f1d3a8f9e22a573e0cae3b5bade40dfbc34be7fa3b68f",
       "bytes": 348424,
-      "lastModified": "Fri, 25 Dec 2026 22:04:52 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:48 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6447,7 +6589,7 @@
       "state": "candidate",
       "sha256": "97a8b508351d1084f9e80639df65eaa83657315293241cffcdd5889bbe883bb8",
       "bytes": 1358173,
-      "lastModified": "Fri, 25 Dec 2026 22:04:53 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:48 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6456,7 +6598,7 @@
       "state": "candidate",
       "sha256": "25f561d0d352f44bdaf56157873dc4c5ece2120a545ccc77b78ee0b40f6d5698",
       "bytes": 1253032,
-      "lastModified": "Fri, 25 Dec 2026 22:04:54 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:49 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6465,7 +6607,7 @@
       "state": "candidate",
       "sha256": "e788ce8e73215fc5b0c6248c1e6b57c7cc484682b002608bcd931d43e3083406",
       "bytes": 348966,
-      "lastModified": "Fri, 25 Dec 2026 22:04:54 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:50 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6474,7 +6616,7 @@
       "state": "candidate",
       "sha256": "61477776aef43d1981a4930d2c731d178b52ad97dd0d80fc8c654bbd244706df",
       "bytes": 1358459,
-      "lastModified": "Fri, 25 Dec 2026 22:04:55 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:50 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6483,7 +6625,7 @@
       "state": "candidate",
       "sha256": "9d820968f6c8d947b17653a8af522b7626799b71a80bf4582630fb1140e42773",
       "bytes": 1253078,
-      "lastModified": "Fri, 25 Dec 2026 22:04:55 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:51 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6492,7 +6634,7 @@
       "state": "candidate",
       "sha256": "d11fe4671faf54b1525eff6ff9050eb9d988c0e4da3917155dcd7dc41b2ef800",
       "bytes": 350290,
-      "lastModified": "Fri, 25 Dec 2026 22:04:56 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:52 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6501,7 +6643,7 @@
       "state": "candidate",
       "sha256": "d66553f9e0c3d10e147aa0e9f1a9688a7924f47e63df043a6c55140af0e64d9d",
       "bytes": 1374170,
-      "lastModified": "Fri, 25 Dec 2026 22:04:57 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:52 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6510,7 +6652,7 @@
       "state": "candidate",
       "sha256": "8eccd434a4bb5c31c77e1c092c74f9a64f60fc24b0007f7f6728ff58aba54563",
       "bytes": 1256969,
-      "lastModified": "Fri, 25 Dec 2026 22:04:57 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:53 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6519,7 +6661,7 @@
       "state": "candidate",
       "sha256": "9b68d27f7e316ef895c57def181f2519b4392a9ec788bb205132afc7b75e3987",
       "bytes": 350282,
-      "lastModified": "Fri, 25 Dec 2026 22:04:58 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:54 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6528,7 +6670,7 @@
       "state": "candidate",
       "sha256": "b3504f3265ea7f0767e0c746621d68f0ac618ef6dd0c8d56232d24f608568cb6",
       "bytes": 1374345,
-      "lastModified": "Fri, 25 Dec 2026 22:04:59 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:54 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6537,7 +6679,7 @@
       "state": "candidate",
       "sha256": "81a607bab28c7dd2d9846464628e256cf0eccacb3efea289def1ae1fbe5993b3",
       "bytes": 1256837,
-      "lastModified": "Fri, 25 Dec 2026 22:04:59 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:55 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6546,7 +6688,7 @@
       "state": "candidate",
       "sha256": "cdf09a29d9d3db22062ba92389059ae5be1afc2eeb793c66adeec3aad2dcb4ba",
       "bytes": 351525,
-      "lastModified": "Fri, 25 Dec 2026 22:04:59 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:55 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6555,7 +6697,7 @@
       "state": "candidate",
       "sha256": "124ca480cec1f50475ae8d3c42ecf2498ec4b7990bcf180bf067aa967576ff91",
       "bytes": 1374174,
-      "lastModified": "Fri, 25 Dec 2026 22:05:00 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:56 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6564,7 +6706,7 @@
       "state": "candidate",
       "sha256": "803879637d643150cba92f5fde0577f046257ec6b27a3b2342ab7c39367b623a",
       "bytes": 1256424,
-      "lastModified": "Fri, 25 Dec 2026 22:05:01 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:57 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6573,7 +6715,7 @@
       "state": "candidate",
       "sha256": "2372a972b2666a52c076304ba0e8e9e2cc759523400e7d85008880c60fba93c9",
       "bytes": 350696,
-      "lastModified": "Fri, 25 Dec 2026 22:05:00 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:57 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6582,7 +6724,7 @@
       "state": "candidate",
       "sha256": "16b8d8b4d05efdaa42e48d5bbb7e3372b6621d3a1991cdd1957fd90cf9338cbc",
       "bytes": 1374358,
-      "lastModified": "Fri, 25 Dec 2026 22:05:01 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:57 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6591,7 +6733,7 @@
       "state": "candidate",
       "sha256": "f2c5b419d27809e67e79a31dbdd81a1016be39411610f71e0a7f70d7a25032a6",
       "bytes": 1256394,
-      "lastModified": "Fri, 25 Dec 2026 22:05:02 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:58 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6600,7 +6742,7 @@
       "state": "candidate",
       "sha256": "0b276e11eaa91f5667d201b3dd8dc9fbf713959a0aa5abf462532f264b9a40eb",
       "bytes": 352163,
-      "lastModified": "Fri, 25 Dec 2026 22:05:02 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:59 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6609,7 +6751,7 @@
       "state": "candidate",
       "sha256": "ac8d7e0a3b687f62e01b3d0ea3d592b6d00f4d6dd09a6db4eb48916dbc6fc66c",
       "bytes": 1373455,
-      "lastModified": "Fri, 25 Dec 2026 22:05:03 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:59 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6618,7 +6760,7 @@
       "state": "candidate",
       "sha256": "5990c4d6218648d25074363192870e30efdce951554551cf246b55e726264bf1",
       "bytes": 1256793,
-      "lastModified": "Fri, 25 Dec 2026 22:05:03 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:03:59 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6627,7 +6769,7 @@
       "state": "candidate",
       "sha256": "ca66fb0925d9149ce66744bf948fd2551a5ba394d10c4e8446ad55a988437a35",
       "bytes": 352135,
-      "lastModified": "Fri, 25 Dec 2026 22:05:04 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:04:00 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6636,7 +6778,7 @@
       "state": "candidate",
       "sha256": "4de4d8655823a820a09a10cd720e134f9e40b5806e33a6adde6d9c616a0768df",
       "bytes": 1373832,
-      "lastModified": "Fri, 25 Dec 2026 22:05:04 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:04:00 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6645,7 +6787,7 @@
       "state": "candidate",
       "sha256": "cf14ebdaf3ee1dcc97b59a34fbfdba02f23cdbe8ddebfd07ee6cb1ae2e292fe6",
       "bytes": 1256749,
-      "lastModified": "Fri, 25 Dec 2026 22:05:05 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:04:01 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6654,7 +6796,7 @@
       "state": "candidate",
       "sha256": "f182cd553df1106315d37a4c34922764153863050113e107c03a0f5a1fe095db",
       "bytes": 353369,
-      "lastModified": "Fri, 25 Dec 2026 22:05:05 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:04:01 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6663,7 +6805,7 @@
       "state": "candidate",
       "sha256": "e63e69c641155814a911ca6bcdd8190aeeb008e8a9088eb8c88e8fbbbdf2623d",
       "bytes": 1373635,
-      "lastModified": "Fri, 25 Dec 2026 22:05:05 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:04:02 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6672,7 +6814,7 @@
       "state": "candidate",
       "sha256": "52df937ced8b8423a8ccb7bb7a85ca3534b78d4137e022acd206b8b117e11348",
       "bytes": 1256169,
-      "lastModified": "Fri, 25 Dec 2026 22:05:06 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:04:02 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6681,7 +6823,7 @@
       "state": "candidate",
       "sha256": "d716378a4195e58431f5f3683847376e287fda855925ff5518958c8364a12bb3",
       "bytes": 352171,
-      "lastModified": "Fri, 25 Dec 2026 22:05:06 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:04:03 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6690,7 +6832,7 @@
       "state": "candidate",
       "sha256": "8ebac5da389cdbbd339f02677acb6e15655b04a8e9104cc0fd8a546aa78ecc3c",
       "bytes": 1373708,
-      "lastModified": "Fri, 25 Dec 2026 22:05:07 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:04:03 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6699,7 +6841,7 @@
       "state": "candidate",
       "sha256": "eed00ed0649a7ae20a5e49ac723cea8854500140e682c1f58de78eafd2dff81d",
       "bytes": 1256539,
-      "lastModified": "Fri, 25 Dec 2026 22:05:07 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:04:04 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -6708,7 +6850,7 @@
       "state": "candidate",
       "sha256": "3a83ab4b544c0307a0eefc1d0ba8c45245c247ff38d01f784d05b949ddb5b46c",
       "bytes": 354250,
-      "lastModified": "Fri, 25 Dec 2026 22:05:08 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:04:05 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -7049,16 +7191,16 @@
     {
       "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-E4200E-001",
       "state": "candidate",
-      "sha256": "ef66135f2f041c38b4daa7a8ada63083659be1262ee826971fd5e496c91cc64e",
-      "bytes": 15119641,
+      "sha256": "0973e93c0362fc376e93b0270c8a3dfc1bf0844972063e75277ecde587f51620",
+      "bytes": 15124589,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
       "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-E4200F-001",
       "state": "candidate",
-      "sha256": "5697700be3dbe49fe9a671d83f35b94f541df9359d879552532b77600905acdf",
-      "bytes": 9929693,
+      "sha256": "b15fce6d88727d51730c2b4407d1be41149ce0be41fe9d0c5377c6b0fcd06763",
+      "bytes": 9930451,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
@@ -7306,7 +7448,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/3ed477b4-32bb-43cd-8ae2-0f50585f95a6",
       "state": "candidate",
-      "sha256": "43769f55ad0da45b327458a15f78bf6dab8ab490523bc54086275af107eff64b",
+      "sha256": "137fb6bbab2f0adb7be30e690362bfbc806d84571463249b0f3372838a8ba17c",
       "bytes": 11667,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7322,7 +7464,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/b1239787-7755-4eb5-8d3c-26cec151fd30",
       "state": "candidate",
-      "sha256": "0c2a4eee99710811c9d0d79892ddd3f3a1b3e1d9ca26bc76548b339855521a72",
+      "sha256": "763d50b382309f24c21a4565a2f76f0a4c62e5e34099a8ffe7ff3d1944e7135b",
       "bytes": 12807,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7338,7 +7480,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/f96dc082-8ce0-4d58-8a43-6a1ab065a8d9",
       "state": "candidate",
-      "sha256": "ac26f75bbc897d4668c45d169ab564254948f798d235f27b8f287ce0635f9975",
+      "sha256": "6d06cce1490b24e7b70df4a88b28f2841db3dbdba5bac00bac965fd9e26bb0e6",
       "bytes": 11789,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7354,7 +7496,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/9db2df56-1b93-4323-b866-cac61f794fe3",
       "state": "candidate",
-      "sha256": "ee9018e80b8081174c8a4a2534175f15c847b3f06206694b35a9691b10049ff3",
+      "sha256": "1dc211ca4d31c64ef53dc6140fafd8e748272bc387b45df73aad297ff9e78818",
       "bytes": 11785,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7370,7 +7512,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/c6402485-4d99-45bc-937d-febaf4780645",
       "state": "candidate",
-      "sha256": "ccd0942650e46ab1e5bf17c23f7d8c64ff63a59edc5cded11628067b675f6391",
+      "sha256": "b8ce577103bce21ccc40730ab0bb52a8512d1396c6c228eda4e0db946794dca9",
       "bytes": 11106,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7386,7 +7528,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/daecb000-db36-4b05-a8e9-19e38b043e5a",
       "state": "candidate",
-      "sha256": "dfa73164a30e7cdcfe196100694bd922d74dc4d54602b2dbcbaa284ffac1f857",
+      "sha256": "07092af7b79d5900622e886cab013ab887ee0ee2d2008a75a6cbcef268932061",
       "bytes": 9794,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7402,7 +7544,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/4979f403-352c-462a-97e3-4b2d9a962eef",
       "state": "candidate",
-      "sha256": "a3eab4a62ae6105f03ae07ef1777a9e0e820e5785e5e88bcad43bb9696f269e9",
+      "sha256": "61e28eed8fa87cef4561746aa62711b5a9c376ba17ad8b8ea67c518856c8ad04",
       "bytes": 9718,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7418,7 +7560,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/dd94aebd-bbd9-44b5-8562-8d14d180fbae",
       "state": "candidate",
-      "sha256": "0900729a81f4bee1f8d57bb2abae684fe6fbb88a6452837171bf5e6fa91277b0",
+      "sha256": "800a669e876deabe3ef77615946e913de1fa587d7530b61bcd2761ec826aa61e",
       "bytes": 9273,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7434,7 +7576,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/3a79b285-139a-498a-8700-b3555eb00025",
       "state": "candidate",
-      "sha256": "194c998edf32e19761602fd6ad425fb72207d7f3dd914c69de8c4633c97cd373",
+      "sha256": "c2be2573e036ee5fe3a42c91d1d183611d61a4080f0257de7b7214af8af1f63c",
       "bytes": 10776,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7450,7 +7592,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/cb8f6034-46db-49e5-a21a-b7e0f8abbb5b",
       "state": "candidate",
-      "sha256": "a8af5db27477478ddd84571f5266a8fe0f29a0a0cf64320c5995a123970e347b",
+      "sha256": "15f32136a831dc92e95c6fd0b76d7e842fc895391afd94b42739ff8208ae4419",
       "bytes": 9807,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7466,7 +7608,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/6c16b2c8-92b6-49d9-98b5-02966462172c",
       "state": "candidate",
-      "sha256": "48d5f1a3cb3e6944bfac0b86617c22faa1a969bde2e0d27c2900e40e50202d44",
+      "sha256": "715c6e2c9646f8683975701bbc98e978e21bb2ece7cde6dfc78636b43acbaa0e",
       "bytes": 12795,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7482,7 +7624,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/2048bbc3-7fe7-4456-8815-2764b0c143da",
       "state": "candidate",
-      "sha256": "d4aa855fe18861df54285849902d48de9520aa17139779de421b9705b3dc4d37",
+      "sha256": "6219210dfb836e7f838bb7d10410a4294684a1d62fa109f34d2f5f9d73f9e087",
       "bytes": 12082,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7498,7 +7640,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/83b1339e-3414-4958-b7f4-9957bf41b081",
       "state": "candidate",
-      "sha256": "3071dc97c94891edbaf646311d0b8c290f111cf68632f8b372dbcaacbf24a175",
+      "sha256": "4de1d07c8995b6a73e64ed62d956e281062a8d4e894940d9b92fd1ec46408430",
       "bytes": 13175,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7514,7 +7656,7 @@
     {
       "url": "https://soa.tainan.gov.tw/Api/Service/Get/58f49f70-b9c1-4a80-a8e4-c1cce9c51474",
       "state": "candidate",
-      "sha256": "b7573134ceafd7b4d07536188deb926339b753a85c7fb058c07a818a568b5bf4",
+      "sha256": "c34a67a14e07d9c1f974eabac7a3da0dac1976ea5aa5bd6e7eda2576217372e6",
       "bytes": 12083,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -7874,7 +8016,7 @@
     {
       "url": "https://openapi.kcg.gov.tw/Api/Service/Get/d5cbb912-89f8-4219-aa33-369f7f76e37c",
       "state": "candidate",
-      "sha256": "1d156a4065d94a88217a8e06650bbcdf168401ad0e2a64e5ccb67cc844a16222",
+      "sha256": "c8128468ddc8c5734d2bef4c257f8d4f29da6229b80a31ca21d7a28bea9c275d",
       "bytes": 1579,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -8018,7 +8160,7 @@
     {
       "url": "https://openapi.kcg.gov.tw/Api/Service/Get/41426dd5-d69e-42af-90e0-3305c4b6662e",
       "state": "candidate",
-      "sha256": "ba2ddd001ada5f9fa2f7a42497a1a3bc456b753306c4ece914e8742e98bd5573",
+      "sha256": "22c39e14946769df1fe49e85b390b4c80615f37db95a9422a5cebe013c1b1bc8",
       "bytes": 853,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -8034,7 +8176,7 @@
     {
       "url": "https://openapi.kcg.gov.tw/Api/Service/Get/dcede112-b512-4960-92a3-e64be17b8d34",
       "state": "candidate",
-      "sha256": "00de6ff7dc8da24ba2bbf5679654f15c63a7f38b9e8df23df5275e1198171409",
+      "sha256": "c2d9e5dd0228915f2ca4f6fd858ad83172a76e4f6f133fa7e4e017b791c94e76",
       "bytes": 808,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -8050,7 +8192,7 @@
     {
       "url": "https://openapi.kcg.gov.tw/Api/Service/Get/f6ec0ca3-579b-407c-9e1a-f21b91f67f74",
       "state": "candidate",
-      "sha256": "bba423bef9134b8082102c348219b619623e0426abbc4f53da9aa24ceba634fb",
+      "sha256": "ac8985bdf98e559209e78c9e58701733715da1233d92d80ad52fe63020b4e31f",
       "bytes": 700,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -8066,7 +8208,7 @@
     {
       "url": "https://openapi.kcg.gov.tw/Api/Service/Get/c0ea4975-15ed-48a8-8a2c-c17355960e37",
       "state": "candidate",
-      "sha256": "3862db466b4c09710295268f75fd20cb02f4b1d49c9af0ae65656d69b9089fb5",
+      "sha256": "d0a6a03fffb5a76b00e3af42a77b176d9a22567abbef2d9e6311eda19baec5a1",
       "bytes": 781,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -8281,71 +8423,71 @@
     },
     {
       "url": "https://quality.data.gov.tw/dq_download_csv.php?nid=168137&md5_url=60e166e2939860d2ba4e869b6c2eb487",
-      "state": "candidate",
+      "state": "same",
       "sha256": "87c5ff732f516d03dabf636a0722a2a064da19c944ee6e0bebd253ccf5297919",
       "bytes": 758,
       "http": 200,
-      "verification": "validatedOfficialContentOrAlternateRequest"
+      "verification": "sha256SameAsPreviousCheck"
     },
     {
       "url": "https://data.nantou.gov.tw/dataset/df4bcabb-7071-4ce9-8917-6f1c81b51b76/resource/a6e4a2a5-39b0-40d3-9486-9cdd163afdea/download/113041633.csv",
-      "state": "same",
+      "state": "candidate",
       "sha256": "e9229a35a0ac775eda4a49703e12a76e6ca6abc2cf3868ef291c34c8204a9ed7",
       "bytes": 917,
       "lastModified": "Tue, 16 Apr 2024 07:06:42 GMT",
       "http": 200,
-      "verification": "sha256SameAsPreviousCheck"
-    },
-    {
-      "url": "https://quality.data.gov.tw/dq_download_csv.php?nid=168298&md5_url=3e8e2acca323500bd3014e51f4734eea",
-      "state": "candidate",
-      "sha256": "bb02b42820db8df02f3b1d7577e107bdae3b7e5c75ceca4c55c08b67da09af01",
-      "bytes": 1069,
-      "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
-      "url": "https://data.nantou.gov.tw/dataset/9316ed71-b287-4970-9309-0d0a25f8afbc/resource/20174945-7e83-4552-8542-22aaae45881e/download/1140226.csv",
+      "url": "https://quality.data.gov.tw/dq_download_csv.php?nid=168298&md5_url=3e8e2acca323500bd3014e51f4734eea",
       "state": "same",
+      "sha256": "bb02b42820db8df02f3b1d7577e107bdae3b7e5c75ceca4c55c08b67da09af01",
+      "bytes": 1069,
+      "http": 200,
+      "verification": "sha256SameAsPreviousCheck"
+    },
+    {
+      "url": "https://data.nantou.gov.tw/dataset/9316ed71-b287-4970-9309-0d0a25f8afbc/resource/20174945-7e83-4552-8542-22aaae45881e/download/1140226.csv",
+      "state": "candidate",
       "sha256": "f460036c88d3eb9818c16744d7a2679c0695d0532c727d98b78d818574efdd61",
       "bytes": 735,
       "lastModified": "Mon, 06 Jul 2026 09:42:13 GMT",
       "http": 200,
-      "verification": "sha256SameAsPreviousCheck"
-    },
-    {
-      "url": "https://quality.data.gov.tw/dq_download_csv.php?nid=168306&md5_url=05047e4018b1782ff913d667355dbd87",
-      "state": "candidate",
-      "sha256": "f2dccd3834ed4793cf6ffddb2e3ac6d6b7788e382facb95664ad3af8480c4d70",
-      "bytes": 663,
-      "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
-      "url": "https://data.nantou.gov.tw/dataset/26513fba-ba63-4a2e-9b6e-3ad6633ba4e3/resource/d4276315-48fc-4285-9369-e4dcf5095e4f/download/113050609.csv",
+      "url": "https://quality.data.gov.tw/dq_download_csv.php?nid=168306&md5_url=05047e4018b1782ff913d667355dbd87",
       "state": "same",
+      "sha256": "f2dccd3834ed4793cf6ffddb2e3ac6d6b7788e382facb95664ad3af8480c4d70",
+      "bytes": 663,
+      "http": 200,
+      "verification": "sha256SameAsPreviousCheck"
+    },
+    {
+      "url": "https://data.nantou.gov.tw/dataset/26513fba-ba63-4a2e-9b6e-3ad6633ba4e3/resource/d4276315-48fc-4285-9369-e4dcf5095e4f/download/113050609.csv",
+      "state": "candidate",
       "sha256": "f8accb38a96a438261cf2c36841eba44537c2702768174f63a761373ec1f75b5",
       "bytes": 464,
       "lastModified": "Mon, 06 May 2024 08:13:10 GMT",
       "http": 200,
-      "verification": "sha256SameAsPreviousCheck"
-    },
-    {
-      "url": "https://quality.data.gov.tw/dq_download_csv.php?nid=168307&md5_url=875cdc104825f6b962a6dfed7fb469d3",
-      "state": "candidate",
-      "sha256": "6a8755feed0191929a39c8eda4d3686dd9b2e50523e0a52f86c5e318321fac6b",
-      "bytes": 1259,
-      "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
-      "url": "https://data.nantou.gov.tw/dataset/7d35fb78-0274-4efc-82f0-badea21dc539/resource/6c7828fd-9f24-44a6-bfc9-da394a9ae9a1/download/1150706.csv",
+      "url": "https://quality.data.gov.tw/dq_download_csv.php?nid=168307&md5_url=875cdc104825f6b962a6dfed7fb469d3",
       "state": "same",
+      "sha256": "6a8755feed0191929a39c8eda4d3686dd9b2e50523e0a52f86c5e318321fac6b",
+      "bytes": 1259,
+      "http": 200,
+      "verification": "sha256SameAsPreviousCheck"
+    },
+    {
+      "url": "https://data.nantou.gov.tw/dataset/7d35fb78-0274-4efc-82f0-badea21dc539/resource/6c7828fd-9f24-44a6-bfc9-da394a9ae9a1/download/1150706.csv",
+      "state": "candidate",
       "sha256": "0e12c0da49ac28f6384a5c20d16ae72b3e9ea130e79895a7f0f99dd8b53aae20",
       "bytes": 948,
       "lastModified": "Mon, 06 Jul 2026 02:59:31 GMT",
       "http": 200,
-      "verification": "sha256SameAsPreviousCheck"
+      "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
       "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-E3001G-001",
@@ -9078,7 +9220,7 @@
       "state": "same",
       "sha256": "0741fd7ce2974c4971ca5f94747e715a145c04c777543d362f6418653b5f04fa",
       "bytes": 8018,
-      "lastModified": "Mon, 02 Nov 2026 08:13:15 GMT",
+      "lastModified": "Mon, 02 Nov 2026 08:13:14 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -9362,7 +9504,7 @@
     {
       "url": "https://openapi.kcg.gov.tw/Api/Service/Get/b0e3424a-f24e-4e1c-91a9-03868146d0a8",
       "state": "candidate",
-      "sha256": "9a6309d70dad47d6c2c154946692d24bfbae4bc4d40afa67e4a041c61e1e1381",
+      "sha256": "4a9720f91e1e18657c4e4d227282b59e626dfc0629ed00df01e8b192ad0caacc",
       "bytes": 7299,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -9388,7 +9530,7 @@
       "state": "same",
       "sha256": "abb30167537c7a123e5ad3d505311077ebd1ec9eee03ee58b11302d1a6839ec8",
       "bytes": 168120,
-      "lastModified": "Thu, 24 Dec 2026 22:58:34 GMT",
+      "lastModified": "Fri, 25 Dec 2026 22:59:02 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -9397,7 +9539,7 @@
       "state": "same",
       "sha256": "efe787797cee05f799999ee160fdb7c113f71bbbf4d5a5d45d84017a5253ce8f",
       "bytes": 1100044,
-      "lastModified": "Thu, 24 Dec 2026 22:59:42 GMT",
+      "lastModified": "Fri, 25 Dec 2026 22:59:44 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -9659,11 +9801,11 @@
     },
     {
       "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-E3500A-001",
-      "state": "candidate",
+      "state": "same",
       "sha256": "8c77c2c2933fe424da2cae2de0b1aa7bef381ba3dae5b05edbac024a2d1fe859",
       "bytes": 28025954,
       "http": 200,
-      "verification": "validatedOfficialContentOrAlternateRequest"
+      "verification": "sha256SameAsPreviousCheck"
     },
     {
       "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-E35003-001",
@@ -9854,7 +9996,7 @@
       "state": "same",
       "sha256": "21fe85466d83a38bb1b0682564e9ce05f95d90d982dc3c3876fed87a00fb30da",
       "bytes": 901,
-      "lastModified": "Wed, 28 Jan 2026 06:45:02 GMT",
+      "lastModified": "Wed, 28 Jan 2026 06:45:01 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -9872,7 +10014,7 @@
       "state": "same",
       "sha256": "f35b275e2bd0b04292c230ce17fe5d6457dc28cad3fe2a91e11fa14d2fbaf2da",
       "bytes": 27613,
-      "lastModified": "Thu, 23 Jul 2026 07:31:38 GMT",
+      "lastModified": "Thu, 23 Jul 2026 07:31:36 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -9950,8 +10092,10 @@
     },
     {
       "url": "https://oas.ocac.gov.tw/OCAC_openDATA/API/CSV_EXPORT?TableID=A0031648",
-      "state": "error",
-      "error": "curl: (22) The requested URL returned error: 500\r\ncurl: (22) The requested URL returned error: 500"
+      "state": "same",
+      "sha256": "4622d76f34a9a8b2f0e8a88b69789067fa61159c15de320783907d73c0e42535",
+      "bytes": 974,
+      "http": 200
     },
     {
       "url": "https://www.mohw.gov.tw/dl-89379-e5b87579-dd17-45da-ad29-4d6a1ace0d60.html",
@@ -11210,7 +11354,7 @@
       "state": "same",
       "sha256": "e9d9fb15583fac177dc878c9d5482e462d928243c0f5b322fe8a7d0436ff3705",
       "bytes": 3281,
-      "lastModified": "Fri, 25 Dec 2026 22:03:54 GMT",
+      "lastModified": "Sat, 26 Dec 2026 22:02:49 GMT",
       "http": 200,
       "verification": "sha256SameAsPreviousCheck"
     },
@@ -11745,14 +11889,14 @@
     {
       "url": "https://dep.mohw.gov.tw/DOMA/fp-4926-54415-106.html",
       "state": "candidate",
-      "sha256": "60a51af05c8cbd8ae6d5d09f6251c10964a9df0bcd209b00975de4fc07eae25e",
+      "sha256": "c9fdd385e104d0e563701ab9130941f0b529f575bfd38294efd33e49afdacf7f",
       "bytes": 21662,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
       "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D2100G-001",
-      "state": "candidate",
+      "state": "same",
       "sha256": "e0c5f3a0b96d778cccc8ff8420764d03f876d52c30a88862549e305b583a3ab0",
       "bytes": 4777019,
       "http": 200,
@@ -11763,20 +11907,21 @@
       "state": "candidate",
       "sha256": "5e8abb25ecdbb24ed8aa3bd57c8511cbb7e2b7f6c25d02e7c6b4ad67fd67eb8f",
       "bytes": 257750,
-      "http": 200
+      "http": 200,
+      "verification": "sha256SameAsPreviousCheck"
     },
     {
       "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D21006-001",
       "state": "candidate",
-      "sha256": "0e1227443dfc4a0fdcf9d5b72e927fa81afecbfeb71be81d815b70295b0aef8b",
-      "bytes": 2532772,
+      "sha256": "591452c20c20ea1804ec80263c742b4e960a8238d06d84ad8ee6ec3f9c5c70b8",
+      "bytes": 2532897,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
       "url": "https://dep.mohw.gov.tw/DOMA/cp-2710-7581-106.html",
       "state": "announcement",
-      "sha256": "ab3f446092362901c42575138dad3f61c50fe7a9c2268c44e74d1d9cf3a279b2",
+      "sha256": "04e014ae3370632878944486061ecc75e41075f07b781db94956409b4cd03054",
       "bytes": 23643,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -11808,7 +11953,7 @@
     {
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=508&pid=20598&sid=19550",
       "state": "candidate",
-      "sha256": "e81479f87993756bc2141db80280c6b1551a9f1ce70f66823a2f4ddf9fff22f6",
+      "sha256": "d480016bc09a6af46ee8a28a935229de1a8f4a59c61650d61d46940a1fd8c3ec",
       "bytes": 190073,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -11824,7 +11969,7 @@
     {
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=508&pid=19550",
       "state": "announcement",
-      "sha256": "3db02c3a0d3d82dee6201a16a83278e2c7feb60c6d940ad605815b1156ee3cf8",
+      "sha256": "40ba72e935d6933f648da7803fa1efe6835898b2f7ad2f9c1f3287f84b197a97",
       "bytes": 188671,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
@@ -11840,8 +11985,8 @@
     {
       "url": "https://www.cdc.gov.tw/Category/Page/cg2y0tq-E9NsqTOAQcEhAw",
       "state": "announcement",
-      "sha256": "09bc4ce395f4ccb3c3946be2d43cda063960e0385ecaa56559361719d01e2643",
-      "bytes": 86277,
+      "sha256": "dc636a645343e0960b75779dd8f7797d614c232315c80af569fc33c196c01ff3",
+      "bytes": 86417,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
@@ -11852,19 +11997,19 @@
     },
     {
       "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D2100H-001",
-      "state": "candidate",
+      "state": "same",
       "sha256": "ee1d9afc96148208f6a4ce9dbf53bd6cfb072fa7dffadda6a5c0a14cd667d226",
       "bytes": 877068,
       "http": 200,
-      "verification": "validatedOfficialContentOrAlternateRequest"
+      "verification": "sha256SameAsPreviousCheck"
     },
     {
       "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D2000H-001",
-      "state": "candidate",
+      "state": "same",
       "sha256": "1c699d0cc402f403c94c773931c7baeccab80c3aaa7ceb2ae51105ddd894e519",
       "bytes": 793714,
       "http": 200,
-      "verification": "validatedOfficialContentOrAlternateRequest"
+      "verification": "sha256SameAsPreviousCheck"
     },
     {
       "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D20001-003",
@@ -11928,22 +12073,6 @@
       "verification": "officialAnnouncementVerifiedByBrowser"
     },
     {
-      "url": "https://data.fda.gov.tw/data/opendata/export/197/json",
-      "state": "candidate",
-      "sha256": "f12f46bf588800f2713da8727d24261902e536f4c76b5eb14321fd4026c79bb9",
-      "bytes": 18745646,
-      "http": 200,
-      "verification": "validatedOfficialContentOrAlternateRequest"
-    },
-    {
-      "url": "https://data.fda.gov.tw/data/opendata/export/197/xml",
-      "state": "candidate",
-      "sha256": "fd9ae793ad56961d523575fdb301b53209c550657d1781309e2e3541227bfa15",
-      "bytes": 24686988,
-      "http": 200,
-      "verification": "validatedOfficialContentOrAlternateRequest"
-    },
-    {
       "url": "https://data.fda.gov.tw/data/opendata/export/34/json",
       "state": "candidate",
       "sha256": "6a42488ac8f55de4147cfd82f4a7bad7388a8f03d145520dbde559580c1dd3e2",
@@ -11960,26 +12089,18 @@
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
-      "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D21007-00P",
+      "url": "https://data.fda.gov.tw/data/opendata/export/197/json",
       "state": "candidate",
-      "sha256": "38fff0b3a2105d2f9c8952231a12a11ce49c332f89411ebaf047e50b544e27f2",
-      "bytes": 1033668,
-      "http": 200,
-      "verification": "sha256SameAsPreviousCheck"
-    },
-    {
-      "url": "https://data.fda.gov.tw/data/opendata/export/39/json",
-      "state": "candidate",
-      "sha256": "f0db1e737eafdac5d7424cbc4aa72187a24f4aba86443946a8725b9650344e2c",
-      "bytes": 2498828,
+      "sha256": "f12f46bf588800f2713da8727d24261902e536f4c76b5eb14321fd4026c79bb9",
+      "bytes": 18745646,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
-      "url": "https://data.fda.gov.tw/data/opendata/export/39/xml",
+      "url": "https://data.fda.gov.tw/data/opendata/export/197/xml",
       "state": "candidate",
-      "sha256": "2f490efc5235215f54dd0a74712180fab9e210debd1ad8d12584e84c939d238a",
-      "bytes": 2549602,
+      "sha256": "fd9ae793ad56961d523575fdb301b53209c550657d1781309e2e3541227bfa15",
+      "bytes": 24686988,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
@@ -12000,32 +12121,100 @@
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
-      "url": "https://www.nhi.gov.tw/ch/dl-105002-feacb845f81d403f9c86465a1ddd5798-1.xlsx",
+      "url": "https://data.fda.gov.tw/data/opendata/export/39/json",
       "state": "candidate",
-      "sha256": "feb499bfc3087298694f7b3d61e78179601e393cb7f66083e88946a5dc1154e1",
-      "bytes": 81175,
-      "lastModified": "Fri, 25 Dec 2026 22:08:06 GMT",
+      "sha256": "f0db1e737eafdac5d7424cbc4aa72187a24f4aba86443946a8725b9650344e2c",
+      "bytes": 2498828,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
-      "url": "https://www.nhi.gov.tw/ch/dl-105003-52732e5d85cb4bce8bf63e37df3fd271-1.ods",
-      "state": "error",
-      "error": "curl: (22) The requested URL returned error: 403"
-    },
-    {
-      "url": "https://www.nhi.gov.tw/ch/dl-105004-92279a9841ad4a2c8c0cf3aa3464ce15-1.pdf",
+      "url": "https://data.fda.gov.tw/data/opendata/export/39/xml",
       "state": "candidate",
-      "sha256": "459f81f48cb04af3bab28615b32013d1681edde70295f621239d856257944538",
-      "bytes": 901184,
-      "lastModified": "Fri, 25 Dec 2026 22:08:06 GMT",
+      "sha256": "2f490efc5235215f54dd0a74712180fab9e210debd1ad8d12584e84c939d238a",
+      "bytes": 2549602,
       "http": 200,
       "verification": "validatedOfficialContentOrAlternateRequest"
     },
     {
-      "url": "https://www.nhi.gov.tw/ch/cp-6451-53258-2851-1.html",
-      "state": "error",
-      "verification": "officialAnnouncementVerifiedByBrowser"
+      "url": "https://info.nhi.gov.tw/api/iode0000s01/Dataset?rId=A21030000I-D21007-00P",
+      "state": "candidate",
+      "sha256": "38fff0b3a2105d2f9c8952231a12a11ce49c332f89411ebaf047e50b544e27f2",
+      "bytes": 1033668,
+      "http": 200,
+      "verification": "sha256SameAsPreviousCheck"
+    },
+    {
+      "url": "https://www.mohw.gov.tw/dl-98747-168964b9-6ad1-403a-8a0a-def45ce55341.html",
+      "state": "candidate",
+      "sha256": "d3691e01b107f85c9105e3b0cca88404f28466adcd9938192e7e457946a3484e",
+      "bytes": 95601,
+      "http": 200,
+      "verification": "validatedOfficialContentOrAlternateRequest"
+    },
+    {
+      "url": "https://www.mohw.gov.tw/dl-98516-69f2ce4e-0a02-4d25-b32f-e994ea552008.html",
+      "state": "candidate",
+      "sha256": "a3f2fffb9d675cb1702130b3ba91a3550a050d14f673f76aded2548c025c0366",
+      "bytes": 204432,
+      "http": 200,
+      "verification": "validatedOfficialContentOrAlternateRequest"
+    },
+    {
+      "url": "https://www.mohw.gov.tw/dl-98515-850f55b6-c0ff-4468-9a45-0ba59d702447.html",
+      "state": "candidate",
+      "sha256": "3fb4c13c59e06d47585fc6211b5b273ddc52d09ff1dc10e0283a6b1b82e67018",
+      "bytes": 87937,
+      "http": 200,
+      "verification": "validatedOfficialContentOrAlternateRequest"
+    },
+    {
+      "url": "https://www.mohw.gov.tw/dl-98521-31584184-ac6a-4387-acf0-f344d6d0e1e7.html",
+      "state": "candidate",
+      "sha256": "309b4daa95047927a0ebf6c3f1ff0c67238571a8c2e3b5631140a81318151328",
+      "bytes": 290162,
+      "http": 200,
+      "verification": "validatedOfficialContentOrAlternateRequest"
+    },
+    {
+      "url": "https://dep.mohw.gov.tw/DONAHC/cp-1044-85066-104.html",
+      "state": "announcement",
+      "sha256": "27d633f25ea5a7652f0f0844af1c1da2fdd032492d1f6012735c82caf1935895",
+      "bytes": 23590,
+      "http": 200,
+      "verification": "validatedOfficialContentOrAlternateRequest"
+    },
+    {
+      "url": "https://dep.mohw.gov.tw/DONAHC/lp-1044-104.html",
+      "state": "announcement",
+      "sha256": "6eb5571a90d6fa6abcca0a97e301746c2239e2ee5a727380f10b420728e65124",
+      "bytes": 32815,
+      "http": 200,
+      "verification": "validatedOfficialContentOrAlternateRequest"
+    },
+    {
+      "url": "https://dep.mohw.gov.tw/donahc/cp-1046-85002-104.html",
+      "state": "announcement",
+      "sha256": "2bc7565c94c159509ca5d910e0fa092682d9b41572434d49feacf5888f3b0d4a",
+      "bytes": 24329,
+      "http": 200,
+      "verification": "validatedOfficialContentOrAlternateRequest"
+    },
+    {
+      "url": "https://dep.mohw.gov.tw/donahc/lp-1046-104.html",
+      "state": "announcement",
+      "sha256": "c755f29308d3c744e5cb5676076f06abd5b42f28001014702138c47775a8bb30",
+      "bytes": 32391,
+      "http": 200,
+      "verification": "validatedOfficialContentOrAlternateRequest"
+    },
+    {
+      "url": "https://www.mohw.gov.tw/cp-81-155-1.html",
+      "state": "announcement",
+      "sha256": "76e3346039d5d9c7252e3b0c5c3ce505b4c30944596a2430a58e520fb74ba1f3",
+      "bytes": 29947,
+      "http": 200,
+      "verification": "validatedOfficialContentOrAlternateRequest"
     }
   ]
 }
